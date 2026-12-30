@@ -307,7 +307,7 @@ If the mummy lord is destroyed, these regional effects end immediately.</text>
     <name>Dragonfang</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Neutral Evil</alignment>
     <ac>15 (studded leather armor)</ac>
     <hp>78 (12d8+24)</hp>
@@ -367,7 +367,7 @@ If the mummy lord is destroyed, these regional effects end immediately.</text>
     <name>Dragonsoul</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Neutral Evil</alignment>
     <ac>16 (studded leather armor)</ac>
     <hp>110 (17d8+34)</hp>
@@ -427,7 +427,7 @@ If the mummy lord is destroyed, these regional effects end immediately.</text>
     <name>Galvan</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Neutral Evil</alignment>
     <ac>16 (studded leather armor)</ac>
     <hp>110 (17d8+34)</hp>
@@ -508,8 +508,8 @@ If the mummy lord is destroyed, these regional effects end immediately.</text>
     <sortname>Half-Blue Dragon, Gladiator</sortname>
     <ancestry>Half-Blue Dragon, Gladiator</ancestry>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>16 (studded leather armor, shield)</ac>
     <hp>112 (15d8+45)</hp>
     <speed>walk 30 ft.</speed>
@@ -570,7 +570,7 @@ If the mummy lord is destroyed, these regional effects end immediately.</text>
     <sortname>Half-Green Dragon, Assassin</sortname>
     <ancestry>Half-Green Dragon, Assassin</ancestry>
     <size>M</size>
-    <type>humanoid (any race)</type>
+    <type>humanoid (Any Race)</type>
     <alignment>Any Non-Good Alignment</alignment>
     <ac>15 (studded leather armor)</ac>
     <hp>78 (12d8+24)</hp>
@@ -635,8 +635,8 @@ If the mummy lord is destroyed, these regional effects end immediately.</text>
     <ancestry>Half-Red Dragon, Gladiator</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>16 (studded leather armor, shield)</ac>
     <hp>112 (15d8+45)</hp>
     <speed>walk 30 ft.</speed>
@@ -821,8 +821,8 @@ The troll's speed is halved if it's missing a leg. If it loses both legs, it fal
     <name>Iskander</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>40 (9d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -877,8 +877,8 @@ The troll's speed is halved if it's missing a leg. If it loses both legs, it fal
     <ancestry>Crimson</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (tiefling)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Tiefling)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>40 (9d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -982,8 +982,8 @@ The troll's speed is halved if it's missing a leg. If it loses both legs, it fal
     <name>Mend-nets</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (hide armor)</ac>
     <hp>11 (2d8+2)</hp>
     <speed>walk 30 ft.</speed>
@@ -1071,7 +1071,7 @@ The troll's speed is halved if it's missing a leg. If it loses both legs, it fal
     <name>Neronvain</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (elf)</type>
+    <type>humanoid (Elf)</type>
     <alignment>Neutral Evil</alignment>
     <ac>17</ac>
     <hp>117 (18d8+36)</hp>
@@ -1126,7 +1126,7 @@ The troll's speed is halved if it's missing a leg. If it loses both legs, it fal
   <monster>
     <name>Paper Whirlwind</name>
     <size>M</size>
-    <type>swarm of medium beasts</type>
+    <type>swarm of tiny beasts</type>
     <alignment>Unaligned</alignment>
     <ac>12</ac>
     <hp>24 (7d8-7)</hp>
@@ -1165,8 +1165,8 @@ The troll's speed is halved if it's missing a leg. If it loses both legs, it fal
     <ancestry>Wizard</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>40 (9d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -1215,7 +1215,7 @@ The troll's speed is halved if it's missing a leg. If it loses both legs, it fal
     <name>Severin</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Neutral Evil</alignment>
     <ac>16</ac>
     <hp>150 (20d8+60)</hp>
@@ -1497,7 +1497,7 @@ The troll's speed is halved if it's missing a leg. If it loses both legs, it fal
     <name>Varram</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
+    <type>humanoid (Dwarf)</type>
     <alignment>Neutral Evil</alignment>
     <ac>16 (studded leather armor)</ac>
     <hp>110 (17d8+34)</hp>

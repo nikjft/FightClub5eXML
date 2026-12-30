@@ -1,10 +1,22 @@
 ## CHANGE LOG
 
-### 2026-##-##
+### 2027-##-##
+* Added `Underdark Options 2` Unearthed Arcana 5.5e Content, shared by @ViannaEuphoria.
+* Added `Underdark Options 3` Unearthed Arcana 5.5e Content, shared by @ViannaEuphoria.
+
+### 2026-12-09
+* Updated and Added `Crooked Moon` 5.5e edition, shared by @SillyK.
+* Added `Flee, Mortals!` Official Third Party 5e content, shared by @ViannaEuphoria.
+* Added `Volo's Complete Subrace Handbook` Indie 5e content, shared by @ViannaEuphoria.
+* Added `Arcana Unleashed` 5.5e Content, shared by @rexjiang.
 * Added `Underdark Options` Unearthed Arcana 5.5e Content, shared by @ViannaEuphoria.
 * Added `The Lord of the Rings` 5e content, shared by @ViannaEuphoria.
 * Added `Forgotten Realms: Adventures in Faerûn` 5.5e content, shared by @KnightCA.
+* Added July and August D&D Beyond Drops, shared by @rexjiang.
 * Added 2 classes from `Book of Classes` 5e kickstarter content (Ninja & Dimentionalist), shared by @ViannaEuphoria.
+* Fixed and Updated the `Creature Codex` 5e content, shared by @ViannaEuphoria.
+* @JKEEPS improved the `merge.xslt` to greatly reduce compile times.
+* @JKEEPS improved the windows compile script to further improve compile times.
 * Other changes and fixes.
 
 ### 2026-06-30

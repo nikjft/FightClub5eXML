@@ -654,7 +654,7 @@ Source:	Dark Arts Player's Companion p. 28 (Homebrew)</text>
     <roll description="Necrotic Damage" level="17">8d6</roll>
   </spell>
   <spell>
-    <name>Maim (HB)</name>
+    <name>Maim (DAPC) (HB)</name>
     <level>3</level>
     <school>N</school>
     <time>1 action</time>
@@ -1040,7 +1040,7 @@ When you cast a spell with the hemomancy tag, you must spend a number of hit poi
 Source:	Dark Arts Player's Companion p. 31 (Homebrew)</text>
   </spell>
   <spell>
-    <name>Wall of Bones (HB)</name>
+    <name>Wall of Bones (DAPC) (HB)</name>
     <level>4</level>
     <school>C</school>
     <time>1 action</time>

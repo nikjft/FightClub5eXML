@@ -14436,10 +14436,10 @@ Three-Dragon Ante set | 1 gp | -</text>
     <name>Avatar of Death [5.5e]</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>20</ac>
     <hp>20</hp>
-    <speed>60 ft., fly 60 ft. (hover)</speed>
+    <speed>walk 60 ft., fly 60 ft. (hover)</speed>
     <str>16</str>
     <dex>16</dex>
     <con>16</con>
@@ -14490,7 +14490,7 @@ Three-Dragon Ante set | 1 gp | -</text>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>19 (3d10+3)</hp>
-    <speed>30 ft., fly 60 ft.</speed>
+    <speed>walk 30 ft., fly 60 ft.</speed>
     <str>14</str>
     <dex>13</dex>
     <con>13</con>
@@ -14512,10 +14512,10 @@ Three-Dragon Ante set | 1 gp | -</text>
     <name>Aboleth [5.5e]</name>
     <size>L</size>
     <type>aberration</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>17</ac>
     <hp>150 (20d10+40)</hp>
-    <speed>10 ft., swim 40 ft.</speed>
+    <speed>walk 10 ft., swim 40 ft.</speed>
     <init>8</init>
     <str>21</str>
     <dex>9</dex>
@@ -14630,11 +14630,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Black Dragon, Adult</sortname>
     <ancestry>Black Dragon</ancestry>
     <size>H</size>
-    <type>dragon (chromatic)</type>
-    <alignment>chaotic evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>19</ac>
     <hp>195 (17d12+85)</hp>
-    <speed>40 ft., fly 80 ft., swim 40 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., swim 40 ft.</speed>
     <init>12</init>
     <str>23</str>
     <dex>14</dex>
@@ -14671,7 +14671,7 @@ Source:	System Reference Document v5.2.1</description>
     </trait>
     <action>
       <name>Multiattack</name>
-      <text>The dragon makes three Rend attacks. It can replace one attack with a use of Spellcasting to cast Melf's Acid Arrow (level 3 version).</text>
+      <text>The dragon makes three Rend attacks. It can replace one attack with a use of Spellcasting to cast Acid Arrow (level 3 version).</text>
     </action>
     <action>
       <name>Rend</name>
@@ -14690,7 +14690,7 @@ Source:	System Reference Document v5.2.1</description>
       <name>Spellcasting</name>
       <text>The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 17, +9 to hit with spell attacks):
 
-	• At will: Detect Magic, Fear, Melf's Acid Arrow (level 3 version)
+	• At will: Detect Magic, Fear, Acid Arrow (level 3 version)
 	• 1/day each: Speak with Dead, Vitriolic Sphere</text>
       <attack>Spellcasting|+9|</attack>
     </action>
@@ -14723,7 +14723,7 @@ Source:	System Reference Document v5.2.1</description>
 
 If the dragon dies or moves its lair elsewhere, these effects end immediately.</text>
     </legendary>
-    <spells>Detect Magic [5.5e], Fear [5.5e], Melf's Acid Arrow [5.5e], Speak with Dead [5.5e], Vitriolic Sphere [5.5e]</spells>
+    <spells>Detect Magic [5.5e], Fear [5.5e], Acid Arrow [5.5e], Speak with Dead [5.5e], Vitriolic Sphere [5.5e]</spells>
     <description>Black dragons delight in suffering and ruin. While other chromatic dragons scheme for power and wealth, these dragons seek to tear down all they see and rule over what remains.
 	Black dragons are terrifying creatures with curved horns and withered visages suggestive of fiendish skulls. They typically inhabit stagnant swamps, crumbling ruins, or places of magical or environmental corruption. Their acid breath scars their domains, eroding the features from ancient statues and leaving nature with festering wounds.
 	Black dragons hoard tarnished symbols of hope and relics of fallen empires. The more sought-after the treasure, the more black dragons prize it—particularly if they were responsible for it being lost.
@@ -14738,11 +14738,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Blue Dragon, Adult</sortname>
     <ancestry>Blue Dragon</ancestry>
     <size>H</size>
-    <type>dragon (chromatic)</type>
-    <alignment>lawful evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>19</ac>
     <hp>212 (17d12+102)</hp>
-    <speed>40 ft., fly 80 ft., burrow 30 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., burrow 30 ft.</speed>
     <init>10</init>
     <str>25</str>
     <dex>10</dex>
@@ -14842,11 +14842,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Brass Dragon, Adult</sortname>
     <ancestry>Brass Dragon</ancestry>
     <size>H</size>
-    <type>dragon (metallic)</type>
-    <alignment>chaotic good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>18</ac>
     <hp>172 (15d12+75)</hp>
-    <speed>40 ft., fly 80 ft., burrow 30 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., burrow 30 ft.</speed>
     <init>10</init>
     <str>23</str>
     <dex>10</dex>
@@ -14951,11 +14951,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Bronze Dragon, Adult</sortname>
     <ancestry>Bronze Dragon</ancestry>
     <size>H</size>
-    <type>dragon (metallic)</type>
-    <alignment>lawful good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Lawful Good</alignment>
     <ac>18</ac>
     <hp>212 (17d12+102)</hp>
-    <speed>40 ft., fly 80 ft., swim 40 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., swim 40 ft.</speed>
     <init>10</init>
     <str>25</str>
     <dex>10</dex>
@@ -15063,11 +15063,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Copper Dragon, Adult</sortname>
     <ancestry>Copper Dragon</ancestry>
     <size>H</size>
-    <type>dragon (metallic)</type>
-    <alignment>chaotic good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>18</ac>
     <hp>184 (16d12+80)</hp>
-    <speed>40 ft., climb 40 ft., fly 80 ft.</speed>
+    <speed>walk 40 ft., climb 40 ft., fly 80 ft.</speed>
     <init>11</init>
     <str>23</str>
     <dex>12</dex>
@@ -15171,11 +15171,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Gold Dragon, Adult</sortname>
     <ancestry>Gold Dragon</ancestry>
     <size>H</size>
-    <type>dragon (metallic)</type>
-    <alignment>lawful good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Lawful Good</alignment>
     <ac>19</ac>
     <hp>243 (18d12+126)</hp>
-    <speed>40 ft., fly 80 ft., swim 40 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., swim 40 ft.</speed>
     <init>14</init>
     <str>27</str>
     <dex>14</dex>
@@ -15283,11 +15283,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Green Dragon, Adult</sortname>
     <ancestry>Green Dragon</ancestry>
     <size>H</size>
-    <type>dragon (chromatic)</type>
-    <alignment>lawful evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>19</ac>
     <hp>207 (18d12+90)</hp>
-    <speed>40 ft., fly 80 ft., swim 40 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., swim 40 ft.</speed>
     <init>11</init>
     <str>23</str>
     <dex>12</dex>
@@ -15391,11 +15391,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Red Dragon, Adult</sortname>
     <ancestry>Red Dragon</ancestry>
     <size>H</size>
-    <type>dragon (chromatic)</type>
-    <alignment>chaotic evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>19</ac>
     <hp>256 (19d12+133)</hp>
-    <speed>40 ft., climb 40 ft., fly 80 ft.</speed>
+    <speed>walk 40 ft., climb 40 ft., fly 80 ft.</speed>
     <init>12</init>
     <str>27</str>
     <dex>10</dex>
@@ -15495,11 +15495,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Silver Dragon, Adult</sortname>
     <ancestry>Silver Dragon</ancestry>
     <size>H</size>
-    <type>dragon (metallic)</type>
-    <alignment>lawful good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Lawful Good</alignment>
     <ac>19</ac>
     <hp>216 (16d12+112)</hp>
-    <speed>40 ft., fly 80 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft.</speed>
     <init>10</init>
     <str>27</str>
     <dex>10</dex>
@@ -15604,11 +15604,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>White Dragon, Adult</sortname>
     <ancestry>White Dragon</ancestry>
     <size>H</size>
-    <type>dragon (chromatic)</type>
-    <alignment>chaotic evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>18</ac>
     <hp>200 (16d12+96)</hp>
-    <speed>40 ft., fly 80 ft., burrow 30 ft., swim 40 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., burrow 30 ft., swim 40 ft.</speed>
     <init>10</init>
     <str>22</str>
     <dex>10</dex>
@@ -15702,10 +15702,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Air Elemental [5.5e]</name>
     <size>L</size>
     <type>elemental</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>15</ac>
     <hp>90 (12d10+24)</hp>
-    <speed>10 ft., fly 90 ft.(hover)</speed>
+    <speed>walk 10 ft., fly 90 ft.(hover)</speed>
     <init>5</init>
     <str>14</str>
     <dex>20</dex>
@@ -15762,11 +15762,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Allosaurus [5.5e]</name>
     <size>L</size>
-    <type>beast (dinosaur)</type>
+    <type>beast (Dinosaur)</type>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>51 (6d10+18)</hp>
-    <speed>60 ft.</speed>
+    <speed>walk 60 ft.</speed>
     <init>1</init>
     <str>19</str>
     <dex>13</dex>
@@ -15805,11 +15805,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Black Dragon, Ancient</sortname>
     <ancestry>Black Dragon</ancestry>
     <size>G</size>
-    <type>dragon (chromatic)</type>
-    <alignment>chaotic evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>22</ac>
     <hp>367 (21d20+147)</hp>
-    <speed>40 ft., fly 80 ft., swim 40 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., swim 40 ft.</speed>
     <init>16</init>
     <str>27</str>
     <dex>14</dex>
@@ -15846,7 +15846,7 @@ Source:	System Reference Document v5.2.1</description>
     </trait>
     <action>
       <name>Multiattack</name>
-      <text>The dragon makes three Rend attacks. It can replace one attack with a use of Spellcasting to cast Melf's Acid Arrow (level 4 version).</text>
+      <text>The dragon makes three Rend attacks. It can replace one attack with a use of Spellcasting to cast Acid Arrow (level 4 version).</text>
     </action>
     <action>
       <name>Rend</name>
@@ -15865,7 +15865,7 @@ Source:	System Reference Document v5.2.1</description>
       <name>Spellcasting</name>
       <text>The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 21, +13 to hit with spell attacks):
 
-	• At will: Detect Magic, Fear, Melf's Acid Arrow (level 4 version)
+	• At will: Detect Magic, Fear, Acid Arrow (level 4 version)
 	• 1/day each: Create Undead, Speak with Dead, Vitriolic Sphere (level 5 version)</text>
       <attack>Spellcasting|+13|</attack>
     </action>
@@ -15898,7 +15898,7 @@ Foul Water: Water sources within 1 mile of the lair are supernaturally fouled. A
 
 If the dragon dies or moves its lair elsewhere, these effects end immediately.</text>
     </legendary>
-    <spells>Detect Magic [5.5e], Fear [5.5e], Melf's Acid Arrow [5.5e], Create Undead [5.5e], Speak with Dead [5.5e], Vitriolic Sphere [5.5e]</spells>
+    <spells>Detect Magic [5.5e], Fear [5.5e], Acid Arrow [5.5e], Create Undead [5.5e], Speak with Dead [5.5e], Vitriolic Sphere [5.5e]</spells>
     <description>Black dragons delight in suffering and ruin. While other chromatic dragons scheme for power and wealth, these dragons seek to tear down all they see and rule over what remains.
 	Black dragons are terrifying creatures with curved horns and withered visages suggestive of fiendish skulls. They typically inhabit stagnant swamps, crumbling ruins, or places of magical or environmental corruption. Their acid breath scars their domains, eroding the features from ancient statues and leaving nature with festering wounds.
 	Black dragons hoard tarnished symbols of hope and relics of fallen empires. The more sought-after the treasure, the more black dragons prize it—particularly if they were responsible for it being lost.
@@ -15913,11 +15913,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Blue Dragon, Ancient</sortname>
     <ancestry>Blue Dragon</ancestry>
     <size>G</size>
-    <type>dragon (chromatic)</type>
-    <alignment>lawful evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>22</ac>
     <hp>481 (26d20+208)</hp>
-    <speed>40 ft., fly 80 ft., burrow 40 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., burrow 40 ft.</speed>
     <init>14</init>
     <str>29</str>
     <dex>10</dex>
@@ -16016,11 +16016,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Brass Dragon, Ancient</sortname>
     <ancestry>Brass Dragon</ancestry>
     <size>G</size>
-    <type>dragon (metallic)</type>
-    <alignment>chaotic good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>20</ac>
     <hp>332 (19d20+133)</hp>
-    <speed>40 ft., fly 80 ft., burrow 40 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., burrow 40 ft.</speed>
     <init>12</init>
     <str>27</str>
     <dex>10</dex>
@@ -16124,11 +16124,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Bronze Dragon, Ancient</sortname>
     <ancestry>Bronze Dragon</ancestry>
     <size>G</size>
-    <type>dragon (metallic)</type>
-    <alignment>lawful good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Lawful Good</alignment>
     <ac>22</ac>
     <hp>444 (24d20+192)</hp>
-    <speed>40 ft., fly 80 ft., swim 40 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., swim 40 ft.</speed>
     <init>14</init>
     <str>29</str>
     <dex>10</dex>
@@ -16235,11 +16235,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Copper Dragon, Ancient</sortname>
     <ancestry>Copper Dragon</ancestry>
     <size>G</size>
-    <type>dragon (metallic)</type>
-    <alignment>chaotic good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>21</ac>
     <hp>367 (21d20+147)</hp>
-    <speed>40 ft., climb 40 ft., fly 80 ft.</speed>
+    <speed>walk 40 ft., climb 40 ft., fly 80 ft.</speed>
     <init>15</init>
     <str>27</str>
     <dex>12</dex>
@@ -16342,11 +16342,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Gold Dragon, Ancient</sortname>
     <ancestry>Gold Dragon</ancestry>
     <size>G</size>
-    <type>dragon (metallic)</type>
-    <alignment>lawful good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Lawful Good</alignment>
     <ac>22</ac>
     <hp>546 (28d20+252)</hp>
-    <speed>40 ft., fly 80 ft., swim 40 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., swim 40 ft.</speed>
     <init>16</init>
     <str>30</str>
     <dex>14</dex>
@@ -16455,11 +16455,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Green Dragon, Ancient</sortname>
     <ancestry>Green Dragon</ancestry>
     <size>G</size>
-    <type>dragon (chromatic)</type>
-    <alignment>lawful evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>21</ac>
     <hp>402 (23d20+161)</hp>
-    <speed>40 ft., fly 80 ft., swim 40 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., swim 40 ft.</speed>
     <init>15</init>
     <str>27</str>
     <dex>12</dex>
@@ -16551,11 +16551,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Red Dragon, Ancient</sortname>
     <ancestry>Red Dragon</ancestry>
     <size>G</size>
-    <type>dragon (chromatic)</type>
-    <alignment>chaotic evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>22</ac>
     <hp>507 (26d20+234)</hp>
-    <speed>40 ft., climb 40 ft., fly 80 ft.</speed>
+    <speed>walk 40 ft., climb 40 ft., fly 80 ft.</speed>
     <init>14</init>
     <str>30</str>
     <dex>10</dex>
@@ -16644,11 +16644,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Silver Dragon, Ancient</sortname>
     <ancestry>Silver Dragon</ancestry>
     <size>G</size>
-    <type>dragon (metallic)</type>
-    <alignment>lawful good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Lawful Good</alignment>
     <ac>22</ac>
     <hp>468 (24d20+216)</hp>
-    <speed>40 ft., fly 80 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft.</speed>
     <init>14</init>
     <str>30</str>
     <dex>10</dex>
@@ -16753,11 +16753,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>White Dragon, Ancient</sortname>
     <ancestry>White Dragon</ancestry>
     <size>G</size>
-    <type>dragon (chromatic)</type>
-    <alignment>chaotic evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>20</ac>
     <hp>333 (18d20+144)</hp>
-    <speed>40 ft., fly 80 ft., burrow 40 ft., swim 40 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., burrow 40 ft., swim 40 ft.</speed>
     <init>12</init>
     <str>26</str>
     <dex>10</dex>
@@ -16856,7 +16856,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>18</ac>
     <hp>33 (6d8+6)</hp>
-    <speed>25 ft.</speed>
+    <speed>walk 25 ft.</speed>
     <init>2</init>
     <str>14</str>
     <dex>11</dex>
@@ -16915,7 +16915,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>17</ac>
     <hp>14 (4d6)</hp>
-    <speed>5 ft., fly 50 ft.(hover)</speed>
+    <speed>walk 5 ft., fly 50 ft.(hover)</speed>
     <init>4</init>
     <str>12</str>
     <dex>15</dex>
@@ -16971,7 +16971,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>27 (5d10)</hp>
-    <speed>10 ft.</speed>
+    <speed>walk 10 ft.</speed>
     <init>4</init>
     <str>17</str>
     <dex>14</dex>
@@ -17025,7 +17025,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>14</ac>
     <hp>45 (6d10+12)</hp>
-    <speed>30 ft., burrow 10 ft.</speed>
+    <speed>walk 30 ft., burrow 10 ft.</speed>
     <init>0</init>
     <str>17</str>
     <dex>11</dex>
@@ -17083,11 +17083,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Ankylosaurus [5.5e]</name>
     <size>H</size>
-    <type>beast (dinosaur)</type>
+    <type>beast (Dinosaur)</type>
     <alignment>unaligned</alignment>
     <ac>15</ac>
     <hp>68 (8d12+16)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>0</init>
     <str>19</str>
     <dex>11</dex>
@@ -17129,7 +17129,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>19 (3d8+6)</hp>
-    <speed>30 ft., climb 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft.</speed>
     <init>2</init>
     <str>16</str>
     <dex>14</dex>
@@ -17171,11 +17171,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Archelon [5.5e]</name>
     <size>H</size>
-    <type>beast (dinosaur)</type>
+    <type>beast (Dinosaur)</type>
     <alignment>unaligned</alignment>
     <ac>17</ac>
     <hp>90 (12d12+12)</hp>
-    <speed>20 ft., swim 80 ft.</speed>
+    <speed>walk 20 ft., swim 80 ft.</speed>
     <init>3</init>
     <str>18</str>
     <dex>16</dex>
@@ -17218,10 +17218,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Mage</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>17</ac>
     <hp>170 (31d8+31)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>6</init>
     <str>10</str>
     <dex>14</dex>
@@ -17314,10 +17314,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Assassin [5.5e]</name>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>16</ac>
     <hp>97 (15d8+30)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>10</init>
     <str>11</str>
     <dex>18</dex>
@@ -17399,10 +17399,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Awakened Plant</ancestry>
     <size>S</size>
     <type>plant</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>9</ac>
     <hp>10 (3d6)</hp>
-    <speed>20 ft.</speed>
+    <speed>walk 20 ft.</speed>
     <init>-1</init>
     <str>3</str>
     <dex>8</dex>
@@ -17440,10 +17440,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Awakaned Plant</ancestry>
     <size>H</size>
     <type>plant</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>13</ac>
     <hp>59 (7d12+14)</hp>
-    <speed>20 ft.</speed>
+    <speed>walk 20 ft.</speed>
     <init>-2</init>
     <str>19</str>
     <dex>6</dex>
@@ -17482,7 +17482,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>19 (3d10+3)</hp>
-    <speed>50 ft.</speed>
+    <speed>walk 50 ft.</speed>
     <init>1</init>
     <str>14</str>
     <dex>12</dex>
@@ -17519,10 +17519,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Azer Sentinel [5.5e]</name>
     <size>M</size>
     <type>elemental</type>
-    <alignment>lawful neutral</alignment>
+    <alignment>Lawful Neutral</alignment>
     <ac>17</ac>
     <hp>39 (6d8+12)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>1</init>
     <str>17</str>
     <dex>12</dex>
@@ -17578,7 +17578,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>3 (1d6)</hp>
-    <speed>30 ft., climb 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft.</speed>
     <init>2</init>
     <str>8</str>
     <dex>14</dex>
@@ -17617,7 +17617,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>5 (1d4+3)</hp>
-    <speed>20 ft., burrow 5 ft.</speed>
+    <speed>walk 20 ft., burrow 5 ft.</speed>
     <init>0</init>
     <str>10</str>
     <dex>11</dex>
@@ -17649,11 +17649,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Balor [5.5e]</name>
     <size>H</size>
-    <type>fiend (demon)</type>
-    <alignment>chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>19</ac>
     <hp>287 (23d12+138)</hp>
-    <speed>40 ft., fly 80 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft.</speed>
     <init>14</init>
     <str>26</str>
     <dex>15</dex>
@@ -17733,10 +17733,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Bandit</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>12</ac>
     <hp>11 (2d8+2)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>1</init>
     <str>11</str>
     <dex>12</dex>
@@ -17801,10 +17801,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Bandit</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>15</ac>
     <hp>52 (8d8+16)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>3</init>
     <str>15</str>
     <dex>16</dex>
@@ -17876,11 +17876,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Barbed Devil [5.5e]</name>
     <size>M</size>
-    <type>fiend (devil)</type>
-    <alignment>lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>15</ac>
     <hp>110 (13d8+52)</hp>
-    <speed>30 ft., climb 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft.</speed>
     <init>3</init>
     <str>16</str>
     <dex>17</dex>
@@ -17952,7 +17952,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>15</ac>
     <hp>52 (8d8+16)</hp>
-    <speed>20 ft.</speed>
+    <speed>walk 20 ft.</speed>
     <init>-1</init>
     <str>16</str>
     <dex>8</dex>
@@ -18014,7 +18014,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>1 (1d4-1)</hp>
-    <speed>5 ft., fly 30 ft.</speed>
+    <speed>walk 5 ft., fly 30 ft.</speed>
     <init>2</init>
     <str>2</str>
     <dex>15</dex>
@@ -18045,11 +18045,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Bearded Devil [5.5e]</name>
     <size>M</size>
-    <type>fiend (devil)</type>
-    <alignment>lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>13</ac>
     <hp>58 (9d8+18)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>2</init>
     <str>16</str>
     <dex>15</dex>
@@ -18104,10 +18104,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Behir [5.5e]</name>
     <size>H</size>
     <type>monstrosity</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>17</ac>
     <hp>168 (16d12+64)</hp>
-    <speed>50 ft., climb 50 ft.</speed>
+    <speed>walk 50 ft., climb 50 ft.</speed>
     <init>3</init>
     <str>23</str>
     <dex>16</dex>
@@ -18173,10 +18173,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Berserker</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>13</ac>
     <hp>67 (9d8+27)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>1</init>
     <str>16</str>
     <dex>12</dex>
@@ -18232,7 +18232,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>19 (3d8+6)</hp>
-    <speed>30 ft., climb 30 ft., swim 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft., swim 30 ft.</speed>
     <init>1</init>
     <str>15</str>
     <dex>12</dex>
@@ -18270,11 +18270,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Black Dragon, Wyrmling</sortname>
     <ancestry>Black Dragon</ancestry>
     <size>M</size>
-    <type>dragon (chromatic)</type>
-    <alignment>chaotic evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>17</ac>
     <hp>33 (6d8+6)</hp>
-    <speed>30 ft., fly 60 ft., swim 30 ft.</speed>
+    <speed>walk 30 ft., fly 60 ft., swim 30 ft.</speed>
     <init>4</init>
     <str>15</str>
     <dex>14</dex>
@@ -18337,7 +18337,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>7</ac>
     <hp>68 (8d10+24)</hp>
-    <speed>20 ft., climb 20 ft.</speed>
+    <speed>walk 20 ft., climb 20 ft.</speed>
     <init>-2</init>
     <str>16</str>
     <dex>5</dex>
@@ -18399,10 +18399,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Blink Dog [5.5e]</name>
     <size>M</size>
     <type>fey</type>
-    <alignment>lawful good</alignment>
+    <alignment>Lawful Good</alignment>
     <ac>13</ac>
     <hp>22 (4d8+4)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>3</init>
     <str>12</str>
     <dex>17</dex>
@@ -18445,7 +18445,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>7 (2d6)</hp>
-    <speed>10 ft., fly 60 ft.</speed>
+    <speed>walk 10 ft., fly 60 ft.</speed>
     <init>2</init>
     <str>6</str>
     <dex>14</dex>
@@ -18486,11 +18486,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Blue Dragon, Wyrmling</sortname>
     <ancestry>Blue Dragon</ancestry>
     <size>M</size>
-    <type>dragon (chromatic)</type>
-    <alignment>lawful evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>17</ac>
     <hp>65 (10d8+20)</hp>
-    <speed>30 ft., fly 60 ft., burrow 15 ft.</speed>
+    <speed>walk 30 ft., fly 60 ft., burrow 15 ft.</speed>
     <init>2</init>
     <str>17</str>
     <dex>10</dex>
@@ -18551,7 +18551,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>13 (2d8+4)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>0</init>
     <str>13</str>
     <dex>11</dex>
@@ -18587,11 +18587,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Bone Devil [5.5e]</name>
     <size>L</size>
-    <type>fiend (devil)</type>
-    <alignment>lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>16</ac>
     <hp>161 (17d10+68)</hp>
-    <speed>40 ft., fly 40 ft.</speed>
+    <speed>walk 40 ft., fly 40 ft.</speed>
     <init>7</init>
     <str>18</str>
     <dex>16</dex>
@@ -18660,11 +18660,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Brass Dragon, Wyrmling</sortname>
     <ancestry>Brass Dragon</ancestry>
     <size>M</size>
-    <type>dragon (metallic)</type>
-    <alignment>chaotic good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>15</ac>
     <hp>22 (4d8+4)</hp>
-    <speed>30 ft., fly 60 ft., burrow 15 ft.</speed>
+    <speed>walk 30 ft., fly 60 ft., burrow 15 ft.</speed>
     <init>2</init>
     <str>15</str>
     <dex>10</dex>
@@ -18719,11 +18719,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Bronze Dragon, Wyrmling</sortname>
     <ancestry>Bronze Dragon</ancestry>
     <size>M</size>
-    <type>dragon (metallic)</type>
-    <alignment>lawful good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Lawful Good</alignment>
     <ac>15</ac>
     <hp>39 (6d8+12)</hp>
-    <speed>30 ft., fly 60 ft., swim 30 ft.</speed>
+    <speed>walk 30 ft., fly 60 ft., swim 30 ft.</speed>
     <init>2</init>
     <str>17</str>
     <dex>10</dex>
@@ -18787,7 +18787,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>22 (3d10+6)</hp>
-    <speed>40 ft., climb 30 ft.</speed>
+    <speed>walk 40 ft., climb 30 ft.</speed>
     <init>1</init>
     <str>17</str>
     <dex>12</dex>
@@ -18830,11 +18830,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Bugbear, Stalker</sortname>
     <ancestry>Bugbear</ancestry>
     <size>M</size>
-    <type>fey (goblinoid)</type>
-    <alignment>chaotic evil</alignment>
+    <type>fey (Goblinoid)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>15</ac>
     <hp>65 (10d8+20)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>2</init>
     <str>17</str>
     <dex>14</dex>
@@ -18899,11 +18899,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Bugbear, Warrior</sortname>
     <ancestry>Bugbear</ancestry>
     <size>M</size>
-    <type>fey (goblinoid)</type>
-    <alignment>chaotic evil</alignment>
+    <type>fey (Goblinoid)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>14</ac>
     <hp>33 (6d8+6)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>2</init>
     <str>15</str>
     <dex>14</dex>
@@ -18963,7 +18963,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>17</ac>
     <hp>94 (9d10+45)</hp>
-    <speed>40 ft., burrow 40 ft.</speed>
+    <speed>walk 40 ft., burrow 40 ft.</speed>
     <init>0</init>
     <str>19</str>
     <dex>11</dex>
@@ -19016,7 +19016,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>10</ac>
     <hp>17 (2d10+6)</hp>
-    <speed>50 ft.</speed>
+    <speed>walk 50 ft.</speed>
     <init>-1</init>
     <str>15</str>
     <dex>8</dex>
@@ -19052,7 +19052,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>2 (1d4)</hp>
-    <speed>40 ft., climb 40 ft.</speed>
+    <speed>walk 40 ft., climb 40 ft.</speed>
     <init>2</init>
     <str>3</str>
     <dex>15</dex>
@@ -19092,10 +19092,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Centaur</ancestry>
     <size>L</size>
     <type>fey</type>
-    <alignment>neutral good</alignment>
+    <alignment>Neutral Good</alignment>
     <ac>16</ac>
     <hp>45 (6d10+12)</hp>
-    <speed>50 ft.</speed>
+    <speed>walk 50 ft.</speed>
     <init>2</init>
     <str>18</str>
     <dex>14</dex>
@@ -19155,11 +19155,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Chain Devil [5.5e]</name>
     <size>M</size>
-    <type>fiend (devil)</type>
-    <alignment>lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>15</ac>
     <hp>85 (10d8+40)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>5</init>
     <str>18</str>
     <dex>15</dex>
@@ -19227,10 +19227,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Chimera [5.5e]</name>
     <size>L</size>
     <type>monstrosity</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>14</ac>
     <hp>114 (12d10+48)</hp>
-    <speed>30 ft., fly 60 ft.</speed>
+    <speed>walk 30 ft., fly 60 ft.</speed>
     <init>0</init>
     <str>19</str>
     <dex>11</dex>
@@ -19291,10 +19291,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Chuul [5.5e]</name>
     <size>L</size>
     <type>aberration</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>16</ac>
     <hp>76 (9d10+27)</hp>
-    <speed>30 ft., swim 30 ft.</speed>
+    <speed>walk 30 ft., swim 30 ft.</speed>
     <init>0</init>
     <str>19</str>
     <dex>10</dex>
@@ -19354,7 +19354,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>14</ac>
     <hp>123 (13d10+52)</hp>
-    <speed>20 ft.</speed>
+    <speed>walk 20 ft.</speed>
     <init>4</init>
     <str>20</str>
     <dex>9</dex>
@@ -19428,10 +19428,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Cloaker [5.5e]</name>
     <size>L</size>
     <type>aberration</type>
-    <alignment>chaotic neutral</alignment>
+    <alignment>Chaotic Neutral</alignment>
     <ac>14</ac>
     <hp>91 (14d10+14)</hp>
-    <speed>10 ft., fly 40 ft.</speed>
+    <speed>walk 10 ft., fly 40 ft.</speed>
     <init>5</init>
     <str>17</str>
     <dex>15</dex>
@@ -19494,10 +19494,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Cloud Giant [5.5e]</name>
     <size>H</size>
     <type>giant</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>14</ac>
     <hp>200 (16d12+96)</hp>
-    <speed>40 ft., fly 20 ft.(hover)</speed>
+    <speed>walk 40 ft., fly 20 ft.(hover)</speed>
     <init>4</init>
     <str>27</str>
     <dex>10</dex>
@@ -19567,7 +19567,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>22 (5d6+5)</hp>
-    <speed>20 ft., fly 40 ft.</speed>
+    <speed>walk 20 ft., fly 40 ft.</speed>
     <init>1</init>
     <str>6</str>
     <dex>12</dex>
@@ -19602,10 +19602,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Commoner [5.5e]</name>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>0</init>
     <str>10</str>
     <dex>10</dex>
@@ -19700,7 +19700,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>13 (2d10+2)</hp>
-    <speed>30 ft., swim 30 ft.</speed>
+    <speed>walk 30 ft., swim 30 ft.</speed>
     <init>2</init>
     <str>15</str>
     <dex>14</dex>
@@ -19737,11 +19737,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Copper Dragon Wyrmling [5.5e]</name>
     <size>M</size>
-    <type>dragon (metallic)</type>
-    <alignment>chaotic good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>16</ac>
     <hp>22 (4d8+4)</hp>
-    <speed>30 ft., climb 30 ft., fly 60 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft., fly 60 ft.</speed>
     <init>3</init>
     <str>15</str>
     <dex>12</dex>
@@ -19794,10 +19794,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Couatl [5.5e]</name>
     <size>M</size>
     <type>celestial</type>
-    <alignment>lawful good</alignment>
+    <alignment>Lawful Good</alignment>
     <ac>19</ac>
     <hp>60 (8d8+24)</hp>
-    <speed>30 ft., fly 90 ft.</speed>
+    <speed>walk 30 ft., fly 90 ft.</speed>
     <init>5</init>
     <str>16</str>
     <dex>20</dex>
@@ -19865,7 +19865,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>3 (1d4+1)</hp>
-    <speed>20 ft., swim 20 ft.</speed>
+    <speed>walk 20 ft., swim 20 ft.</speed>
     <init>0</init>
     <str>6</str>
     <dex>11</dex>
@@ -19907,7 +19907,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>13 (2d10+2)</hp>
-    <speed>20 ft., swim 30 ft.</speed>
+    <speed>walk 20 ft., swim 30 ft.</speed>
     <init>0</init>
     <str>15</str>
     <dex>10</dex>
@@ -19947,10 +19947,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Cultist</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>12</ac>
     <hp>9 (2d8)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>1</init>
     <str>11</str>
     <dex>12</dex>
@@ -20034,10 +20034,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Cultist</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>13</ac>
     <hp>44 (8d8+8)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>2</init>
     <str>11</str>
     <dex>14</dex>
@@ -20137,7 +20137,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>22 (5d6+5)</hp>
-    <speed>10 ft., fly 30 ft.</speed>
+    <speed>walk 10 ft., fly 30 ft.</speed>
     <init>3</init>
     <str>16</str>
     <dex>12</dex>
@@ -20180,10 +20180,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Death Dog [5.5e]</name>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>12</ac>
     <hp>39 (6d8+12)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>2</init>
     <str>15</str>
     <dex>14</dex>
@@ -20236,7 +20236,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>4 (1d8)</hp>
-    <speed>50 ft.</speed>
+    <speed>walk 50 ft.</speed>
     <init>3</init>
     <str>11</str>
     <dex>16</dex>
@@ -20272,11 +20272,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Deva [5.5e]</name>
     <size>M</size>
-    <type>celestial (angel)</type>
-    <alignment>lawful good</alignment>
+    <type>celestial (Angel)</type>
+    <alignment>Lawful Good</alignment>
     <ac>17</ac>
     <hp>229 (27d8+108)</hp>
-    <speed>30 ft., fly 90 ft.(hover)</speed>
+    <speed>walk 30 ft., fly 90 ft.(hover)</speed>
     <init>4</init>
     <str>18</str>
     <dex>18</dex>
@@ -20358,7 +20358,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>14</ac>
     <hp>22 (3d10+6)</hp>
-    <speed>50 ft.</speed>
+    <speed>walk 50 ft.</speed>
     <init>2</init>
     <str>17</str>
     <dex>15</dex>
@@ -20394,11 +20394,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Djinni [5.5e]</name>
     <size>L</size>
-    <type>elemental (genie)</type>
-    <alignment>chaotic good</alignment>
+    <type>elemental (Genie)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>17</ac>
     <hp>218 (19d10+114)</hp>
-    <speed>30 ft., fly 90 ft.(hover)</speed>
+    <speed>walk 30 ft., fly 90 ft.(hover)</speed>
     <init>2</init>
     <str>21</str>
     <dex>15</dex>
@@ -20477,10 +20477,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Doppelganger [5.5e]</name>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>14</ac>
     <hp>52 (8d8+16)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>4</init>
     <str>11</str>
     <dex>18</dex>
@@ -20551,7 +20551,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>10</ac>
     <hp>15 (2d10+4)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>0</init>
     <str>18</str>
     <dex>10</dex>
@@ -20583,10 +20583,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Dragon Turtle [5.5e]</name>
     <size>G</size>
     <type>dragon</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>20</ac>
     <hp>356 (23d20+115)</hp>
-    <speed>20 ft., swim 50 ft.</speed>
+    <speed>walk 20 ft., swim 50 ft.</speed>
     <init>6</init>
     <str>25</str>
     <dex>10</dex>
@@ -20648,11 +20648,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Dretch</sortname>
     <ancestry>Dretch</ancestry>
     <size>S</size>
-    <type>fiend (demon)</type>
-    <alignment>chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>11</ac>
     <hp>18 (4d6+4)</hp>
-    <speed>20 ft.</speed>
+    <speed>walk 20 ft.</speed>
     <init>0</init>
     <str>12</str>
     <dex>11</dex>
@@ -20694,10 +20694,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Drider [5.5e]</name>
     <size>L</size>
     <type>monstrosity</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>19</ac>
     <hp>123 (13d10+52)</hp>
-    <speed>30 ft., climb 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft.</speed>
     <init>4</init>
     <str>16</str>
     <dex>19</dex>
@@ -20773,10 +20773,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Druid [5.5e]</name>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>13</ac>
     <hp>44 (8d8+8)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>1</init>
     <str>10</str>
     <dex>12</dex>
@@ -20853,10 +20853,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Dryad [5.5e]</name>
     <size>M</size>
     <type>fey</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>16</ac>
     <hp>22 (5d8)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>1</init>
     <str>10</str>
     <dex>12</dex>
@@ -20935,10 +20935,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Mephit</ancestry>
     <size>S</size>
     <type>elemental</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>12</ac>
     <hp>17 (5d6)</hp>
-    <speed>30 ft., fly 30 ft.</speed>
+    <speed>walk 30 ft., fly 30 ft.</speed>
     <init>2</init>
     <str>5</str>
     <dex>14</dex>
@@ -21000,7 +21000,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>4 (1d6+1)</hp>
-    <speed>10 ft., fly 60 ft.</speed>
+    <speed>walk 10 ft., fly 60 ft.</speed>
     <init>2</init>
     <str>6</str>
     <dex>15</dex>
@@ -21035,10 +21035,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Elemental</ancestry>
     <size>L</size>
     <type>elemental</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>17</ac>
     <hp>147 (14d10+70)</hp>
-    <speed>30 ft., burrow 30 ft.</speed>
+    <speed>walk 30 ft., burrow 30 ft.</speed>
     <init>-1</init>
     <str>20</str>
     <dex>8</dex>
@@ -21100,11 +21100,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Efreeti [5.5e]</name>
     <size>L</size>
-    <type>elemental (genie)</type>
-    <alignment>neutral</alignment>
+    <type>elemental (Genie)</type>
+    <alignment>Neutral</alignment>
     <ac>17</ac>
     <hp>212 (17d10+119)</hp>
-    <speed>40 ft., fly 60 ft.(hover)</speed>
+    <speed>walk 40 ft., fly 60 ft.(hover)</speed>
     <init>1</init>
     <str>22</str>
     <dex>12</dex>
@@ -21179,7 +21179,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>76 (8d12+24)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>0</init>
     <str>22</str>
     <dex>9</dex>
@@ -21225,7 +21225,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>10</ac>
     <hp>11 (2d10)</hp>
-    <speed>50 ft.</speed>
+    <speed>walk 50 ft.</speed>
     <init>0</init>
     <str>16</str>
     <dex>10</dex>
@@ -21258,11 +21258,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Erinyes [5.5e]</name>
     <size>M</size>
-    <type>fiend (devil)</type>
-    <alignment>lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>18</ac>
     <hp>178 (21d8+84)</hp>
-    <speed>30 ft., fly 60 ft.</speed>
+    <speed>walk 30 ft., fly 60 ft.</speed>
     <init>7</init>
     <str>18</str>
     <dex>16</dex>
@@ -21333,10 +21333,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Ettercap [5.5e]</name>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>13</ac>
     <hp>44 (8d8+8)</hp>
-    <speed>30 ft., climb 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft.</speed>
     <init>2</init>
     <str>14</str>
     <dex>15</dex>
@@ -21407,10 +21407,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Ettin [5.5e]</name>
     <size>L</size>
     <type>giant</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>12</ac>
     <hp>85 (10d10+30)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>-1</init>
     <str>21</str>
     <dex>8</dex>
@@ -21478,10 +21478,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Elemental</ancestry>
     <size>L</size>
     <type>elemental</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>13</ac>
     <hp>93 (11d10+33)</hp>
-    <speed>50 ft.</speed>
+    <speed>walk 50 ft.</speed>
     <init>3</init>
     <str>10</str>
     <dex>17</dex>
@@ -21553,10 +21553,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Giant</ancestry>
     <size>H</size>
     <type>giant</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>18</ac>
     <hp>162 (13d12+78)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>4</init>
     <str>25</str>
     <dex>9</dex>
@@ -21613,10 +21613,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Flesh Golem [5.5e]</name>
     <size>M</size>
     <type>construct</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>9</ac>
     <hp>127 (15d8+60)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>0</init>
     <str>19</str>
     <dex>9</dex>
@@ -21695,7 +21695,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>14</ac>
     <hp>5 (2d4)</hp>
-    <speed>30 ft., fly 60 ft., swim 30 ft.</speed>
+    <speed>walk 30 ft., fly 60 ft., swim 30 ft.</speed>
     <init>2</init>
     <str>4</str>
     <dex>15</dex>
@@ -21740,7 +21740,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>1 (1d4-1)</hp>
-    <speed>20 ft., swim 20 ft.</speed>
+    <speed>walk 20 ft., swim 20 ft.</speed>
     <init>1</init>
     <str>1</str>
     <dex>13</dex>
@@ -21783,10 +21783,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Giant</ancestry>
     <size>H</size>
     <type>giant</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>15</ac>
     <hp>149 (13d12+65)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>3</init>
     <str>23</str>
     <dex>9</dex>
@@ -21847,10 +21847,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Gargoyle [5.5e]</name>
     <size>M</size>
     <type>elemental</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>15</ac>
     <hp>67 (9d8+27)</hp>
-    <speed>30 ft., fly 60 ft.</speed>
+    <speed>walk 30 ft., fly 60 ft.</speed>
     <init>2</init>
     <str>15</str>
     <dex>11</dex>
@@ -21925,7 +21925,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>6</ac>
     <hp>63 (6d10+30)</hp>
-    <speed>15 ft.</speed>
+    <speed>walk 15 ft.</speed>
     <init>-3</init>
     <str>14</str>
     <dex>3</dex>
@@ -21990,10 +21990,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Ghast</ancestry>
     <size>M</size>
     <type>undead</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>13</ac>
     <hp>36 (8d8)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>3</init>
     <str>16</str>
     <dex>17</dex>
@@ -22046,10 +22046,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Ghost [5.5e]</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>11</ac>
     <hp>45 (10d8)</hp>
-    <speed>5 ft., fly 40 ft.(hover)</speed>
+    <speed>walk 5 ft., fly 40 ft.(hover)</speed>
     <init>1</init>
     <str>7</str>
     <dex>13</dex>
@@ -22121,10 +22121,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Ghoul</ancestry>
     <size>M</size>
     <type>undead</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>12</ac>
     <hp>22 (5d8)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>2</init>
     <str>13</str>
     <dex>15</dex>
@@ -22181,7 +22181,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>168 (16d12+64)</hp>
-    <speed>40 ft., climb 40 ft.</speed>
+    <speed>walk 40 ft., climb 40 ft.</speed>
     <init>5</init>
     <str>23</str>
     <dex>14</dex>
@@ -22233,7 +22233,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>15 (2d8+6)</hp>
-    <speed>30 ft., burrow 10 ft.</speed>
+    <speed>walk 30 ft., burrow 10 ft.</speed>
     <init>0</init>
     <str>13</str>
     <dex>10</dex>
@@ -22271,7 +22271,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>22 (4d10)</hp>
-    <speed>10 ft., fly 60 ft.</speed>
+    <speed>walk 10 ft., fly 60 ft.</speed>
     <init>3</init>
     <str>15</str>
     <dex>16</dex>
@@ -22308,7 +22308,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>42 (5d10+15)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>0</init>
     <str>17</str>
     <dex>10</dex>
@@ -22351,7 +22351,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>14</ac>
     <hp>9 (2d6+2)</hp>
-    <speed>30 ft., climb 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft.</speed>
     <init>2</init>
     <str>5</str>
     <dex>14</dex>
@@ -22388,7 +22388,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>60 (8d12+8)</hp>
-    <speed>30 ft., swim 30 ft.</speed>
+    <speed>walk 30 ft., swim 30 ft.</speed>
     <init>2</init>
     <str>19</str>
     <dex>14</dex>
@@ -22433,7 +22433,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>15</ac>
     <hp>13 (3d8)</hp>
-    <speed>30 ft., swim 30 ft.</speed>
+    <speed>walk 30 ft., swim 30 ft.</speed>
     <init>1</init>
     <str>13</str>
     <dex>13</dex>
@@ -22473,7 +22473,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>14</ac>
     <hp>85 (9d12+27)</hp>
-    <speed>30 ft., swim 50 ft.</speed>
+    <speed>walk 30 ft., swim 50 ft.</speed>
     <init>0</init>
     <str>21</str>
     <dex>9</dex>
@@ -22521,10 +22521,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Eagle</ancestry>
     <size>L</size>
     <type>celestial</type>
-    <alignment>neutral good</alignment>
+    <alignment>Neutral Good</alignment>
     <ac>13</ac>
     <hp>26 (4d10+4)</hp>
-    <speed>10 ft., fly 80 ft.</speed>
+    <speed>walk 10 ft., fly 80 ft.</speed>
     <init>3</init>
     <str>16</str>
     <dex>17</dex>
@@ -22567,10 +22567,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Elk</ancestry>
     <size>H</size>
     <type>celestial</type>
-    <alignment>neutral good</alignment>
+    <alignment>Neutral Good</alignment>
     <ac>14</ac>
     <hp>42 (5d12+10)</hp>
-    <speed>60 ft.</speed>
+    <speed>walk 60 ft.</speed>
     <init>6</init>
     <str>19</str>
     <dex>18</dex>
@@ -22615,7 +22615,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>4 (1d6+1)</hp>
-    <speed>30 ft., climb 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft.</speed>
     <init>0</init>
     <str>8</str>
     <dex>10</dex>
@@ -22658,7 +22658,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>18 (4d8)</hp>
-    <speed>30 ft., swim 30 ft.</speed>
+    <speed>walk 30 ft., swim 30 ft.</speed>
     <init>1</init>
     <str>12</str>
     <dex>13</dex>
@@ -22710,7 +22710,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>19 (3d10+3)</hp>
-    <speed>40 ft., climb 30 ft.</speed>
+    <speed>walk 40 ft., climb 30 ft.</speed>
     <init>1</init>
     <str>17</str>
     <dex>13</dex>
@@ -22751,7 +22751,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>45 (6d10+12)</hp>
-    <speed>50 ft.</speed>
+    <speed>walk 50 ft.</speed>
     <init>2</init>
     <str>16</str>
     <dex>14</dex>
@@ -22794,7 +22794,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>19 (3d10+3)</hp>
-    <speed>40 ft., climb 40 ft.</speed>
+    <speed>walk 40 ft., climb 40 ft.</speed>
     <init>1</init>
     <str>15</str>
     <dex>12</dex>
@@ -22836,7 +22836,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>45 (7d10+7)</hp>
-    <speed>10 ft., swim 60 ft.</speed>
+    <speed>walk 10 ft., swim 60 ft.</speed>
     <init>1</init>
     <str>17</str>
     <dex>13</dex>
@@ -22880,10 +22880,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Owl</ancestry>
     <size>L</size>
     <type>celestial</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>12</ac>
     <hp>19 (3d10+3)</hp>
-    <speed>5 ft., fly 60 ft.</speed>
+    <speed>walk 5 ft., fly 60 ft.</speed>
     <init>2</init>
     <str>13</str>
     <dex>15</dex>
@@ -22936,7 +22936,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>7 (2d6)</hp>
-    <speed>30 ft., climb 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft.</speed>
     <init>3</init>
     <str>7</str>
     <dex>16</dex>
@@ -22979,7 +22979,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>15</ac>
     <hp>52 (7d10+14)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>1</init>
     <str>16</str>
     <dex>13</dex>
@@ -23027,7 +23027,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>14</ac>
     <hp>16 (3d10)</hp>
-    <speed>5 ft., swim 40 ft.</speed>
+    <speed>walk 5 ft., swim 40 ft.</speed>
     <init>1</init>
     <str>15</str>
     <dex>12</dex>
@@ -23073,7 +23073,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>92 (8d12+40)</hp>
-    <speed>5 ft., swim 60 ft.</speed>
+    <speed>walk 5 ft., swim 60 ft.</speed>
     <init>3</init>
     <str>23</str>
     <dex>11</dex>
@@ -23119,7 +23119,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>14</ac>
     <hp>26 (4d10+4)</hp>
-    <speed>30 ft., climb 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft.</speed>
     <init>3</init>
     <str>14</str>
     <dex>16</dex>
@@ -23172,7 +23172,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>39 (6d10+6)</hp>
-    <speed>30 ft., swim 30 ft.</speed>
+    <speed>walk 30 ft., swim 30 ft.</speed>
     <init>1</init>
     <str>15</str>
     <dex>13</dex>
@@ -23224,7 +23224,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>14</ac>
     <hp>11 (2d8+2)</hp>
-    <speed>40 ft., swim 40 ft.</speed>
+    <speed>walk 40 ft., swim 40 ft.</speed>
     <init>4</init>
     <str>10</str>
     <dex>18</dex>
@@ -23261,10 +23261,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Vulture</ancestry>
     <size>L</size>
     <type>monstrosity</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>10</ac>
     <hp>25 (3d10+9)</hp>
-    <speed>10 ft., fly 60 ft.</speed>
+    <speed>walk 10 ft., fly 60 ft.</speed>
     <init>0</init>
     <str>15</str>
     <dex>10</dex>
@@ -23308,7 +23308,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>22 (5d8)</hp>
-    <speed>10 ft., fly 50 ft.</speed>
+    <speed>walk 10 ft., fly 50 ft.</speed>
     <init>2</init>
     <str>10</str>
     <dex>14</dex>
@@ -23351,7 +23351,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>9 (2d8)</hp>
-    <speed>40 ft., climb 30 ft.</speed>
+    <speed>walk 40 ft., climb 30 ft.</speed>
     <init>3</init>
     <str>11</str>
     <dex>17</dex>
@@ -23389,7 +23389,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>11 (2d8+2)</hp>
-    <speed>40 ft., climb 40 ft.</speed>
+    <speed>walk 40 ft., climb 40 ft.</speed>
     <init>3</init>
     <str>12</str>
     <dex>16</dex>
@@ -23428,10 +23428,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Gibbering Mouther [5.5e]</name>
     <size>M</size>
     <type>aberration</type>
-    <alignment>chaotic neutral</alignment>
+    <alignment>Chaotic Neutral</alignment>
     <ac>9</ac>
     <hp>52 (7d8+21)</hp>
-    <speed>20 ft., swim 20 ft.</speed>
+    <speed>walk 20 ft., swim 20 ft.</speed>
     <init>-1</init>
     <str>10</str>
     <dex>8</dex>
@@ -23495,11 +23495,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Glabrezu [5.5e]</name>
     <size>L</size>
-    <type>fiend (demon)</type>
-    <alignment>chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>17</ac>
     <hp>189 (18d10+90)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>6</init>
     <str>20</str>
     <dex>15</dex>
@@ -23565,10 +23565,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Gladiator [5.5e]</name>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>16</ac>
     <hp>112 (15d8+45)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>5</init>
     <str>18</str>
     <dex>15</dex>
@@ -23641,10 +23641,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Gnoll</ancestry>
     <size>M</size>
     <type>fiend</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>15</ac>
     <hp>27 (6d8)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>1</init>
     <str>14</str>
     <dex>12</dex>
@@ -23701,7 +23701,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
-    <speed>40 ft., climb 30 ft.</speed>
+    <speed>walk 40 ft., climb 30 ft.</speed>
     <init>0</init>
     <str>11</str>
     <dex>10</dex>
@@ -23737,11 +23737,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Goblin, Boss</sortname>
     <ancestry>Goblin</ancestry>
     <size>S</size>
-    <type>fey (goblinoid)</type>
-    <alignment>chaotic neutral</alignment>
+    <type>fey (Goblinoid)</type>
+    <alignment>Chaotic Neutral</alignment>
     <ac>17</ac>
     <hp>21 (6d6)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>2</init>
     <str>10</str>
     <dex>15</dex>
@@ -23812,11 +23812,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Goblin, Minion</sortname>
     <ancestry>Goblin</ancestry>
     <size>S</size>
-    <type>fey (goblinoid)</type>
-    <alignment>chaotic neutral</alignment>
+    <type>fey (Goblinoid)</type>
+    <alignment>Chaotic Neutral</alignment>
     <ac>12</ac>
     <hp>7 (2d6)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>2</init>
     <str>8</str>
     <dex>15</dex>
@@ -23870,11 +23870,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Goblin, Warrior</sortname>
     <ancestry>Goblin</ancestry>
     <size>S</size>
-    <type>fey (goblinoid)</type>
-    <alignment>chaotic neutral</alignment>
+    <type>fey (Goblinoid)</type>
+    <alignment>Chaotic Neutral</alignment>
     <ac>15</ac>
     <hp>10 (3d6)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>2</init>
     <str>8</str>
     <dex>15</dex>
@@ -23935,11 +23935,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Gold Dragon Wyrmling [5.5e]</name>
     <size>M</size>
-    <type>dragon (metallic)</type>
-    <alignment>lawful good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Lawful Good</alignment>
     <ac>17</ac>
     <hp>60 (8d8+24)</hp>
-    <speed>30 ft., fly 60 ft., swim 30 ft.</speed>
+    <speed>walk 30 ft., fly 60 ft., swim 30 ft.</speed>
     <init>4</init>
     <str>19</str>
     <dex>14</dex>
@@ -24007,7 +24007,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>19</ac>
     <hp>114 (12d10+48)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>0</init>
     <str>20</str>
     <dex>11</dex>
@@ -24075,7 +24075,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>9</ac>
     <hp>22 (3d8+9)</hp>
-    <speed>10 ft., climb 10 ft.</speed>
+    <speed>walk 10 ft., climb 10 ft.</speed>
     <init>-2</init>
     <str>12</str>
     <dex>6</dex>
@@ -24121,11 +24121,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Green Dragon Wyrmling [5.5e]</name>
     <size>M</size>
-    <type>dragon (chromatic)</type>
-    <alignment>lawful evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>17</ac>
     <hp>38 (7d8+7)</hp>
-    <speed>30 ft., fly 60 ft., swim 30 ft.</speed>
+    <speed>walk 30 ft., fly 60 ft., swim 30 ft.</speed>
     <init>3</init>
     <str>15</str>
     <dex>12</dex>
@@ -24187,10 +24187,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Hag</ancestry>
     <size>M</size>
     <type>fey</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>17</ac>
     <hp>82 (11d8+33)</hp>
-    <speed>30 ft., swim 30 ft.</speed>
+    <speed>walk 30 ft., swim 30 ft.</speed>
     <init>1</init>
     <str>18</str>
     <dex>12</dex>
@@ -24270,7 +24270,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>14</ac>
     <hp>54 (12d8)</hp>
-    <speed>30 ft., climb 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft.</speed>
     <init>2</init>
     <str>14</str>
     <dex>14</dex>
@@ -24326,7 +24326,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>59 (7d10+21)</hp>
-    <speed>30 ft., fly 80 ft.</speed>
+    <speed>walk 30 ft., fly 80 ft.</speed>
     <init>2</init>
     <str>18</str>
     <dex>15</dex>
@@ -24375,10 +24375,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Grimlock [5.5e]</name>
     <size>M</size>
     <type>aberration</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>11</ac>
     <hp>11 (2d8+2)</hp>
-    <speed>30 ft., climb 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft.</speed>
     <init>1</init>
     <str>16</str>
     <dex>12</dex>
@@ -24426,10 +24426,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Guard</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>16</ac>
     <hp>11 (2d8+2)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>1</init>
     <str>13</str>
     <dex>12</dex>
@@ -24482,10 +24482,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Guard</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>18</ac>
     <hp>75 (10d8+30)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>4</init>
     <str>18</str>
     <dex>14</dex>
@@ -24547,10 +24547,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Naga</ancestry>
     <size>L</size>
     <type>celestial</type>
-    <alignment>lawful good</alignment>
+    <alignment>Lawful Good</alignment>
     <ac>18</ac>
     <hp>136 (16d10+48)</hp>
-    <speed>40 ft., climb 40 ft., swim 40 ft.</speed>
+    <speed>walk 40 ft., climb 40 ft., swim 40 ft.</speed>
     <init>4</init>
     <str>19</str>
     <dex>18</dex>
@@ -24625,10 +24625,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Half-Dragon [5.5e]</name>
     <size>M</size>
     <type>dragon</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>18</ac>
     <hp>105 (14d8+42)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>5</init>
     <str>19</str>
     <dex>14</dex>
@@ -24689,10 +24689,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Harpy [5.5e]</name>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>11</ac>
     <hp>38 (7d8+7)</hp>
-    <speed>20 ft., fly 40 ft.</speed>
+    <speed>walk 20 ft., fly 40 ft.</speed>
     <init>1</init>
     <str>12</str>
     <dex>13</dex>
@@ -24741,7 +24741,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>1 (1d4-1)</hp>
-    <speed>10 ft., fly 60 ft.</speed>
+    <speed>walk 10 ft., fly 60 ft.</speed>
     <init>3</init>
     <str>5</str>
     <dex>16</dex>
@@ -24774,10 +24774,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Hell Hound [5.5e]</name>
     <size>M</size>
     <type>fiend</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>15</ac>
     <hp>58 (9d8+18)</hp>
-    <speed>50 ft.</speed>
+    <speed>walk 50 ft.</speed>
     <init>1</init>
     <str>17</str>
     <dex>12</dex>
@@ -24828,11 +24828,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Hezrou [5.5e]</name>
     <size>L</size>
-    <type>fiend (demon)</type>
-    <alignment>chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>18</ac>
     <hp>157 (15d10+75)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>6</init>
     <str>19</str>
     <dex>17</dex>
@@ -24908,10 +24908,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Giant</ancestry>
     <size>H</size>
     <type>giant</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>13</ac>
     <hp>105 (10d12+40)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>2</init>
     <str>21</str>
     <dex>8</dex>
@@ -24966,7 +24966,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>26 (4d10+4)</hp>
-    <speed>40 ft., fly 60 ft.</speed>
+    <speed>walk 40 ft., fly 60 ft.</speed>
     <init>1</init>
     <str>17</str>
     <dex>13</dex>
@@ -25022,7 +25022,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>14</ac>
     <hp>82 (11d10+22)</hp>
-    <speed>30 ft., swim 30 ft.</speed>
+    <speed>walk 30 ft., swim 30 ft.</speed>
     <init>-1</init>
     <str>21</str>
     <dex>7</dex>
@@ -25065,11 +25065,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Hobgoblin, Captain</sortname>
     <ancestry>Hobgoblin</ancestry>
     <size>M</size>
-    <type>fey (goblinoid)</type>
-    <alignment>lawful evil</alignment>
+    <type>fey (Goblinoid)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>17</ac>
     <hp>58 (9d8+18)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>4</init>
     <str>15</str>
     <dex>14</dex>
@@ -25145,11 +25145,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Hobgoblin Warrior [5.5e]</name>
     <size>M</size>
-    <type>fey (goblinoid)</type>
-    <alignment>lawful evil</alignment>
+    <type>fey (Goblinoid)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>18</ac>
     <hp>11 (2d8+2)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>3</init>
     <str>13</str>
     <dex>12</dex>
@@ -25220,10 +25220,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Homunculus [5.5e]</name>
     <size>T</size>
     <type>construct</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>13</ac>
     <hp>4 (1d4+2)</hp>
-    <speed>20 ft., fly 40 ft.</speed>
+    <speed>walk 20 ft., fly 40 ft.</speed>
     <init>2</init>
     <str>4</str>
     <dex>15</dex>
@@ -25273,11 +25273,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Horned Devil [5.5e]</name>
     <size>L</size>
-    <type>fiend (devil)</type>
-    <alignment>lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>18</ac>
     <hp>199 (19d10+95)</hp>
-    <speed>30 ft., fly 60 ft.</speed>
+    <speed>walk 30 ft., fly 60 ft.</speed>
     <init>7</init>
     <str>22</str>
     <dex>17</dex>
@@ -25346,7 +25346,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>45 (6d10+12)</hp>
-    <speed>5 ft., swim 40 ft.</speed>
+    <speed>walk 5 ft., swim 40 ft.</speed>
     <init>2</init>
     <str>18</str>
     <dex>14</dex>
@@ -25386,7 +25386,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>15</ac>
     <hp>184 (16d12+80)</hp>
-    <speed>40 ft., swim 40 ft.</speed>
+    <speed>walk 40 ft., swim 40 ft.</speed>
     <init>4</init>
     <str>20</str>
     <dex>12</dex>
@@ -25453,7 +25453,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>5 (1d8+1)</hp>
-    <speed>50 ft.</speed>
+    <speed>walk 50 ft.</speed>
     <init>1</init>
     <str>11</str>
     <dex>13</dex>
@@ -25489,11 +25489,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Ice Devil [5.5e]</name>
     <size>L</size>
-    <type>fiend (devil)</type>
-    <alignment>lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>18</ac>
     <hp>228 (24d10+96)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>7</init>
     <str>21</str>
     <dex>14</dex>
@@ -25564,10 +25564,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Mephit</ancestry>
     <size>S</size>
     <type>elemental</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>11</ac>
     <hp>21 (6d6)</hp>
-    <speed>30 ft., fly 30 ft.</speed>
+    <speed>walk 30 ft., fly 30 ft.</speed>
     <init>1</init>
     <str>7</str>
     <dex>13</dex>
@@ -25626,11 +25626,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Imp [5.5e]</name>
     <size>T</size>
-    <type>fiend (devil)</type>
-    <alignment>lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>13</ac>
     <hp>21 (6d4+6)</hp>
-    <speed>20 ft., fly 40 ft.</speed>
+    <speed>walk 20 ft., fly 40 ft.</speed>
     <init>3</init>
     <str>6</str>
     <dex>17</dex>
@@ -25683,10 +25683,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Incubus [5.5e]</name>
     <size>M</size>
     <type>fiend</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>15</ac>
     <hp>66 (12d8+12)</hp>
-    <speed>30 ft., fly 60 ft.</speed>
+    <speed>walk 30 ft., fly 60 ft.</speed>
     <init>3</init>
     <str>8</str>
     <dex>17</dex>
@@ -25760,10 +25760,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Invisible Stalker [5.5e]</name>
     <size>L</size>
     <type>elemental</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>14</ac>
     <hp>97 (13d10+26)</hp>
-    <speed>50 ft., fly 50 ft.(hover)</speed>
+    <speed>walk 50 ft., fly 50 ft.(hover)</speed>
     <init>7</init>
     <str>16</str>
     <dex>19</dex>
@@ -25831,7 +25831,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>20</ac>
     <hp>252 (24d10+120)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>10</init>
     <str>24</str>
     <dex>9</dex>
@@ -25909,7 +25909,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>3 (1d6)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>2</init>
     <str>8</str>
     <dex>15</dex>
@@ -25945,7 +25945,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>90 (12d12+12)</hp>
-    <speed>5 ft., swim 60 ft.</speed>
+    <speed>walk 5 ft., swim 60 ft.</speed>
     <init>2</init>
     <str>19</str>
     <dex>14</dex>
@@ -25984,10 +25984,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Knight</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>18</ac>
     <hp>52 (8d8+16)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>0</init>
     <str>16</str>
     <dex>11</dex>
@@ -26057,10 +26057,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Kobold</ancestry>
     <size>S</size>
     <type>dragon</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>14</ac>
     <hp>7 (3d6-3)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>2</init>
     <str>7</str>
     <dex>15</dex>
@@ -26113,11 +26113,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Kraken [5.5e]</name>
     <size>G</size>
-    <type>monstrosity (titan)</type>
-    <alignment>chaotic evil</alignment>
+    <type>monstrosity (Titan)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>18</ac>
     <hp>481 (26d20+208)</hp>
-    <speed>30 ft., swim 120 ft.</speed>
+    <speed>walk 30 ft., swim 120 ft.</speed>
     <init>14</init>
     <str>30</str>
     <dex>11</dex>
@@ -26229,10 +26229,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Lamia [5.5e]</name>
     <size>L</size>
     <type>fiend</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>13</ac>
     <hp>97 (13d10+26)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>1</init>
     <str>16</str>
     <dex>13</dex>
@@ -26305,11 +26305,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Lemure</sortname>
     <ancestry>Lemure</ancestry>
     <size>M</size>
-    <type>fiend (devil)</type>
-    <alignment>lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>9</ac>
     <hp>9 (2d8)</hp>
-    <speed>20 ft.</speed>
+    <speed>walk 20 ft.</speed>
     <init>-2</init>
     <str>10</str>
     <dex>5</dex>
@@ -26349,11 +26349,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Lich [5.5e]</name>
     <size>M</size>
-    <type>undead (wizard)</type>
-    <alignment>neutral evil</alignment>
+    <type>undead (Wizard)</type>
+    <alignment>Neutral Evil</alignment>
     <ac>20</ac>
     <hp>315 (42d8+126)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>17</init>
     <str>11</str>
     <dex>16</dex>
@@ -26480,7 +26480,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>22 (4d10)</hp>
-    <speed>50 ft.</speed>
+    <speed>walk 50 ft.</speed>
     <init>2</init>
     <str>17</str>
     <dex>15</dex>
@@ -26532,7 +26532,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>10</ac>
     <hp>2 (1d4)</hp>
-    <speed>20 ft., climb 20 ft.</speed>
+    <speed>walk 20 ft., climb 20 ft.</speed>
     <init>0</init>
     <str>2</str>
     <dex>11</dex>
@@ -26570,10 +26570,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Mage</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>15</ac>
     <hp>81 (18d8)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>2</init>
     <str>9</str>
     <dex>14</dex>
@@ -26665,10 +26665,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Mephit</ancestry>
     <size>S</size>
     <type>elemental</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>11</ac>
     <hp>18 (4d6+4)</hp>
-    <speed>30 ft., fly 30 ft.</speed>
+    <speed>walk 30 ft., fly 30 ft.</speed>
     <init>1</init>
     <str>8</str>
     <dex>12</dex>
@@ -26720,10 +26720,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Magmin [5.5e]</name>
     <size>S</size>
     <type>elemental</type>
-    <alignment>chaotic neutral</alignment>
+    <alignment>Chaotic Neutral</alignment>
     <ac>14</ac>
     <hp>13 (3d6+3)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>2</init>
     <str>7</str>
     <dex>15</dex>
@@ -26770,7 +26770,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>126 (11d12+55)</hp>
-    <speed>50 ft.</speed>
+    <speed>walk 50 ft.</speed>
     <init>3</init>
     <str>24</str>
     <dex>9</dex>
@@ -26812,10 +26812,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Manticore [5.5e]</name>
     <size>L</size>
     <type>monstrosity</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>14</ac>
     <hp>68 (8d10+24)</hp>
-    <speed>30 ft., fly 50 ft.</speed>
+    <speed>walk 30 ft., fly 50 ft.</speed>
     <init>3</init>
     <str>17</str>
     <dex>16</dex>
@@ -26874,11 +26874,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Marilith [5.5e]</name>
     <size>L</size>
-    <type>fiend (demon)</type>
-    <alignment>chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>16</ac>
     <hp>220 (21d10+105)</hp>
-    <speed>40 ft., climb 40 ft.</speed>
+    <speed>walk 40 ft., climb 40 ft.</speed>
     <init>10</init>
     <str>18</str>
     <dex>20</dex>
@@ -26953,7 +26953,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>5 (1d8+1)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>2</init>
     <str>13</str>
     <dex>14</dex>
@@ -26986,10 +26986,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Medusa [5.5e]</name>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>15</ac>
     <hp>127 (17d8+51)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>6</init>
     <str>10</str>
     <dex>17</dex>
@@ -27062,10 +27062,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Merfolk</ancestry>
     <size>M</size>
     <type>elemental</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>11</ac>
     <hp>11 (2d8+2)</hp>
-    <speed>10 ft., swim 40 ft.</speed>
+    <speed>walk 10 ft., swim 40 ft.</speed>
     <init>1</init>
     <str>10</str>
     <dex>13</dex>
@@ -27112,10 +27112,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Merrow [5.5e]</name>
     <size>L</size>
     <type>monstrosity</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>13</ac>
     <hp>45 (6d10+12)</hp>
-    <speed>10 ft., swim 40 ft.</speed>
+    <speed>walk 10 ft., swim 40 ft.</speed>
     <init>2</init>
     <str>18</str>
     <dex>15</dex>
@@ -27172,10 +27172,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Mimic [5.5e]</name>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>12</ac>
     <hp>58 (9d8+18)</hp>
-    <speed>20 ft.</speed>
+    <speed>walk 20 ft.</speed>
     <init>3</init>
     <str>17</str>
     <dex>12</dex>
@@ -27271,10 +27271,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Minotaur of Baphomet [5.5e]</name>
     <size>L</size>
     <type>monstrosity</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>14</ac>
     <hp>85 (10d10+30)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>0</init>
     <str>18</str>
     <dex>11</dex>
@@ -27332,10 +27332,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Skeleton</ancestry>
     <size>L</size>
     <type>undead</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>12</ac>
     <hp>45 (6d10+12)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>0</init>
     <str>18</str>
     <dex>11</dex>
@@ -27390,7 +27390,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>10</ac>
     <hp>11 (2d8+2)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>0</init>
     <str>14</str>
     <dex>10</dex>
@@ -27429,10 +27429,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Mummy</ancestry>
     <size>S</size>
     <type>undead</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>11</ac>
     <hp>58 (9d8+18)</hp>
-    <speed>20 ft.</speed>
+    <speed>walk 20 ft.</speed>
     <init>-1</init>
     <str>16</str>
     <dex>8</dex>
@@ -27503,10 +27503,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Mummy Lord [5.5e]</name>
     <size>S</size>
     <type>undead</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>17</ac>
     <hp>187 (25d8+75)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>10</init>
     <str>18</str>
     <dex>10</dex>
@@ -27639,11 +27639,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Nalfeshnee [5.5e]</name>
     <size>L</size>
-    <type>fiend (demon)</type>
-    <alignment>chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>18</ac>
     <hp>184 (16d10+96)</hp>
-    <speed>20 ft., fly 30 ft.</speed>
+    <speed>walk 20 ft., fly 30 ft.</speed>
     <init>5</init>
     <str>21</str>
     <dex>10</dex>
@@ -27713,10 +27713,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Hag</ancestry>
     <size>M</size>
     <type>fiend</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>17</ac>
     <hp>112 (15d8+45)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>5</init>
     <str>18</str>
     <dex>15</dex>
@@ -27791,10 +27791,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Nightmare [5.5e]</name>
     <size>L</size>
     <type>fiend</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>13</ac>
     <hp>68 (8d10+24)</hp>
-    <speed>60 ft., fly 90 ft.(hover)</speed>
+    <speed>walk 60 ft., fly 90 ft.(hover)</speed>
     <init>2</init>
     <str>18</str>
     <dex>15</dex>
@@ -27854,10 +27854,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Noble</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>15</ac>
     <hp>9 (2d8)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>1</init>
     <str>11</str>
     <dex>12</dex>
@@ -27916,7 +27916,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>8</ac>
     <hp>52 (7d10+14)</hp>
-    <speed>20 ft., climb 20 ft.</speed>
+    <speed>walk 20 ft., climb 20 ft.</speed>
     <init>-2</init>
     <str>15</str>
     <dex>6</dex>
@@ -27976,7 +27976,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>3 (1d6)</hp>
-    <speed>5 ft., swim 30 ft.</speed>
+    <speed>walk 5 ft., swim 30 ft.</speed>
     <init>2</init>
     <str>4</str>
     <dex>15</dex>
@@ -28024,10 +28024,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Ogre</ancestry>
     <size>L</size>
     <type>giant</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>11</ac>
     <hp>68 (8d10+24)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>-1</init>
     <str>19</str>
     <dex>8</dex>
@@ -28080,10 +28080,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Zombie</ancestry>
     <size>L</size>
     <type>undead</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>8</ac>
     <hp>85 (9d10+36)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>-2</init>
     <str>19</str>
     <dex>6</dex>
@@ -28126,10 +28126,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Oni [5.5e]</name>
     <size>L</size>
     <type>fiend</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>17</ac>
     <hp>119 (14d10+42)</hp>
-    <speed>30 ft., fly 30 ft.(hover)</speed>
+    <speed>walk 30 ft., fly 30 ft.(hover)</speed>
     <init>0</init>
     <str>19</str>
     <dex>11</dex>
@@ -28207,10 +28207,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Otyugh [5.5e]</name>
     <size>L</size>
     <type>aberration</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>14</ac>
     <hp>104 (11d10+44)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>0</init>
     <str>16</str>
     <dex>11</dex>
@@ -28275,7 +28275,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>1 (1d4-1)</hp>
-    <speed>5 ft., fly 60 ft.</speed>
+    <speed>walk 5 ft., fly 60 ft.</speed>
     <init>1</init>
     <str>3</str>
     <dex>13</dex>
@@ -28317,7 +28317,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>59 (7d10+21)</hp>
-    <speed>40 ft., climb 40 ft.</speed>
+    <speed>walk 40 ft., climb 40 ft.</speed>
     <init>1</init>
     <str>20</str>
     <dex>12</dex>
@@ -28370,7 +28370,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>13 (3d8)</hp>
-    <speed>50 ft., climb 40 ft.</speed>
+    <speed>walk 50 ft., climb 40 ft.</speed>
     <init>3</init>
     <str>14</str>
     <dex>16</dex>
@@ -28407,10 +28407,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Pegasus [5.5e]</name>
     <size>L</size>
     <type>celestial</type>
-    <alignment>chaotic good</alignment>
+    <alignment>Chaotic Good</alignment>
     <ac>12</ac>
     <hp>59 (7d10+21)</hp>
-    <speed>60 ft., fly 90 ft.</speed>
+    <speed>walk 60 ft., fly 90 ft.</speed>
     <init>2</init>
     <str>18</str>
     <dex>15</dex>
@@ -28459,7 +28459,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>14</ac>
     <hp>45 (7d10+7)</hp>
-    <speed>30 ft., climb 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft.</speed>
     <init>3</init>
     <str>15</str>
     <dex>16</dex>
@@ -28524,7 +28524,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>1 (1d4-1)</hp>
-    <speed>5 ft., swim 40 ft.</speed>
+    <speed>walk 5 ft., swim 40 ft.</speed>
     <init>3</init>
     <str>2</str>
     <dex>16</dex>
@@ -28562,10 +28562,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Pirate</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>14</ac>
     <hp>33 (6d8+6)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>5</init>
     <str>10</str>
     <dex>16</dex>
@@ -28652,10 +28652,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Pirate</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>17</ac>
     <hp>84 (13d8+26)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>7</init>
     <str>10</str>
     <dex>18</dex>
@@ -28749,11 +28749,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Pit Fiend [5.5e]</name>
     <size>L</size>
-    <type>fiend (devil)</type>
-    <alignment>lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>21</ac>
     <hp>337 (27d10+189)</hp>
-    <speed>30 ft., fly 60 ft.</speed>
+    <speed>walk 30 ft., fly 60 ft.</speed>
     <init>14</init>
     <str>26</str>
     <dex>14</dex>
@@ -28833,11 +28833,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Planetar [5.5e]</name>
     <size>L</size>
-    <type>celestial (angel)</type>
-    <alignment>lawful good</alignment>
+    <type>celestial (Angel)</type>
+    <alignment>Lawful Good</alignment>
     <ac>19</ac>
     <hp>262 (21d10+147)</hp>
-    <speed>40 ft., fly 120 ft.(hover)</speed>
+    <speed>walk 40 ft., fly 120 ft.(hover)</speed>
     <init>10</init>
     <str>24</str>
     <dex>20</dex>
@@ -28922,11 +28922,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Plesiosaurus [5.5e]</name>
     <size>L</size>
-    <type>beast (dinosaur)</type>
+    <type>beast (Dinosaur)</type>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>68 (8d10+24)</hp>
-    <speed>20 ft., swim 40 ft.</speed>
+    <speed>walk 20 ft., swim 40 ft.</speed>
     <init>2</init>
     <str>18</str>
     <dex>15</dex>
@@ -28966,7 +28966,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>42 (5d10+15)</hp>
-    <speed>40 ft., swim 40 ft.</speed>
+    <speed>walk 40 ft., swim 40 ft.</speed>
     <init>2</init>
     <str>20</str>
     <dex>14</dex>
@@ -29006,7 +29006,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>10</ac>
     <hp>11 (2d8+2)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>0</init>
     <str>15</str>
     <dex>10</dex>
@@ -29041,10 +29041,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Priest</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>13</ac>
     <hp>38 (7d8+7)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>0</init>
     <str>16</str>
     <dex>10</dex>
@@ -29135,10 +29135,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Priest</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>13</ac>
     <hp>11 (2d8+2)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>0</init>
     <str>14</str>
     <dex>10</dex>
@@ -29222,10 +29222,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Pseudodragon [5.5e]</name>
     <size>T</size>
     <type>dragon</type>
-    <alignment>neutral good</alignment>
+    <alignment>Neutral Good</alignment>
     <ac>14</ac>
     <hp>10 (3d4+3)</hp>
-    <speed>15 ft., fly 60 ft.</speed>
+    <speed>walk 15 ft., fly 60 ft.</speed>
     <init>2</init>
     <str>6</str>
     <dex>15</dex>
@@ -29291,11 +29291,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Pteranodon [5.5e]</name>
     <size>M</size>
-    <type>beast (dinosaur)</type>
+    <type>beast (Dinosaur)</type>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>13 (3d8)</hp>
-    <speed>10 ft., fly 60 ft.</speed>
+    <speed>walk 10 ft., fly 60 ft.</speed>
     <init>2</init>
     <str>12</str>
     <dex>15</dex>
@@ -29337,7 +29337,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>18</ac>
     <hp>247 (15d20+90)</hp>
-    <speed>50 ft., burrow 50 ft.</speed>
+    <speed>walk 50 ft., burrow 50 ft.</speed>
     <init>4</init>
     <str>28</str>
     <dex>7</dex>
@@ -29392,11 +29392,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Quasit [5.5e]</name>
     <size>T</size>
-    <type>fiend (demon)</type>
-    <alignment>chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>13</ac>
     <hp>25 (10d4)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>3</init>
     <str>5</str>
     <dex>17</dex>
@@ -29452,10 +29452,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Rakshasa [5.5e]</name>
     <size>M</size>
     <type>fiend</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>17</ac>
     <hp>221 (26d8+104)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>8</init>
     <str>14</str>
     <dex>17</dex>
@@ -29527,7 +29527,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>10</ac>
     <hp>1 (1d4-1)</hp>
-    <speed>20 ft., climb 20 ft.</speed>
+    <speed>walk 20 ft., climb 20 ft.</speed>
     <init>0</init>
     <str>2</str>
     <dex>11</dex>
@@ -29567,7 +29567,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>2 (1d4)</hp>
-    <speed>10 ft., fly 50 ft.</speed>
+    <speed>walk 10 ft., fly 50 ft.</speed>
     <init>2</init>
     <str>2</str>
     <dex>14</dex>
@@ -29605,11 +29605,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Red Dragon, Wyrmling</sortname>
     <ancestry>Red Dragon</ancestry>
     <size>M</size>
-    <type>dragon (chromatic)</type>
-    <alignment>chaotic evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>17</ac>
     <hp>75 (10d8+30)</hp>
-    <speed>30 ft., climb 30 ft., fly 60 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft., fly 60 ft.</speed>
     <init>2</init>
     <str>19</str>
     <dex>10</dex>
@@ -29671,7 +29671,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>22 (4d8+4)</hp>
-    <speed>5 ft., swim 30 ft.</speed>
+    <speed>walk 5 ft., swim 30 ft.</speed>
     <init>2</init>
     <str>14</str>
     <dex>15</dex>
@@ -29717,7 +29717,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>17</ac>
     <hp>195 (17d12+85)</hp>
-    <speed>40 ft., burrow 30 ft.</speed>
+    <speed>walk 40 ft., burrow 30 ft.</speed>
     <init>5</init>
     <str>24</str>
     <dex>13</dex>
@@ -29772,7 +29772,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>45 (6d10+12)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>-1</init>
     <str>21</str>
     <dex>8</dex>
@@ -29808,7 +29808,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>13 (2d10+2)</hp>
-    <speed>60 ft.</speed>
+    <speed>walk 60 ft.</speed>
     <init>1</init>
     <str>16</str>
     <dex>13</dex>
@@ -29843,7 +29843,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>15</ac>
     <hp>248 (16d20+80)</hp>
-    <speed>20 ft., fly 120 ft.</speed>
+    <speed>walk 20 ft., fly 120 ft.</speed>
     <init>8</init>
     <str>28</str>
     <dex>10</dex>
@@ -29909,10 +29909,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Roper [5.5e]</name>
     <size>L</size>
     <type>aberration</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>20</ac>
     <hp>93 (11d10+33)</hp>
-    <speed>10 ft., climb 20 ft.</speed>
+    <speed>walk 10 ft., climb 20 ft.</speed>
     <init>5</init>
     <str>18</str>
     <dex>8</dex>
@@ -29985,7 +29985,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>14</ac>
     <hp>33 (6d8+6)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>1</init>
     <str>13</str>
     <dex>12</dex>
@@ -30042,7 +30042,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>52 (7d10+14)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>3</init>
     <str>18</str>
     <dex>17</dex>
@@ -30090,10 +30090,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Sahuagin</ancestry>
     <size>M</size>
     <type>fiend</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>12</ac>
     <hp>22 (4d8+4)</hp>
-    <speed>30 ft., swim 40 ft.</speed>
+    <speed>walk 30 ft., swim 40 ft.</speed>
     <init>0</init>
     <str>13</str>
     <dex>11</dex>
@@ -30158,10 +30158,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Salamander</ancestry>
     <size>L</size>
     <type>elemental</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>15</ac>
     <hp>90 (12d10+24)</hp>
-    <speed>30 ft., climb 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft.</speed>
     <init>2</init>
     <str>18</str>
     <dex>14</dex>
@@ -30223,10 +30223,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Satyr</ancestry>
     <size>M</size>
     <type>fey</type>
-    <alignment>chaotic neutral</alignment>
+    <alignment>Chaotic Neutral</alignment>
     <ac>13</ac>
     <hp>31 (7d8)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>3</init>
     <str>12</str>
     <dex>16</dex>
@@ -30280,7 +30280,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>1 (1d4-1)</hp>
-    <speed>10 ft.</speed>
+    <speed>walk 10 ft.</speed>
     <init>0</init>
     <str>2</str>
     <dex>11</dex>
@@ -30316,10 +30316,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Scout</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>13</ac>
     <hp>16 (3d8+3)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>2</init>
     <str>11</str>
     <dex>14</dex>
@@ -30381,10 +30381,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Hag</ancestry>
     <size>M</size>
     <type>fey</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>14</ac>
     <hp>52 (7d8+21)</hp>
-    <speed>30 ft., swim 40 ft.</speed>
+    <speed>walk 30 ft., swim 40 ft.</speed>
     <init>1</init>
     <str>16</str>
     <dex>13</dex>
@@ -30460,7 +30460,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>1 (1d4-1)</hp>
-    <speed>5 ft., swim 20 ft.</speed>
+    <speed>walk 5 ft., swim 20 ft.</speed>
     <init>1</init>
     <str>1</str>
     <dex>12</dex>
@@ -30496,10 +30496,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Shadow [5.5e]</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>12</ac>
     <hp>27 (5d8+5)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>2</init>
     <str>6</str>
     <dex>14</dex>
@@ -30562,7 +30562,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>15</ac>
     <hp>110 (13d10+39)</hp>
-    <speed>30 ft., swim 20 ft.</speed>
+    <speed>walk 30 ft., swim 20 ft.</speed>
     <init>-1</init>
     <str>18</str>
     <dex>8</dex>
@@ -30625,7 +30625,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>17</ac>
     <hp>142 (15d10+60)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>-1</init>
     <str>18</str>
     <dex>8</dex>
@@ -30687,7 +30687,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>5</ac>
     <hp>13 (3d8)</hp>
-    <speed>5 ft.</speed>
+    <speed>walk 5 ft.</speed>
     <init>-4</init>
     <str>1</str>
     <dex>1</dex>
@@ -30724,11 +30724,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Silver Dragon, Wyrmling</sortname>
     <ancestry>Silver Dragon</ancestry>
     <size>M</size>
-    <type>dragon (metallic)</type>
-    <alignment>lawful good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Lawful Good</alignment>
     <ac>17</ac>
     <hp>45 (6d8+18)</hp>
-    <speed>30 ft., fly 60 ft.</speed>
+    <speed>walk 30 ft., fly 60 ft.</speed>
     <init>2</init>
     <str>19</str>
     <dex>10</dex>
@@ -30789,10 +30789,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Skeleton</ancestry>
     <size>M</size>
     <type>undead</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>14</ac>
     <hp>13 (2d8+4)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>3</init>
     <str>10</str>
     <dex>16</dex>
@@ -30846,11 +30846,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Solar [5.5e]</name>
     <size>L</size>
-    <type>celestial (angel)</type>
-    <alignment>lawful good</alignment>
+    <type>celestial (Angel)</type>
+    <alignment>Lawful Good</alignment>
     <ac>21</ac>
     <hp>297 (22d10+176)</hp>
-    <speed>50 ft., fly 150 ft.(hover)</speed>
+    <speed>walk 50 ft., fly 150 ft.(hover)</speed>
     <init>20</init>
     <str>26</str>
     <dex>22</dex>
@@ -30944,10 +30944,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Specter [5.5e]</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>12</ac>
     <hp>22 (5d8)</hp>
-    <speed>30 ft., fly 50 ft.(hover)</speed>
+    <speed>walk 30 ft., fly 50 ft.(hover)</speed>
     <init>2</init>
     <str>1</str>
     <dex>14</dex>
@@ -31004,10 +31004,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Sphinx</ancestry>
     <size>L</size>
     <type>celestial</type>
-    <alignment>lawful neutral</alignment>
+    <alignment>Lawful Neutral</alignment>
     <ac>17</ac>
     <hp>170 (20d10+60)</hp>
-    <speed>40 ft., fly 60 ft.</speed>
+    <speed>walk 40 ft., fly 60 ft.</speed>
     <init>10</init>
     <str>18</str>
     <dex>15</dex>
@@ -31104,10 +31104,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Sphinx</ancestry>
     <size>L</size>
     <type>celestial</type>
-    <alignment>lawful neutral</alignment>
+    <alignment>Lawful Neutral</alignment>
     <ac>17</ac>
     <hp>199 (19d10+95)</hp>
-    <speed>40 ft., fly 60 ft.</speed>
+    <speed>walk 40 ft., fly 60 ft.</speed>
     <init>12</init>
     <str>22</str>
     <dex>10</dex>
@@ -31211,10 +31211,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Sphinx</ancestry>
     <size>T</size>
     <type>celestial</type>
-    <alignment>lawful good</alignment>
+    <alignment>Lawful Good</alignment>
     <ac>13</ac>
     <hp>24 (7d4+7)</hp>
-    <speed>20 ft., fly 40 ft.</speed>
+    <speed>walk 20 ft., fly 40 ft.</speed>
     <init>3</init>
     <str>6</str>
     <dex>17</dex>
@@ -31283,7 +31283,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>1 (1d4-1)</hp>
-    <speed>20 ft., climb 20 ft.</speed>
+    <speed>walk 20 ft., climb 20 ft.</speed>
     <init>2</init>
     <str>2</str>
     <dex>14</dex>
@@ -31328,10 +31328,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Naga</ancestry>
     <size>L</size>
     <type>fiend</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>17</ac>
     <hp>135 (18d10+36)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>3</init>
     <str>18</str>
     <dex>17</dex>
@@ -31404,10 +31404,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Sprite [5.5e]</name>
     <size>T</size>
     <type>fey</type>
-    <alignment>neutral good</alignment>
+    <alignment>Neutral Good</alignment>
     <ac>15</ac>
     <hp>10 (4d4)</hp>
-    <speed>10 ft., fly 40 ft.</speed>
+    <speed>walk 10 ft., fly 40 ft.</speed>
     <init>4</init>
     <str>3</str>
     <dex>18</dex>
@@ -31465,10 +31465,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Spy</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>12</ac>
     <hp>27 (6d8)</hp>
-    <speed>30 ft., climb 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft.</speed>
     <init>4</init>
     <str>10</str>
     <dex>15</dex>
@@ -31541,10 +31541,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Mephit</ancestry>
     <size>S</size>
     <type>elemental</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>10</ac>
     <hp>17 (5d6)</hp>
-    <speed>30 ft., fly 30 ft.</speed>
+    <speed>walk 30 ft., fly 30 ft.</speed>
     <init>0</init>
     <str>5</str>
     <dex>11</dex>
@@ -31605,7 +31605,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>5 (2d4)</hp>
-    <speed>10 ft., fly 40 ft.</speed>
+    <speed>walk 10 ft., fly 40 ft.</speed>
     <init>3</init>
     <str>4</str>
     <dex>16</dex>
@@ -31653,10 +31653,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Giant</ancestry>
     <size>H</size>
     <type>giant</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>17</ac>
     <hp>126 (11d12+55)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>5</init>
     <str>23</str>
     <dex>15</dex>
@@ -31719,7 +31719,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>18</ac>
     <hp>220 (21d10+105)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>4</init>
     <str>22</str>
     <dex>9</dex>
@@ -31789,10 +31789,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Giant</ancestry>
     <size>H</size>
     <type>giant</type>
-    <alignment>chaotic good</alignment>
+    <alignment>Chaotic Good</alignment>
     <ac>16</ac>
     <hp>230 (20d12+100)</hp>
-    <speed>50 ft., fly 25 ft.(hover), swim 50 ft.</speed>
+    <speed>walk 50 ft., fly 25 ft.(hover), swim 50 ft.</speed>
     <init>7</init>
     <str>29</str>
     <dex>14</dex>
@@ -31861,10 +31861,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Succubus [5.5e]</name>
     <size>M</size>
     <type>fiend</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>15</ac>
     <hp>71 (13d8+13)</hp>
-    <speed>30 ft., fly 60 ft.</speed>
+    <speed>walk 30 ft., fly 60 ft.</speed>
     <init>3</init>
     <str>8</str>
     <dex>17</dex>
@@ -31940,7 +31940,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>11 (2d10)</hp>
-    <speed>5 ft., fly 30 ft.</speed>
+    <speed>walk 5 ft., fly 30 ft.</speed>
     <init>2</init>
     <str>5</str>
     <dex>15</dex>
@@ -31979,10 +31979,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Crawling Claw</ancestry>
     <size>M</size>
     <type>undead</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>12</ac>
     <hp>49 (11d8)</hp>
-    <speed>30 ft., climb 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft.</speed>
     <init>2</init>
     <str>14</str>
     <dex>14</dex>
@@ -32028,7 +32028,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>19 (3d8+6)</hp>
-    <speed>20 ft., choose null ft.null</speed>
+    <speed>walk 20 ft., climb or fly 20 ft. (DM's choice)</speed>
     <init>1</init>
     <str>3</str>
     <dex>13</dex>
@@ -32074,7 +32074,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>28 (8d8-8)</hp>
-    <speed>5 ft., swim 40 ft.</speed>
+    <speed>walk 5 ft., swim 40 ft.</speed>
     <init>3</init>
     <str>13</str>
     <dex>16</dex>
@@ -32120,7 +32120,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>10</ac>
     <hp>14 (4d8-4)</hp>
-    <speed>30 ft., climb 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft.</speed>
     <init>0</init>
     <str>9</str>
     <dex>11</dex>
@@ -32162,7 +32162,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>11 (2d8+2)</hp>
-    <speed>10 ft., fly 50 ft.</speed>
+    <speed>walk 10 ft., fly 50 ft.</speed>
     <init>2</init>
     <str>6</str>
     <dex>14</dex>
@@ -32210,7 +32210,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>14</ac>
     <hp>36 (8d8)</hp>
-    <speed>30 ft., swim 30 ft.</speed>
+    <speed>walk 30 ft., swim 30 ft.</speed>
     <init>4</init>
     <str>8</str>
     <dex>18</dex>
@@ -32249,11 +32249,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Tarrasque [5.5e]</name>
     <size>G</size>
-    <type>monstrosity (titan)</type>
+    <type>monstrosity (Titan)</type>
     <alignment>unaligned</alignment>
     <ac>25</ac>
     <hp>697 (34d20+340)</hp>
-    <speed>60 ft., climb 60 ft., burrow 40 ft.</speed>
+    <speed>walk 60 ft., climb 60 ft., burrow 40 ft.</speed>
     <init>18</init>
     <str>30</str>
     <dex>11</dex>
@@ -32359,7 +32359,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>30 (4d10+8)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>3</init>
     <str>17</str>
     <dex>16</dex>
@@ -32398,10 +32398,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Tough</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>12</ac>
     <hp>32 (5d8+10)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>1</init>
     <str>15</str>
     <dex>12</dex>
@@ -32461,10 +32461,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Tough</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>16</ac>
     <hp>82 (11d8+33)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>2</init>
     <str>17</str>
     <dex>14</dex>
@@ -32527,10 +32527,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Treant [5.5e]</name>
     <size>H</size>
     <type>plant</type>
-    <alignment>chaotic good</alignment>
+    <alignment>Chaotic Good</alignment>
     <ac>16</ac>
     <hp>138 (12d12+60)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>3</init>
     <str>23</str>
     <dex>8</dex>
@@ -32591,11 +32591,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Triceratops [5.5e]</name>
     <size>H</size>
-    <type>beast (dinosaur)</type>
+    <type>beast (Dinosaur)</type>
     <alignment>unaligned</alignment>
     <ac>14</ac>
     <hp>114 (12d12+36)</hp>
-    <speed>50 ft.</speed>
+    <speed>walk 50 ft.</speed>
     <init>0</init>
     <str>22</str>
     <dex>9</dex>
@@ -32632,10 +32632,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Troll [5.5e]</name>
     <size>L</size>
     <type>giant</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>15</ac>
     <hp>94 (9d10+45)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>1</init>
     <str>18</str>
     <dex>13</dex>
@@ -32688,10 +32688,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Troll Limb [5.5e]</name>
     <size>S</size>
     <type>giant</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>13</ac>
     <hp>14 (4d6)</hp>
-    <speed>20 ft.</speed>
+    <speed>walk 20 ft.</speed>
     <init>1</init>
     <str>18</str>
     <dex>12</dex>
@@ -32731,11 +32731,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Tyrannosaurus Rex [5.5e]</name>
     <size>H</size>
-    <type>beast (dinosaur)</type>
+    <type>beast (Dinosaur)</type>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>136 (13d12+52)</hp>
-    <speed>50 ft.</speed>
+    <speed>walk 50 ft.</speed>
     <init>3</init>
     <str>25</str>
     <dex>10</dex>
@@ -32778,10 +32778,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Unicorn [5.5e]</name>
     <size>L</size>
     <type>celestial</type>
-    <alignment>lawful good</alignment>
+    <alignment>Lawful Good</alignment>
     <ac>12</ac>
     <hp>97 (13d10+26)</hp>
-    <speed>50 ft.</speed>
+    <speed>walk 50 ft.</speed>
     <init>8</init>
     <str>18</str>
     <dex>14</dex>
@@ -32878,10 +32878,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Vampire</ancestry>
     <size>S</size>
     <type>undead</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>16</ac>
     <hp>195 (23d8+92)</hp>
-    <speed>40 ft., climb 40 ft.</speed>
+    <speed>walk 40 ft., climb 40 ft.</speed>
     <init>14</init>
     <str>18</str>
     <dex>18</dex>
@@ -33016,10 +33016,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Vampire</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>15</ac>
     <hp>65 (10d8+20)</hp>
-    <speed>30 ft., climb 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft.</speed>
     <init>5</init>
     <str>17</str>
     <dex>16</dex>
@@ -33097,10 +33097,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Vampire</ancestry>
     <size>S</size>
     <type>undead</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>16</ac>
     <hp>90 (12d8+36)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>3</init>
     <str>16</str>
     <dex>16</dex>
@@ -33191,7 +33191,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>5 (2d4)</hp>
-    <speed>30 ft., swim 30 ft.</speed>
+    <speed>walk 30 ft., swim 30 ft.</speed>
     <init>2</init>
     <str>2</str>
     <dex>15</dex>
@@ -33230,7 +33230,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>5</ac>
     <hp>18 (4d8)</hp>
-    <speed>5 ft.</speed>
+    <speed>walk 5 ft.</speed>
     <init>-5</init>
     <str>3</str>
     <dex>1</dex>
@@ -33270,11 +33270,11 @@ Source:	System Reference Document v5.2.1</description>
   <monster>
     <name>Vrock [5.5e]</name>
     <size>L</size>
-    <type>fiend (demon)</type>
-    <alignment>chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>15</ac>
     <hp>152 (16d10+64)</hp>
-    <speed>40 ft., fly 60 ft.</speed>
+    <speed>walk 40 ft., fly 60 ft.</speed>
     <init>2</init>
     <str>17</str>
     <dex>15</dex>
@@ -33342,7 +33342,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>10</ac>
     <hp>5 (1d8+1)</hp>
-    <speed>10 ft., fly 50 ft.</speed>
+    <speed>walk 10 ft., fly 50 ft.</speed>
     <init>0</init>
     <str>7</str>
     <dex>10</dex>
@@ -33382,7 +33382,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>11</ac>
     <hp>19 (3d10+3)</hp>
-    <speed>60 ft.</speed>
+    <speed>walk 60 ft.</speed>
     <init>1</init>
     <str>18</str>
     <dex>12</dex>
@@ -33418,10 +33418,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Skeleton</ancestry>
     <size>L</size>
     <type>undead</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>13</ac>
     <hp>22 (3d10+6)</hp>
-    <speed>60 ft.</speed>
+    <speed>walk 60 ft.</speed>
     <init>1</init>
     <str>18</str>
     <dex>12</dex>
@@ -33469,10 +33469,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Warrior</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>13</ac>
     <hp>9 (2d8)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>0</init>
     <str>13</str>
     <dex>11</dex>
@@ -33541,10 +33541,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Warrior</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>17</ac>
     <hp>65 (10d8+20)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>3</init>
     <str>16</str>
     <dex>13</dex>
@@ -33623,10 +33623,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Elemental</ancestry>
     <size>L</size>
     <type>elemental</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>14</ac>
     <hp>114 (12d10+48)</hp>
-    <speed>30 ft., swim 90 ft.</speed>
+    <speed>walk 30 ft., swim 90 ft.</speed>
     <init>2</init>
     <str>18</str>
     <dex>14</dex>
@@ -33690,7 +33690,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>13</ac>
     <hp>1 (1d4-1)</hp>
-    <speed>30 ft., climb 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft.</speed>
     <init>3</init>
     <str>3</str>
     <dex>16</dex>
@@ -33725,10 +33725,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Werebeast</ancestry>
     <size>S</size>
     <type>monstrosity</type>
-    <alignment>neutral good</alignment>
+    <alignment>Neutral Good</alignment>
     <ac>15</ac>
     <hp>135 (18d8+54)</hp>
-    <speed>40 ft.(bear form only), climb 30 ft.(bear form only)</speed>
+    <speed>walk 40 ft.(bear form only), climb 30 ft.(bear form only)</speed>
     <init>3</init>
     <str>19</str>
     <dex>10</dex>
@@ -33795,10 +33795,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Werebeast</ancestry>
     <size>S</size>
     <type>monstrosity</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>15</ac>
     <hp>97 (15d8+30)</hp>
-    <speed>40 ft.(boar form only)</speed>
+    <speed>walk 40 ft.(boar form only)</speed>
     <init>2</init>
     <str>17</str>
     <dex>10</dex>
@@ -33866,10 +33866,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Werebeast</ancestry>
     <size>S</size>
     <type>monstrosity</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>13</ac>
     <hp>60 (11d8+11)</hp>
-    <speed>30 ft., climb 30 ft.</speed>
+    <speed>walk 30 ft., climb 30 ft.</speed>
     <init>3</init>
     <str>10</str>
     <dex>16</dex>
@@ -33936,10 +33936,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Werebeast</ancestry>
     <size>S</size>
     <type>monstrosity</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>12</ac>
     <hp>120 (16d8+48)</hp>
-    <speed>40 ft.(tiger form only)</speed>
+    <speed>walk 40 ft.(tiger form only)</speed>
     <init>2</init>
     <str>17</str>
     <dex>15</dex>
@@ -34017,10 +34017,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Werebeast</ancestry>
     <size>S</size>
     <type>monstrosity</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>15</ac>
     <hp>71 (11d8+22)</hp>
-    <speed>40 ft.(wolf form only)</speed>
+    <speed>walk 40 ft.(wolf form only)</speed>
     <init>4</init>
     <str>16</str>
     <dex>14</dex>
@@ -34090,11 +34090,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>White Dragon, Wyrmling</sortname>
     <ancestry>White Dragon</ancestry>
     <size>M</size>
-    <type>dragon (chromatic)</type>
-    <alignment>chaotic evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>16</ac>
     <hp>32 (5d8+10)</hp>
-    <speed>30 ft., fly 60 ft., burrow 15 ft., swim 30 ft.</speed>
+    <speed>walk 30 ft., fly 60 ft., burrow 15 ft., swim 30 ft.</speed>
     <init>2</init>
     <str>14</str>
     <dex>10</dex>
@@ -34154,10 +34154,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Wight [5.5e]</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>14</ac>
     <hp>82 (11d8+33)</hp>
-    <speed>30 ft.</speed>
+    <speed>walk 30 ft.</speed>
     <init>4</init>
     <str>15</str>
     <dex>14</dex>
@@ -34236,10 +34236,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Will-o'-Wisp [5.5e]</name>
     <size>T</size>
     <type>undead</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>19</ac>
     <hp>27 (11d4)</hp>
-    <speed>5 ft., fly 50 ft.(hover)</speed>
+    <speed>walk 5 ft., fly 50 ft.(hover)</speed>
     <init>9</init>
     <str>1</str>
     <dex>28</dex>
@@ -34310,10 +34310,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Wolf</ancestry>
     <size>L</size>
     <type>monstrosity</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>13</ac>
     <hp>75 (10d10+20)</hp>
-    <speed>50 ft.</speed>
+    <speed>walk 50 ft.</speed>
     <init>1</init>
     <str>18</str>
     <dex>13</dex>
@@ -34364,7 +34364,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>11 (2d8+2)</hp>
-    <speed>40 ft.</speed>
+    <speed>walk 40 ft.</speed>
     <init>2</init>
     <str>14</str>
     <dex>15</dex>
@@ -34403,10 +34403,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Worg</ancestry>
     <size>L</size>
     <type>fey</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>13</ac>
     <hp>26 (4d10+4)</hp>
-    <speed>50 ft.</speed>
+    <speed>walk 50 ft.</speed>
     <init>1</init>
     <str>16</str>
     <dex>13</dex>
@@ -34444,10 +34444,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Wraith [5.5e]</name>
     <size>S</size>
     <type>undead</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>13</ac>
     <hp>67 (9d8+27)</hp>
-    <speed>5 ft., fly 60 ft.(hover)</speed>
+    <speed>walk 5 ft., fly 60 ft.(hover)</speed>
     <init>3</init>
     <str>6</str>
     <dex>16</dex>
@@ -34502,7 +34502,7 @@ Source:	System Reference Document v5.2.1</description>
     <alignment>unaligned</alignment>
     <ac>14</ac>
     <hp>127 (15d10+45)</hp>
-    <speed>30 ft., fly 80 ft.</speed>
+    <speed>walk 30 ft., fly 80 ft.</speed>
     <init>0</init>
     <str>19</str>
     <dex>10</dex>
@@ -34554,10 +34554,10 @@ Source:	System Reference Document v5.2.1</description>
     <name>Xorn [5.5e]</name>
     <size>M</size>
     <type>elemental</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>19</ac>
     <hp>84 (8d8+48)</hp>
-    <speed>20 ft., burrow 20 ft.</speed>
+    <speed>walk 20 ft., burrow 20 ft.</speed>
     <init>0</init>
     <str>17</str>
     <dex>10</dex>
@@ -34632,11 +34632,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Black Dragon, Young</sortname>
     <ancestry>Black Dragon</ancestry>
     <size>L</size>
-    <type>dragon (chromatic)</type>
-    <alignment>chaotic evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>18</ac>
     <hp>127 (15d10+45)</hp>
-    <speed>40 ft., fly 80 ft., swim 40 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., swim 40 ft.</speed>
     <init>5</init>
     <str>19</str>
     <dex>14</dex>
@@ -34697,11 +34697,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Blue Dragon, Young</sortname>
     <ancestry>Blue Dragon</ancestry>
     <size>L</size>
-    <type>dragon (chromatic)</type>
-    <alignment>lawful evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>18</ac>
     <hp>152 (16d10+64)</hp>
-    <speed>40 ft., fly 80 ft., burrow 20 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., burrow 20 ft.</speed>
     <init>4</init>
     <str>21</str>
     <dex>10</dex>
@@ -34758,11 +34758,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Brass Dragon, Young</sortname>
     <ancestry>Brass Dragon</ancestry>
     <size>L</size>
-    <type>dragon (metallic)</type>
-    <alignment>chaotic good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>17</ac>
     <hp>110 (13d10+39)</hp>
-    <speed>40 ft., fly 80 ft., burrow 20 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., burrow 20 ft.</speed>
     <init>3</init>
     <str>19</str>
     <dex>10</dex>
@@ -34821,11 +34821,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Bronze Dragon, Young</sortname>
     <ancestry>Bronze Dragon</ancestry>
     <size>L</size>
-    <type>dragon (metallic)</type>
-    <alignment>lawful good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Lawful Good</alignment>
     <ac>17</ac>
     <hp>142 (15d10+60)</hp>
-    <speed>40 ft., fly 80 ft., swim 40 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., swim 40 ft.</speed>
     <init>3</init>
     <str>21</str>
     <dex>10</dex>
@@ -34885,11 +34885,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Copper Dragon, Young</sortname>
     <ancestry>Copper Dragon</ancestry>
     <size>L</size>
-    <type>dragon (metallic)</type>
-    <alignment>chaotic good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>17</ac>
     <hp>119 (14d10+42)</hp>
-    <speed>40 ft., climb 40 ft., fly 80 ft.</speed>
+    <speed>walk 40 ft., climb 40 ft., fly 80 ft.</speed>
     <init>4</init>
     <str>19</str>
     <dex>12</dex>
@@ -34947,11 +34947,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Gold Dragon, Young</sortname>
     <ancestry>Gold Dragon</ancestry>
     <size>L</size>
-    <type>dragon (metallic)</type>
-    <alignment>lawful good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Lawful Good</alignment>
     <ac>18</ac>
     <hp>178 (17d10+85)</hp>
-    <speed>40 ft., fly 80 ft., swim 40 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., swim 40 ft.</speed>
     <init>6</init>
     <str>23</str>
     <dex>14</dex>
@@ -35015,11 +35015,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Green Dragon, Young</sortname>
     <ancestry>Green Dragon</ancestry>
     <size>L</size>
-    <type>dragon (chromatic)</type>
-    <alignment>lawful evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>18</ac>
     <hp>136 (16d10+48)</hp>
-    <speed>40 ft., fly 80 ft., swim 40 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., swim 40 ft.</speed>
     <init>4</init>
     <str>19</str>
     <dex>12</dex>
@@ -35080,11 +35080,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Red Dragon, Young</sortname>
     <ancestry>Red Dragon</ancestry>
     <size>L</size>
-    <type>dragon (chromatic)</type>
-    <alignment>chaotic evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>18</ac>
     <hp>178 (17d10+85)</hp>
-    <speed>40 ft., climb 40 ft., fly 80 ft.</speed>
+    <speed>walk 40 ft., climb 40 ft., fly 80 ft.</speed>
     <init>4</init>
     <str>23</str>
     <dex>10</dex>
@@ -35142,11 +35142,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>Silver Dragon, Young</sortname>
     <ancestry>Silver Dragon</ancestry>
     <size>L</size>
-    <type>dragon (metallic)</type>
-    <alignment>lawful good</alignment>
+    <type>dragon (Metallic)</type>
+    <alignment>Lawful Good</alignment>
     <ac>18</ac>
     <hp>168 (16d10+80)</hp>
-    <speed>40 ft., fly 80 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft.</speed>
     <init>4</init>
     <str>23</str>
     <dex>10</dex>
@@ -35206,11 +35206,11 @@ Source:	System Reference Document v5.2.1</description>
     <sortname>White Dragon, Young</sortname>
     <ancestry>White Dragon</ancestry>
     <size>L</size>
-    <type>dragon (chromatic)</type>
-    <alignment>chaotic evil</alignment>
+    <type>dragon (Chromatic)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>17</ac>
     <hp>123 (13d10+52)</hp>
-    <speed>40 ft., fly 80 ft., burrow 20 ft., swim 40 ft.</speed>
+    <speed>walk 40 ft., fly 80 ft., burrow 20 ft., swim 40 ft.</speed>
     <init>3</init>
     <str>18</str>
     <dex>10</dex>
@@ -35272,10 +35272,10 @@ Source:	System Reference Document v5.2.1</description>
     <ancestry>Zombie</ancestry>
     <size>M</size>
     <type>undead</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>8</ac>
     <hp>15 (2d8+6)</hp>
-    <speed>20 ft.</speed>
+    <speed>walk 20 ft.</speed>
     <init>-2</init>
     <str>13</str>
     <dex>6</dex>

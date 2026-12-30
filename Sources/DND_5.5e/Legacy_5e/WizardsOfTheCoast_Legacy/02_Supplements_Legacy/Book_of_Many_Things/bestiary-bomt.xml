@@ -59,7 +59,7 @@
       <name>Shield</name>
       <text>When a creature makes an attack against the wearer of the guardian's amulet, the guardian grants a +2 bonus to the wearer's AC if the guardian is within 5 feet of the wearer.</text>
     </reaction>
-    <spells>Confusion</spells>
+    <spells>Confusion [5.5e]</spells>
     <description>Detention drones vary in size, strength, and shape, though most are shaped like some kind of mechanical animal or plant.
 	This Construct doesn't have a control amulet and can't be controlled like other shield guardians.
 
@@ -73,7 +73,7 @@ Source:	The Book of Many Things p. 135</description>
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>16 (studded leather armor)</ac>
     <hp>91 (14d8+28)</hp>
     <speed>walk 40 ft., climb 40 ft.</speed>
@@ -226,7 +226,7 @@ Source:	The Book of Many Things p. 45</description>
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>11</ac>
     <hp>27 (5d8+5)</hp>
     <speed>walk 30 ft.</speed>
@@ -274,10 +274,10 @@ Source:	The Book of Many Things p. 91</description>
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid (human, paladin)</type>
-    <alignment>chaotic good</alignment>
+    <alignment>Chaotic Good</alignment>
     <ac>18 (breastplate, shield)</ac>
     <hp>195 (26d8+78)</hp>
-    <speed>walk 30 ft., fly 30 ft.(winged boots)</speed>
+    <speed>walk 30 ft., fly 30 ft. (winged boots)</speed>
     <str>12</str>
     <dex>21</dex>
     <con>17</con>
@@ -367,8 +367,8 @@ Source:	The Book of Many Things p. 188</description>
   <monster>
     <name>Aurnozci</name>
     <size>G</size>
-    <type>fiend (demon)</type>
-    <alignment>chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Chaotic Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>370 (20d20+160)</hp>
     <speed>walk 50 ft., burrow 30 ft.</speed>
@@ -498,7 +498,7 @@ Source:	The Book of Many Things p. 167</description>
     <npc>YES</npc>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>13</ac>
     <hp>150 (20d8+60)</hp>
     <speed>walk 40 ft.in wolf or hybrid form</speed>
@@ -570,7 +570,7 @@ Source:	The Book of Many Things p. 82</description>
     <npc>YES</npc>
     <size>S</size>
     <type>monstrosity</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>14</ac>
     <hp>110 (20d6+40)</hp>
     <speed>walk 30 ft.in rat or hybrid form</speed>
@@ -648,7 +648,7 @@ Source:	The Book of Many Things p. 83</description>
     <name>Breath Drinker</name>
     <size>M</size>
     <type>aberration</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>18 (natural armor)</ac>
     <hp>157 (21d8+63)</hp>
     <speed>walk 0 ft., fly 60 ft. (hover)</speed>
@@ -713,7 +713,7 @@ Source:	The Book of Many Things p. 154</description>
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid (minotaur, warlock)</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>14 (natural armor)</ac>
     <hp>90 (12d8+36)</hp>
     <speed>walk 40 ft.</speed>
@@ -818,7 +818,6 @@ Source:	The Book of Many Things p. 154</description>
     <trait>
       <name>Hit Points</name>
       <text>5 + five times your level (the deck defender has a number of Hit Dice [d8s] equal to your level)</text>
-      <attack>HP||5+(5)</attack>
     </trait>
     <trait>
       <name>Allied Knight</name>
@@ -867,7 +866,7 @@ Source:	The Book of Many Things p. 71</description>
     <ancestry>Rogue</ancestry>
     <size>M</size>
     <type>fey</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>18 (veiled presence)</ac>
     <hp>156 (24d8+48)</hp>
     <speed>walk 40 ft.</speed>
@@ -973,7 +972,7 @@ Source:	The Book of Many Things p. 46</description>
     <name>Euryale</name>
     <size>M</size>
     <type>monstrosity (druid, medusa)</type>
-    <alignment>neutral good</alignment>
+    <alignment>Neutral Good</alignment>
     <ac>17 (natural armor)</ac>
     <hp>297 (35d8+140)</hp>
     <speed>walk 30 ft., 50 ft. in serpent form, climb 50 ft. in serpent form</speed>
@@ -1074,7 +1073,7 @@ Source:	The Book of Many Things p. 189</description>
     <ancestry>Hag</ancestry>
     <size>M</size>
     <type>fey</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>14 (natural armor)</ac>
     <hp>71 (13d8+13)</hp>
     <speed>walk 30 ft.</speed>
@@ -1155,7 +1154,7 @@ Source:	The Book of Many Things p. 176</description>
     <npc>YES</npc>
     <size>M</size>
     <type>undead</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>12</ac>
     <hp>82 (15d8+15)</hp>
     <speed>walk 0 ft., fly 40 ft. (hover)</speed>
@@ -1240,7 +1239,7 @@ Source:	The Book of Many Things p. 122</description>
     <ancestry>Grim Champion</ancestry>
     <size>M</size>
     <type>undead</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>18 (plate armor)</ac>
     <hp>280 (33d8+132)</hp>
     <speed>walk 40 ft.</speed>
@@ -1319,7 +1318,7 @@ Source:	The Book of Many Things p. 161</description>
     <ancestry>Grim Champion</ancestry>
     <size>M</size>
     <type>undead</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>18 (studded leather armor)</ac>
     <hp>416 (49d8+196)</hp>
     <speed>walk 30 ft.</speed>
@@ -1402,7 +1401,7 @@ Source:	The Book of Many Things p. 162</description>
     <ancestry>Grim Champion</ancestry>
     <size>M</size>
     <type>undead</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>14 (17 with mage armor)</ac>
     <hp>120 (16d8+48)</hp>
     <speed>walk 40 ft.</speed>
@@ -1544,7 +1543,7 @@ Source:	The Book of Many Things p. 177</description>
     <ancestry>Hound</ancestry>
     <size>M</size>
     <type>undead</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>45 (6d8+18)</hp>
     <speed>walk 40 ft.</speed>
@@ -1667,7 +1666,7 @@ Source:	The Book of Many Things p. 135</description>
     <ancestry>Medusa</ancestry>
     <size>L</size>
     <type>monstrosity</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>17 (natural armor)</ac>
     <hp>237 (25d10+100)</hp>
     <speed>walk 40 ft., climb 40 ft., swim 40 ft.</speed>
@@ -1818,8 +1817,8 @@ Source:	The Book of Many Things p. 179</description>
     <ancestry>Heralds of the Comet</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (warlock)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>humanoid (Warlock)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>15 (breastplate)</ac>
     <hp>153 (18d8+72)</hp>
     <speed>walk 30 ft.</speed>
@@ -1900,8 +1899,8 @@ Source:	The Book of Many Things p. 92</description>
   <monster>
     <name>Hulgaz</name>
     <size>L</size>
-    <type>fiend (devil)</type>
-    <alignment>lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>17 (natural armor)</ac>
     <hp>190 (20d10+80)</hp>
     <speed>walk 30 ft., fly 30 ft. (hover)</speed>
@@ -1995,8 +1994,8 @@ Source:	The Book of Many Things p. 169</description>
     <ancestry>Heralds of the Comet</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (warlock)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Warlock)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>75 (10d8+30)</hp>
     <speed>walk 30 ft.</speed>
@@ -2055,7 +2054,7 @@ Source:	The Book of Many Things p. 93</description>
     <name>Living Portent</name>
     <size>M</size>
     <type>celestial</type>
-    <alignment>typically lawful neutral</alignment>
+    <alignment>Typically Lawful Neutral</alignment>
     <ac>15 (natural armor)</ac>
     <hp>65 (10d8+20)</hp>
     <speed>walk 30 ft., fly 30 ft. (hover)</speed>
@@ -2124,8 +2123,8 @@ Source:	The Book of Many Things p. 180</description>
   <monster>
     <name>Malaxxix</name>
     <size>H</size>
-    <type>fiend (yugoloth)</type>
-    <alignment>neutral evil</alignment>
+    <type>fiend (Yugoloth)</type>
+    <alignment>Neutral Evil</alignment>
     <ac>17 (natural armor)</ac>
     <hp>312 (25d12+150)</hp>
     <speed>walk 40 ft., fly 60 ft.</speed>
@@ -2249,7 +2248,7 @@ Source:	The Book of Many Things p. 173</description>
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>11 (natural armor)</ac>
     <hp>18 (4d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -2293,7 +2292,7 @@ Source:	The Book of Many Things p. 173</description>
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>13 (natural armor)</ac>
     <hp>52 (8d8+16)</hp>
     <speed>walk 40 ft.</speed>
@@ -2350,8 +2349,8 @@ Source:	The Book of Many Things p. 173</description>
   <monster>
     <name>Oddlewin</name>
     <size>S</size>
-    <type>fey (goblinoid)</type>
-    <alignment>chaotic neutral</alignment>
+    <type>fey (Goblinoid)</type>
+    <alignment>Chaotic Neutral</alignment>
     <ac>13 (leather armor)</ac>
     <hp>21 (6d6)</hp>
     <speed>walk 30 ft.</speed>
@@ -2421,7 +2420,7 @@ Source:	The Book of Many Things p. 111</description>
     <ancestry>Rogue</ancestry>
     <size>M</size>
     <type>aberration</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>19 (natural armor)</ac>
     <hp>217 (29d8+87)</hp>
     <speed>walk 40 ft., climb 40 ft.</speed>
@@ -2536,8 +2535,8 @@ Source:	The Book of Many Things p. 47</description>
     <sortname>Dragon, Moonstone</sortname>
     <ancestry>Dragon, Moonstone Dragon</ancestry>
     <size>G</size>
-    <type>dragon (moonstone)</type>
-    <alignment>lawful neutral</alignment>
+    <type>dragon (Moonstone)</type>
+    <alignment>Lawful Neutral</alignment>
     <ac>20 (natural armor)</ac>
     <hp>330 (20d20+120)</hp>
     <speed>walk 40 ft., fly 80 ft.</speed>
@@ -2649,7 +2648,7 @@ Source:	The Book of Many Things p. 113</description>
     <ancestry>Detention Drone</ancestry>
     <size>M</size>
     <type>construct</type>
-    <alignment>lawful neutral</alignment>
+    <alignment>Lawful Neutral</alignment>
     <ac>16 (natural armor)</ac>
     <hp>22 (4d8+4)</hp>
     <speed>walk 30 ft., fly 30 ft. (hover)</speed>
@@ -2710,7 +2709,7 @@ Source:	The Book of Many Things p. 135</description>
     <ancestry>Spirit</ancestry>
     <size>M</size>
     <type>undead</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>15 (natural armor)</ac>
     <hp>40</hp>
     <speed>walk 30 ft., fly 30 ft. (hover)</speed>
@@ -2767,7 +2766,7 @@ Source:	The Book of Many Things p. 135</description>
     <name>Riffler</name>
     <size>S</size>
     <type>fey</type>
-    <alignment>typically chaotic neutral</alignment>
+    <alignment>Typically Chaotic Neutral</alignment>
     <ac>15 (natural armor)</ac>
     <hp>90 (20d6+20)</hp>
     <speed>walk 30 ft., burrow 20 ft.</speed>
@@ -2904,7 +2903,7 @@ Source:	The Book of Many Things p. 182</description>
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>neutral good</alignment>
+    <alignment>Neutral Good</alignment>
     <ac>20 (plate armor, shield)</ac>
     <hp>90 (12d8+36)</hp>
     <speed>walk 30 ft.</speed>
@@ -2952,8 +2951,8 @@ Source:	The Book of Many Things p. 80</description>
     <name>Solar Bastion Knight</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (paladin)</type>
-    <alignment>typically neutral good</alignment>
+    <type>humanoid (Paladin)</type>
+    <alignment>Typically Neutral Good</alignment>
     <ac>20 (plate armor, shield)</ac>
     <hp>150 (20d8+60)</hp>
     <speed>walk 30 ft.</speed>
@@ -3102,7 +3101,7 @@ Source:	The Book of Many Things p. 184</description>
     <npc>YES</npc>
     <size>M</size>
     <type>celestial</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>20 (natural armor)</ac>
     <hp>300 (40d8+120)</hp>
     <speed>walk 40 ft., fly 80 ft. (hover)</speed>
@@ -3210,7 +3209,7 @@ Source:	The Book of Many Things p. 48</description>
     <ancestry>Lycanthrope</ancestry>
     <size>M</size>
     <type>fiend</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>12</ac>
     <hp>75 (10d8+30)</hp>
     <speed>walk 30 ft., 10 ft. in vulture form, 30 ft. in hybrid form, fly 60 ft. in vulture or hybrid form</speed>

@@ -5,8 +5,8 @@
     <sortname>Valmakos, Andir</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
-    <alignment>chaotic good</alignment>
+    <type>humanoid (Human)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>12 (leather armor)</ac>
     <hp>11 (2d8+2)</hp>
     <speed>walk 30 ft.</speed>
@@ -61,7 +61,7 @@
     <name>Anhkolox</name>
     <size>H</size>
     <type>undead</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>157 (15d12+60)</hp>
     <speed>walk 50 ft.</speed>
@@ -113,8 +113,8 @@ Until this grapple ends, the target is restrained, and the anhkolox can't use En
     <sortname>Draconian, Aurak</sortname>
     <ancestry>Draconian</ancestry>
     <size>M</size>
-    <type>monstrosity (sorcerer)</type>
-    <alignment>typically lawful evil</alignment>
+    <type>monstrosity (Sorcerer)</type>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>17 (natural armor)</ac>
     <hp>67 (9d8+27)</hp>
     <speed>walk 35 ft.</speed>
@@ -182,8 +182,8 @@ Until this grapple ends, the target is restrained, and the anhkolox can't use En
     <sortname>Ur, Ayik</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
-    <alignment>neutral good</alignment>
+    <type>humanoid (Human)</type>
+    <alignment>Neutral Good</alignment>
     <ac>15 (studded leather armor)</ac>
     <hp>11 (2d8+2)</hp>
     <speed>walk 30 ft.</speed>
@@ -234,7 +234,7 @@ Until this grapple ends, the target is restrained, and the anhkolox can't use En
     <ancestry>Draconian</ancestry>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>14 (natural armor)</ac>
     <hp>22 (4d8+4)</hp>
     <speed>walk 30 ft.</speed>
@@ -287,8 +287,8 @@ Until this grapple ends, the target is restrained, and the anhkolox can't use En
     <sortname>Draconian, Bozak</sortname>
     <ancestry>Draconian</ancestry>
     <size>M</size>
-    <type>monstrosity (sorcerer)</type>
-    <alignment>typically lawful evil</alignment>
+    <type>monstrosity (Sorcerer)</type>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>40 (9d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -349,10 +349,10 @@ Until this grapple ends, the target is restrained, and the anhkolox can't use En
     <name>Caradoc</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>14</ac>
     <hp>110 (20d8+20)</hp>
-    <speed>walk 0 ft., fly 40 ft. (hover), canHover true ft.</speed>
+    <speed>walk 0 ft., fly 40 ft. (hover)</speed>
     <str>1</str>
     <dex>18</dex>
     <con>12</con>
@@ -416,7 +416,7 @@ The possession lasts until the body drops to 0 hit points, Caradoc ends it as a 
     <name>Dracophage Subject</name>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>39 (6d8+12)</hp>
     <speed>walk 40 ft., climb 40 ft.</speed>
@@ -464,7 +464,7 @@ The possession lasts until the body drops to 0 hit points, Caradoc ends it as a 
     <ancestry>Dragon Army, Dragonnel</ancestry>
     <size>L</size>
     <type>dragon</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>16 (breastplate barding)</ac>
     <hp>58 (9d10+9)</hp>
     <speed>walk 30 ft., fly 60 ft.</speed>
@@ -510,7 +510,7 @@ The possession lasts until the body drops to 0 hit points, Caradoc ends it as a 
     <ancestry>Dragon Army</ancestry>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>19 (splint armor|PHB|splint, shield|PHB)</ac>
     <hp>65 (10d8+20)</hp>
     <speed>walk 30 ft.</speed>
@@ -566,7 +566,7 @@ The possession lasts until the body drops to 0 hit points, Caradoc ends it as a 
     <ancestry>Dragon Army</ancestry>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>17 (scale mail|PHB, shield|PHB)</ac>
     <hp>22 (4d8+4)</hp>
     <speed>walk 30 ft.</speed>
@@ -657,7 +657,7 @@ The possession lasts until the body drops to 0 hit points, Caradoc ends it as a 
     <name>Greater Death Dragon</name>
     <size>H</size>
     <type>undead</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>230 (20d12+100)</hp>
     <speed>walk 40 ft., fly 80 ft.</speed>
@@ -730,7 +730,7 @@ The possession lasts until the body drops to 0 hit points, Caradoc ends it as a 
     <sortname>Roundrook, Hrigg</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
+    <type>humanoid (Dwarf)</type>
     <alignment>Lawful Good</alignment>
     <ac>16 (half plate armor)</ac>
     <hp>11 (2d8+2)</hp>
@@ -822,8 +822,8 @@ The possession lasts until the body drops to 0 hit points, Caradoc ends it as a 
     <name>Iriad</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (elf)</type>
-    <alignment>chaotic good</alignment>
+    <type>humanoid (Elf)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>14 (leather armor)</ac>
     <hp>11 (2d8+2)</hp>
     <speed>walk 35 ft.</speed>
@@ -929,7 +929,7 @@ The possession lasts until the body drops to 0 hit points, Caradoc ends it as a 
     <npc>YES</npc>
     
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>18 (chain mail|PHB, shield|PHB)</ac>
     <hp>16 (3d8+3)</hp>
     <speed>walk 30 ft.</speed>
@@ -1037,7 +1037,7 @@ The possession lasts until the body drops to 0 hit points, Caradoc ends it as a 
     <ancestry>Draconian</ancestry>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>39 (6d8+12)</hp>
     <speed>walk 40 ft., climb 40 ft.</speed>
@@ -1088,7 +1088,7 @@ The possession lasts until the body drops to 0 hit points, Caradoc ends it as a 
     <npc>YES</npc>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>14 (leather armor)</ac>
     <hp>14 (4d6)</hp>
     <speed>walk 30 ft.</speed>
@@ -1133,7 +1133,7 @@ The possession lasts until the body drops to 0 hit points, Caradoc ends it as a 
     <name>Leedara</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>undead (elf)</type>
+    <type>undead (Elf)</type>
     <alignment>Neutral</alignment>
     <ac>11</ac>
     <hp>45 (10d8)</hp>
@@ -1199,7 +1199,7 @@ The possession lasts until the body drops to 0 hit points, Leedara ends it as a 
     <ancestry>Death Dragon</ancestry>
     <size>L</size>
     <type>undead</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>199 (21d10+84)</hp>
     <speed>walk 40 ft., fly 80 ft.</speed>
@@ -1254,7 +1254,7 @@ The possession lasts until the body drops to 0 hit points, Leedara ends it as a 
     <sortname>Drakehorn, Levna</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Lawful Good</alignment>
     <ac>18 (plate armor)</ac>
     <hp>13 (2d8+4)</hp>
@@ -1304,7 +1304,7 @@ The possession lasts until the body drops to 0 hit points, Leedara ends it as a 
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid (human, wizard)</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>12</ac>
     <hp>137 (25d8+25)</hp>
     <speed>walk 30 ft.</speed>
@@ -1367,7 +1367,7 @@ The possession lasts until the body drops to 0 hit points, Leedara ends it as a 
     <name>Lord Soth</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>undead (paladin)</type>
+    <type>undead (Paladin)</type>
     <alignment>Lawful Evil</alignment>
     <ac>18 (plate armor)</ac>
     <hp>228 (24d8+120)</hp>
@@ -1523,8 +1523,8 @@ The possession lasts until the body drops to 0 hit points, Leedara ends it as a 
     <ancestry>Elf, Scout</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (elf)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Elf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13 (leather armor)</ac>
     <hp>16 (3d8+3)</hp>
     <speed>walk 30 ft., swim 30 ft.</speed>
@@ -1583,7 +1583,7 @@ The possession lasts until the body drops to 0 hit points, Leedara ends it as a 
     <ancestry>Draconian</ancestry>
     <size>L</size>
     <type>monstrosity</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>57 (6d10+24)</hp>
     <speed>walk 30 ft., fly 60 ft.</speed>
@@ -1636,7 +1636,7 @@ The possession lasts until the body drops to 0 hit points, Leedara ends it as a 
     <name>Skeletal Knight</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>18 (plate armor)</ac>
     <hp>112 (15d8+45)</hp>
     <speed>walk 30 ft.</speed>
@@ -1690,8 +1690,8 @@ The possession lasts until the body drops to 0 hit points, Leedara ends it as a 
     <sortname>Temble, Tem</sortname>
     <npc>YES</npc>
     <size>S</size>
-    <type>humanoid (kender)</type>
-    <alignment>chaotic good</alignment>
+    <type>humanoid (Kender)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>13 (leather armor)</ac>
     <hp>11 (2d6+4)</hp>
     <speed>walk 30 ft.</speed>
@@ -1827,7 +1827,7 @@ The possession lasts until the body drops to 0 hit points, Leedara ends it as a 
     <ancestry>Dragonnel</ancestry>
     <size>L</size>
     <type>dragon</type>
-    <alignment>typically chaotic good</alignment>
+    <alignment>Typically Chaotic Good</alignment>
     <ac>13</ac>
     <hp>65 (10d10+10)</hp>
     <speed>walk 30 ft., fly 60 ft.</speed>

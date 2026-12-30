@@ -6,7 +6,7 @@
     <ancestry>Aarakocra</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (aarakocra)</type>
+    <type>humanoid (Aarakocra)</type>
     <alignment>Neutral Good</alignment>
     <ac>12</ac>
     <hp>6 (3d4)</hp>
@@ -56,8 +56,8 @@
     <name>Alastrah</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -89,7 +89,7 @@
     <name>Augrek Brighthelm</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (shield dwarf)</type>
+    <type>humanoid (Shield Dwarf)</type>
     <alignment>Lawful Good</alignment>
     <ac>15 (chain shirt, shield)</ac>
     <hp>13 (2d8+4)</hp>
@@ -147,8 +147,8 @@ Source:	Storm King's Thunder p. 247</description>
     <name>Axe of Mirabar Soldier</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Dwarf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>17 (splint armor)</ac>
     <hp>67 (9d8+27)</hp>
     <speed>walk 25 ft.</speed>
@@ -198,7 +198,7 @@ Source:	Storm King's Thunder p. 247</description>
     <name>Beldora</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (illuskanhuman)</type>
+    <type>humanoid (Illuskanhuman)</type>
     <alignment>Chaotic Good</alignment>
     <ac>12</ac>
     <hp>18 (4d8)</hp>
@@ -1118,7 +1118,7 @@ If the dragon dies, the fog and precipitation fade within 1 day. The ice walls m
     <name>Darathra Shendrel-Storm King's Thunder</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (chondathanhuman)</type>
+    <type>humanoid (Chondathanhuman)</type>
     <alignment>Lawful Good</alignment>
     <ac>14 (breastplate)</ac>
     <hp>52 (8d8+16)</hp>
@@ -1175,7 +1175,7 @@ Flaw: "I refuse to back down. Push me, and I'll push back."</text>
     <sortname>Helgar, Darz</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (illuskanhuman)</type>
+    <type>humanoid (Illuskanhuman)</type>
     <alignment>Neutral</alignment>
     <ac>12</ac>
     <hp>27 (5d8+5)</hp>
@@ -1450,7 +1450,7 @@ Source:	Storm King's Thunder p. 184</description>
     <sortname>Shane, Duvessa</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (illuskanhuman)</type>
+    <type>humanoid (Illuskanhuman)</type>
     <alignment>Lawful Good</alignment>
     <ac>10</ac>
     <hp>9 (2d8)</hp>
@@ -1503,7 +1503,7 @@ Source:	Storm King's Thunder p. 248</description>
     <name>Eigeron's Ghost</name>
     <size>H</size>
     <type>undead</type>
-    <alignment>Any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>11</ac>
     <hp>65 (10d12)</hp>
     <speed>walk 0 ft., fly 40 ft.</speed>
@@ -1558,8 +1558,8 @@ The possession lasts until the body drops to 0 hit points, the ghost ends it as 
     <name>Elister</name>
     <npc>YES</npc>
     <size>S</size>
-    <type>humanoid (gnome)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Gnome)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13 (chain shirt)</ac>
     <hp>27 (5d8+5)</hp>
     <speed>walk 25 ft.</speed>
@@ -1612,8 +1612,8 @@ The possession lasts until the body drops to 0 hit points, the ghost ends it as 
     <ancestry>Dwarf</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Dwarf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>16 (chain shirt, shield)</ac>
     <hp>11 (2d8+2)</hp>
     <speed>walk 25 ft.</speed>
@@ -1761,7 +1761,7 @@ If the dragon dies, changed weather reverts to normal, as described in the spell
     <sortname>Foehammer, Ghelryn</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (shielddwarf)</type>
+    <type>humanoid (Shielddwarf)</type>
     <alignment>Lawful Good</alignment>
     <ac>14 (breastplate, shield)</ac>
     <hp>30 (4d8+12)</hp>
@@ -1873,7 +1873,7 @@ Source:	Storm King's Thunder p. 255</description>
     <name>Great Chief Halric Bonesnapper</name>
     <sortname>Chief Halric, Bonesnapper Great</sortname>
     <size>M</size>
-    <type>humanoid (any race)</type>
+    <type>humanoid (Any Race)</type>
     <alignment>Any Chaotic Alignment</alignment>
     <ac>13 (hide armor)</ac>
     <hp>99 (9d8+27)</hp>
@@ -2158,8 +2158,8 @@ Source:	Storm King's Thunder p. 240</description>
     <sortname>Moonmusk, Hydia</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>16 (studded leather armor, shield)</ac>
     <hp>112 (15d8+45)</hp>
     <speed>walk 30 ft.</speed>
@@ -2939,8 +2939,8 @@ Source:	Storm King's Thunder p. 165</description>
     <sortname>Dimmerchasm, Jasper</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Dwarf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>17 (splint armor)</ac>
     <hp>58 (9d8+18)</hp>
     <speed>walk 25 ft.</speed>
@@ -2990,8 +2990,8 @@ Source:	Storm King's Thunder p. 165</description>
     <name>Kaaltar</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -3024,8 +3024,8 @@ Source:	Storm King's Thunder p. 165</description>
     <sortname>Darkhope, Kella</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>27 (6d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -3076,8 +3076,8 @@ Source:	Storm King's Thunder p. 165</description>
     <sortname>Drylund, Khaspere</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>15 (breastplate)</ac>
     <hp>9 (2d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -3411,8 +3411,8 @@ Source:	Storm King's Thunder p. 95</description>
     <name>Knight of the Mithral Shield</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Dwarf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>18 (plate armor)</ac>
     <hp>52 (8d8+16)</hp>
     <speed>walk 25 ft.</speed>
@@ -3619,7 +3619,7 @@ Source:	Storm King's Thunder p. 241</description>
     <sortname>Southwell, Markham</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (turamihuman)</type>
+    <type>humanoid (Turamihuman)</type>
     <alignment>Lawful Good</alignment>
     <ac>17 (splint armor)</ac>
     <hp>58 (9d8+18)</hp>
@@ -3677,7 +3677,7 @@ Source:	Storm King's Thunder p. 248</description>
     <name>Miros Xelbrin</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (damaranhuman)</type>
+    <type>humanoid (Damaranhuman)</type>
     <alignment>Neutral Good</alignment>
     <ac>10</ac>
     <hp>22 (4d8+4)</hp>
@@ -3804,8 +3804,8 @@ Thunderous Stomp (Recharge 6). The storm giant stomps the ground, triggering a t
     <sortname>Ur'gray, Morak</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Dwarf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 25 ft.</speed>
@@ -3842,8 +3842,8 @@ Thunderous Stomp (Recharge 6). The storm giant stomps the ground, triggering a t
     <sortname>Horn, Narbeck</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Dwarf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>18 (plate armor)</ac>
     <hp>52 (8d8+16)</hp>
     <speed>walk 25 ft.</speed>
@@ -3902,7 +3902,7 @@ Thunderous Stomp (Recharge 6). The storm giant stomps the ground, triggering a t
     <sortname>Tezrin, Narth</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (tethyrianhuman)</type>
+    <type>humanoid (Tethyrianhuman)</type>
     <alignment>Chaotic Good</alignment>
     <ac>12</ac>
     <hp>18 (4d8)</hp>
@@ -3961,7 +3961,7 @@ Source:	Storm King's Thunder p. 254</description>
     <sortname>Drathkala, Naxene</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (turamihuman)</type>
+    <type>humanoid (Turamihuman)</type>
     <alignment>Neutral Good</alignment>
     <ac>10 (13 with mage armor)</ac>
     <hp>27 (6d8)</hp>
@@ -4096,7 +4096,7 @@ Thunderous Stomp (Recharge 6). The storm giant stomps the ground, triggering a t
     <name>Noori</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
+    <type>humanoid (Any Race)</type>
     <alignment>Any Chaotic Alignment</alignment>
     <ac>13 (hide armor)</ac>
     <hp>67 (9d8+27)</hp>
@@ -4241,7 +4241,7 @@ Thunderous Stomp (Recharge 6). The storm giant stomps the ground, triggering a t
     <sortname>Yogilvy, Oren</sortname>
     <npc>YES</npc>
     <size>S</size>
-    <type>humanoid (strongheart halfling)</type>
+    <type>humanoid (Strongheart Halfling)</type>
     <alignment>Chaotic Good</alignment>
     <ac>11</ac>
     <hp>9 (2d6+2)</hp>
@@ -4377,7 +4377,7 @@ Thunderous Stomp (Recharge 6). The storm giant stomps the ground, triggering a t
     <name>Orok</name>
     <npc>YES</npc>
     <size>S</size>
-    <type>humanoid (kobold)</type>
+    <type>humanoid (Kobold)</type>
     <alignment>Lawful Evil</alignment>
     <ac>12</ac>
     <hp>5 (2d6-2)</hp>
@@ -4419,7 +4419,7 @@ Thunderous Stomp (Recharge 6). The storm giant stomps the ground, triggering a t
     <name>Othovir</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (illuskanhuman)</type>
+    <type>humanoid (Illuskanhuman)</type>
     <alignment>Lawful Neutral</alignment>
     <ac>10 (13 with mage armor)</ac>
     <hp>16 (3d8+3)</hp>
@@ -4523,8 +4523,8 @@ Source:	Storm King's Thunder p. 255</description>
     <sortname>Ming, Pow</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>40 (9d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -4692,7 +4692,7 @@ Source:	Storm King's Thunder p. 242</description>
     <ancestry>Elf</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (sea elf)</type>
+    <type>humanoid (Sea Elf)</type>
     <alignment>Neutral</alignment>
     <ac>11</ac>
     <hp>11 (2d8+2)</hp>
@@ -4874,7 +4874,7 @@ Thunderous Stomp (Recharge 6). The storm giant stomps the ground, triggering a t
     <sortname>Martholio, Shalvus</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (turamihuman)</type>
+    <type>humanoid (Turamihuman)</type>
     <alignment>Neutral</alignment>
     <ac>13 (leather armor)</ac>
     <hp>27 (6d8)</hp>
@@ -4933,7 +4933,7 @@ Source:	Storm King's Thunder p. 250</description>
     <name>Sharda</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
+    <type>humanoid (Any Race)</type>
     <alignment>Any Non-Good Alignment</alignment>
     <ac>13 (leather armor)</ac>
     <hp>33 (6d8+6)</hp>
@@ -5021,8 +5021,8 @@ Source:	Storm King's Thunder p. 250</description>
     <sortname>Dwarf, Shield Guard</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Dwarf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>16 (chain shirt, shield)</ac>
     <hp>11 (2d8+2)</hp>
     <speed>walk 25 ft.</speed>
@@ -5060,8 +5060,8 @@ Source:	Storm King's Thunder p. 250</description>
     <ancestry>Noble</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Dwarf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>15 (breastplate)</ac>
     <hp>9 (2d8)</hp>
     <speed>walk 25 ft.</speed>
@@ -5102,7 +5102,7 @@ Source:	Storm King's Thunder p. 250</description>
     <sortname>Nylef, Baric</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (illuskanhuman)</type>
+    <type>humanoid (Illuskanhuman)</type>
     <alignment>Lawful Good</alignment>
     <ac>18 (plate armor)</ac>
     <hp>52 (8d8+16)</hp>
@@ -5161,7 +5161,7 @@ Source:	Storm King's Thunder p. 249</description>
     <sortname>Suzail, Sirac of</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (chondathanhuman)</type>
+    <type>humanoid (Chondathanhuman)</type>
     <alignment>Lawful Good</alignment>
     <ac>14 (leather armor)</ac>
     <hp>22 (5d8)</hp>
@@ -5218,7 +5218,7 @@ Source:	Storm King's Thunder p. 247</description>
   <monster>
     <name>Slarkrethel</name>
     <size>G</size>
-    <type>monstrosity (titan)</type>
+    <type>monstrosity (Titan)</type>
     <alignment>Chaotic Evil</alignment>
     <ac>18 (natural armor)</ac>
     <hp>472 (27d20+189)</hp>
@@ -5459,7 +5459,7 @@ Tackle: When Tartha enters any enemy's space for the first time on a turn, the e
     <name>Tau</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
+    <type>humanoid (Any Race)</type>
     <alignment>Any Non-Good Alignment</alignment>
     <ac>13 (leather armor)</ac>
     <hp>33 (6d8+6)</hp>
@@ -5618,7 +5618,7 @@ Source:	Storm King's Thunder p. 153</description>
     <name>Weevil, The</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
+    <type>humanoid (Dwarf)</type>
     <alignment>Any Non-Lawful Alignment</alignment>
     <ac>15 (studded leather armor)</ac>
     <hp>65 (10d8+20)</hp>
@@ -5663,8 +5663,8 @@ Source:	Storm King's Thunder p. 153</description>
     <name>Tholtz Daggerdark</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>99 (18d8+18)</hp>
     <speed>walk 30 ft.</speed>
@@ -5924,7 +5924,7 @@ Squash: Melee Weapon Attack: +8 to hit, reach 5 ft., one Medium or Smaller creat
     <ancestry>Meltimer</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (turamihuman)</type>
+    <type>humanoid (Turamihuman)</type>
     <alignment>Lawful Good</alignment>
     <ac>12 (leather armor)</ac>
     <hp>58 (9d8+18)</hp>
@@ -5988,7 +5988,7 @@ Source:	Storm King's Thunder p. 254</description>
     <ancestry>Barbarian</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
+    <type>humanoid (Any Race)</type>
     <alignment>Any Chaotic Alignment</alignment>
     <ac>13 (hide armor)</ac>
     <hp>67 (9d8+27)</hp>
@@ -6033,7 +6033,7 @@ Source:	Storm King's Thunder p. 254</description>
     <ancestry>Shaman</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Neutral Evil</alignment>
     <ac>13 (hide armor)</ac>
     <hp>38 (7d8+7)</hp>
@@ -6239,8 +6239,8 @@ Thunderous Stomp (Recharge 6). The storm giant stomps the ground, triggering a t
     <name>Wiri Feagol</name>
     <npc>YES</npc>
     <size>S</size>
-    <type>humanoid (gnome)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Gnome)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 25 ft.</speed>
@@ -6278,8 +6278,8 @@ Thunderous Stomp (Recharge 6). The storm giant stomps the ground, triggering a t
     <ancestry>Elf</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (elf)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Elf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13 (leather armor)</ac>
     <hp>16 (3d8+3)</hp>
     <speed>walk 35 ft.</speed>
@@ -6333,7 +6333,7 @@ Thunderous Stomp (Recharge 6). The storm giant stomps the ground, triggering a t
     <sortname>Alassandar, Xolkin</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
+    <type>humanoid (Any Race)</type>
     <alignment>Any Non-Lawful Alignment</alignment>
     <ac>15 (studded leather armor)</ac>
     <hp>65 (10d8+20)</hp>
@@ -6773,7 +6773,7 @@ Source:	Storm King's Thunder p. 33</description>
     <ancestry>Liang</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (shouhuman)</type>
+    <type>humanoid (Shouhuman)</type>
     <alignment>Chaotic Good</alignment>
     <ac>15</ac>
     <hp>22 (5d8)</hp>

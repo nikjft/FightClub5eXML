@@ -145,7 +145,7 @@ Source:	Eberron: Rising from the Last War p. 286</description>
     <name>Bone Knight</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
+    <type>humanoid (Any Race)</type>
     <alignment>Any Non-Good Alignment</alignment>
     <ac>20 (bonecraft armor)</ac>
     <hp>84 (13d8+26)</hp>
@@ -213,7 +213,7 @@ Source:	Eberron: Rising from the Last War p. 316</description>
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid (changeling, shapechanger)</type>
-    <alignment>Any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>13 (leather armor)</ac>
     <hp>22 (4d8+4)</hp>
     <speed>walk 30 ft.</speed>
@@ -320,8 +320,8 @@ Source:	Eberron: Rising from the Last War p. 289,
     <ancestry>Spy</ancestry>
     <npc>YES</npc>
     <size>S</size>
-    <type>humanoid (halfling)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Halfling)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>21 (6d6)</hp>
     <speed>walk 25 ft.</speed>
@@ -918,7 +918,7 @@ Source:	Eberron: Rising from the Last War p. 305</description>
     <ancestry>Homunculus</ancestry>
     <size>T</size>
     <type>construct</type>
-    <alignment>Any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>13 (natural armor)</ac>
     <hp>1</hp>
     <speed>walk 20 ft., fly 30 ft.</speed>
@@ -982,7 +982,7 @@ Source:	Eberron: Rising from the Last War p. 305</description>
   <monster>
     <name>Inspired</name>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Lawful Evil</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>40 (9d8)</hp>
@@ -1189,8 +1189,8 @@ Source:	Eberron: Rising from the Last War p. 306</description>
     <name>Kalashtar</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (kalashtar)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Kalashtar)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>16 (3d8+3)</hp>
     <speed>walk 30 ft.</speed>
@@ -1640,8 +1640,8 @@ Source:	Eberron: Rising from the Last War p. 299</description>
     <name>Magewright</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>11</ac>
     <hp>9 (2d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -1946,8 +1946,8 @@ Source:	Eberron: Rising from the Last War p. 303</description>
     <name>Shifter</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (shifter)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Shifter)</type>
+    <alignment>Any Alignment</alignment>
     <ac>14 (leather armor)</ac>
     <hp>19 (3d8+6)</hp>
     <speed>walk 30 ft.</speed>
@@ -1990,7 +1990,7 @@ Source:	Eberron: Rising from the Last War p. 319</description>
     <name>Steel Defender</name>
     <size>M</size>
     <type>construct</type>
-    <alignment>Any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>15 (natural armor)</ac>
     <hp>18 (3d8)</hp>
     <speed>walk 40 ft.</speed>
@@ -2170,7 +2170,7 @@ Source:	Eberron: Rising from the Last War p. 304</description>
     <ancestry>Assassin</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
+    <type>humanoid (Any Race)</type>
     <alignment>Any Non-Good Alignment</alignment>
     <ac>15 (studded leather armor)</ac>
     <hp>45 (7d8+14)</hp>
@@ -2247,7 +2247,7 @@ Source:	Eberron: Rising from the Last War p. 320</description>
     <name>The Lord of Blades</name>
     <sortname>Lord of Blades, The</sortname>
     <size>M</size>
-    <type>humanoid (warforged)</type>
+    <type>humanoid (Warforged)</type>
     <alignment>Lawful Evil</alignment>
     <ac>19 (natural armor)</ac>
     <hp>195 (23d8+92)</hp>
@@ -2862,8 +2862,8 @@ Source:	Eberron: Rising from the Last War p. 314</description>
     <ancestry>Warforged</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (warforged)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Warforged)</type>
+    <alignment>Any Alignment</alignment>
     <ac>16 (natural armor, shield)</ac>
     <hp>30 (4d8+12)</hp>
     <speed>walk 30 ft.</speed>

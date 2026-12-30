@@ -7,7 +7,7 @@
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>104 (16d8+32)</hp>
     <speed>walk 30 ft.</speed>
@@ -123,7 +123,7 @@
     <ancestry>Oblex</ancestry>
     <size>M</size>
     <type>ooze</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>14</ac>
     <hp>75 (10d8+30)</hp>
     <speed>walk 20 ft.</speed>
@@ -202,7 +202,7 @@ The oblex learns all the languages a memory-drained target knows and gains all i
     <ancestry>Elemental</ancestry>
     <size>M</size>
     <type>elemental</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>18 (plate armor)</ac>
     <hp>117 (18d8+36)</hp>
     <speed>walk 30 ft., fly 30 ft. (hover)</speed>
@@ -247,7 +247,7 @@ The oblex learns all the languages a memory-drained target knows and gains all i
     <name>Alhoon</name>
     <size>M</size>
     <type>undead (mind flayer, wizard)</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>150 (20d8+60)</hp>
     <speed>walk 30 ft., fly 15 ft. (hover)</speed>
@@ -318,8 +318,8 @@ The oblex learns all the languages a memory-drained target knows and gains all i
   <monster>
     <name>Alkilith</name>
     <size>M</size>
-    <type>fiend (demon)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>17 (natural armor)</ac>
     <hp>168 (16d8+96)</hp>
     <speed>walk 40 ft., climb 40 ft.</speed>
@@ -389,7 +389,7 @@ The oblex learns all the languages a memory-drained target knows and gains all i
     <name>Allip</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>13</ac>
     <hp>40 (9d8)</hp>
     <speed>walk 0 ft., fly 40 ft. (hover)</speed>
@@ -442,8 +442,8 @@ The oblex learns all the languages a memory-drained target knows and gains all i
   <monster>
     <name>Amnizu</name>
     <size>M</size>
-    <type>fiend (devil)</type>
-    <alignment>typically lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>21 (natural armor)</ac>
     <hp>202 (27d8+81)</hp>
     <speed>walk 30 ft., fly 40 ft.</speed>
@@ -516,7 +516,7 @@ The oblex learns all the languages a memory-drained target knows and gains all i
     <ancestry>Sorrowsworn</ancestry>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>18 (natural armor)</ac>
     <hp>255 (30d8+120)</hp>
     <speed>walk 30 ft.</speed>
@@ -567,7 +567,7 @@ The oblex learns all the languages a memory-drained target knows and gains all i
     <ancestry>Hag</ancestry>
     <size>L</size>
     <type>fey</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>17 (natural armor)</ac>
     <hp>90 (12d10+24)</hp>
     <speed>walk 40 ft.</speed>
@@ -630,7 +630,7 @@ Until the grapple ends, the target takes 36 (9d6 + 5) bludgeoning damage at the 
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>10 (13 with mage armor)</ac>
     <hp>13 (3d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -676,8 +676,8 @@ Until the grapple ends, the target takes 36 (9d6 + 5) bludgeoning damage at the 
     <ancestry>Druid</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (druid)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Druid)</type>
+    <alignment>Any Alignment</alignment>
     <ac>14 (hide armor)</ac>
     <hp>154 (28d8+28)</hp>
     <speed>walk 30 ft.</speed>
@@ -742,7 +742,7 @@ The new form's attacks count as magical for the purpose of overcoming resistance
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>16 (studded leather)</ac>
     <hp>75 (10d8+30)</hp>
     <speed>walk 30 ft.</speed>
@@ -791,8 +791,8 @@ The new form's attacks count as magical for the purpose of overcoming resistance
   <monster>
     <name>Armanite</name>
     <size>L</size>
-    <type>fiend (demon)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>94 (9d10+45)</hp>
     <speed>walk 60 ft.</speed>
@@ -851,7 +851,7 @@ The new form's attacks count as magical for the purpose of overcoming resistance
     <sortname>Dreadnought, Astral</sortname>
     <ancestry>Dreadnought</ancestry>
     <size>G</size>
-    <type>monstrosity (titan)</type>
+    <type>monstrosity (Titan)</type>
     <alignment>Unaligned</alignment>
     <ac>20 (natural armor)</ac>
     <hp>297 (17d20+119)</hp>
@@ -865,7 +865,7 @@ The new form's attacks count as magical for the purpose of overcoming resistance
     <save>Dex +5, Wis +9</save>
     <skill>Perception +9</skill>
     <passive>19</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>21</cr>
     <vulnerable/>
     <resist>bludgeoning, piercing, and slashing from nonmagical attacks</resist>
@@ -939,7 +939,7 @@ The new form's attacks count as magical for the purpose of overcoming resistance
   <monster>
     <name>Aurochs</name>
     <size>L</size>
-    <type>beast (cattle)</type>
+    <type>beast (Cattle)</type>
     <alignment>Unaligned</alignment>
     <ac>11 (natural armor)</ac>
     <hp>38 (4d10+16)</hp>
@@ -951,7 +951,7 @@ The new form's attacks count as magical for the purpose of overcoming resistance
     <wis>12</wis>
     <cha>5</cha>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -977,8 +977,8 @@ The new form's attacks count as magical for the purpose of overcoming resistance
     <ancestry>Eladrin, Elf</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>fey (elf)</type>
-    <alignment>typically chaotic neutral</alignment>
+    <type>fey (Elf)</type>
+    <alignment>Typically Chaotic Neutral</alignment>
     <ac>19 (natural armor)</ac>
     <hp>165 (22d8+66)</hp>
     <speed>walk 30 ft.</speed>
@@ -1050,8 +1050,8 @@ The new form's attacks count as magical for the purpose of overcoming resistance
   <monster>
     <name>Babau</name>
     <size>M</size>
-    <type>fiend (demon)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>82 (11d8+33)</hp>
     <speed>walk 40 ft.</speed>
@@ -1101,7 +1101,7 @@ The new form's attacks count as magical for the purpose of overcoming resistance
   <monster>
     <name>Bael</name>
     <size>L</size>
-    <type>fiend (devil)</type>
+    <type>fiend (Devil)</type>
     <alignment>Lawful Evil</alignment>
     <ac>18 (plate armor)</ac>
     <hp>189 (18d10+90)</hp>
@@ -1194,7 +1194,7 @@ The new form's attacks count as magical for the purpose of overcoming resistance
     <name>Balhannoth</name>
     <size>L</size>
     <type>aberration</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>17 (natural armor)</ac>
     <hp>114 (12d10+48)</hp>
     <speed>walk 25 ft., climb 25 ft.</speed>
@@ -1274,7 +1274,7 @@ Warp Terrain: The balhannoth warps reality around it in an area up to 500 feet s
     <name>Banderhobb</name>
     <size>L</size>
     <type>monstrosity</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>84 (8d10+40)</hp>
     <speed>walk 30 ft.</speed>
@@ -1339,7 +1339,7 @@ The banderhobb can have only one creature swallowed at a time. While the banderh
   <monster>
     <name>Baphomet</name>
     <size>H</size>
-    <type>fiend (demon)</type>
+    <type>fiend (Demon)</type>
     <alignment>Chaotic Evil</alignment>
     <ac>22 (natural armor)</ac>
     <hp>319 (22d12+176)</hp>
@@ -1438,8 +1438,8 @@ Seal the Way. Baphomet seals one doorway or other entryway within the lair. The 
     <name>Bard</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>15 (chain shirt)</ac>
     <hp>44 (8d8+8)</hp>
     <speed>walk 30 ft.</speed>
@@ -1503,7 +1503,7 @@ Seal the Way. Baphomet seals one doorway or other entryway within the lair. The 
     <name>Barghest</name>
     <size>L</size>
     <type>fiend</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>17 (natural armor)</ac>
     <hp>60 (8d10+16)</hp>
     <speed>walk 60 ft. (30 ft. in goblin form)</speed>
@@ -1568,7 +1568,7 @@ Seal the Way. Baphomet seals one doorway or other entryway within the lair. The 
     <name>Berbalang</name>
     <size>M</size>
     <type>aberration</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>14 (natural armor)</ac>
     <hp>49 (14d8-14)</hp>
     <speed>walk 30 ft., fly 40 ft.</speed>
@@ -1631,7 +1631,7 @@ The duplicate has the same statistics and knowledge as the berbalang, and everyt
     <ancestry>Hag</ancestry>
     <size>M</size>
     <type>fey</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>17 (natural armor)</ac>
     <hp>91 (14d8+28)</hp>
     <speed>walk 30 ft., fly 50 ft. (hover, Graystaff magic)</speed>
@@ -1703,8 +1703,8 @@ The duplicate has the same statistics and knowledge as the berbalang, and everyt
     <sortname>Abishai, Black</sortname>
     <ancestry>Abishai</ancestry>
     <size>M</size>
-    <type>fiend (devil)</type>
-    <alignment>typically lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>58 (9d8+18)</hp>
     <speed>walk 30 ft., fly 40 ft.</speed>
@@ -1766,8 +1766,8 @@ The duplicate has the same statistics and knowledge as the berbalang, and everyt
   <monster>
     <name>Blackguard</name>
     <size>M</size>
-    <type>humanoid (paladin)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>humanoid (Paladin)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>18 (plate armor)</ac>
     <hp>119 (14d8+56)</hp>
     <speed>walk 30 ft.</speed>
@@ -1835,7 +1835,7 @@ Shove: The target is pushed up to 10 feet away and knocked prone.</text>
     <ancestry>Abishai</ancestry>
     <size>M</size>
     <type>fiend (devil, wizard)</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>19 (natural armor)</ac>
     <hp>202 (27d8+81)</hp>
     <speed>walk 30 ft., fly 50 ft.</speed>
@@ -1901,7 +1901,7 @@ Shove: The target is pushed up to 10 feet away and knocked prone.</text>
     <name>Bodak</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>58 (9d8+18)</hp>
     <speed>walk 30 ft.</speed>
@@ -1958,7 +1958,7 @@ Shove: The target is pushed up to 10 feet away and knocked prone.</text>
     <name>Boggle</name>
     <size>S</size>
     <type>fey</type>
-    <alignment>typically chaotic neutral</alignment>
+    <alignment>Typically Chaotic Neutral</alignment>
     <ac>14</ac>
     <hp>18 (4d6+4)</hp>
     <speed>walk 30 ft., climb 30 ft.</speed>
@@ -2015,7 +2015,7 @@ Sticky Oil. The boggle has advantage on Strength (Athletics) checks made to grap
     <name>Boneclaw</name>
     <size>L</size>
     <type>undead</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>150 (20d10+40)</hp>
     <speed>walk 40 ft.</speed>
@@ -2077,7 +2077,7 @@ Sticky Oil. The boggle has advantage on Strength (Athletics) checks made to grap
     <name>Brontosaurus</name>
     <sortname>Dinosaur, Brontosaurus</sortname>
     <size>G</size>
-    <type>beast (dinosaur)</type>
+    <type>beast (Dinosaur)</type>
     <alignment>Unaligned</alignment>
     <ac>15 (natural armor)</ac>
     <hp>121 (9d20+27)</hp>
@@ -2090,7 +2090,7 @@ Sticky Oil. The boggle has advantage on Strength (Athletics) checks made to grap
     <cha>7</cha>
     <save>Con +6</save>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>5</cr>
     <vulnerable/>
     <resist/>
@@ -2118,8 +2118,8 @@ Sticky Oil. The boggle has advantage on Strength (Athletics) checks made to grap
   <monster>
     <name>Bulezau</name>
     <size>M</size>
-    <type>fiend (demon)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>14 (natural armor)</ac>
     <hp>52 (7d8+21)</hp>
     <speed>walk 40 ft.</speed>
@@ -2166,7 +2166,7 @@ Sticky Oil. The boggle has advantage on Strength (Athletics) checks made to grap
     <name>Cadaver Collector</name>
     <size>L</size>
     <type>construct</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>17 (natural armor)</ac>
     <hp>189 (18d10+90)</hp>
     <speed>walk 30 ft.</speed>
@@ -2222,8 +2222,8 @@ Sticky Oil. The boggle has advantage on Strength (Athletics) checks made to grap
   <monster>
     <name>Canoloth</name>
     <size>M</size>
-    <type>fiend (yugoloth)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>fiend (Yugoloth)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>120 (16d8+48)</hp>
     <speed>walk 50 ft.</speed>
@@ -2297,7 +2297,7 @@ Sticky Oil. The boggle has advantage on Strength (Athletics) checks made to grap
     <cha>8</cha>
     <skill>Perception +5</skill>
     <passive>15</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>5</cr>
     <vulnerable/>
     <resist/>
@@ -2342,7 +2342,7 @@ Sticky Oil. The boggle has advantage on Strength (Athletics) checks made to grap
     <cha>3</cha>
     <skill>Perception +2, Stealth +5</skill>
     <passive>12</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>3</cr>
     <vulnerable/>
     <resist/>
@@ -2387,7 +2387,7 @@ Sticky Oil. The boggle has advantage on Strength (Athletics) checks made to grap
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>18 (plate armor)</ac>
     <hp>143 (22d8+44)</hp>
     <speed>walk 30 ft.</speed>
@@ -2443,7 +2443,7 @@ Sticky Oil. The boggle has advantage on Strength (Athletics) checks made to grap
     <name>Chitine</name>
     <size>S</size>
     <type>monstrosity</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>14 (hide armor)</ac>
     <hp>18 (4d6+4)</hp>
     <speed>walk 30 ft., climb 30 ft.</speed>
@@ -2499,7 +2499,7 @@ Sticky Oil. The boggle has advantage on Strength (Athletics) checks made to grap
     <name>Choker</name>
     <size>S</size>
     <type>aberration</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>13 (3d6+3)</hp>
     <speed>walk 30 ft.</speed>
@@ -2551,8 +2551,8 @@ Sticky Oil. The boggle has advantage on Strength (Athletics) checks made to grap
   <monster>
     <name>Choldrith</name>
     <size>M</size>
-    <type>monstrosity (cleric)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>monstrosity (Cleric)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>66 (12d8+12)</hp>
     <speed>walk 30 ft., climb 30 ft.</speed>
@@ -2849,7 +2849,7 @@ While grappled in this way, a creature's speed isn't reduced, but it can move on
     <ancestry>Cloud Giant</ancestry>
     <size>H</size>
     <type>giant</type>
-    <alignment>typically chaotic neutral</alignment>
+    <alignment>Typically Chaotic Neutral</alignment>
     <ac>15 (natural armor)</ac>
     <hp>250 (20d12+120)</hp>
     <speed>walk 40 ft., fly 40 ft. (hover)</speed>
@@ -2920,7 +2920,7 @@ While grappled in this way, a creature's speed isn't reduced, but it can move on
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>58 (13d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -2982,7 +2982,7 @@ While grappled in this way, a creature's speed isn't reduced, but it can move on
     <ancestry>Flower</ancestry>
     <size>L</size>
     <type>plant</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>12</ac>
     <hp>127 (15d10+45)</hp>
     <speed>walk 20 ft., climb 20 ft.</speed>
@@ -2993,7 +2993,7 @@ While grappled in this way, a creature's speed isn't reduced, but it can move on
     <wis>15</wis>
     <cha>3</cha>
     <passive>12</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>8</cr>
     <vulnerable/>
     <resist/>
@@ -3091,7 +3091,7 @@ While grappled in this way, a creature's speed isn't reduced, but it can move on
     <ancestry>Darkling</ancestry>
     <size>S</size>
     <type>fey</type>
-    <alignment>typically chaotic neutral</alignment>
+    <alignment>Typically Chaotic Neutral</alignment>
     <ac>14 (leather armor)</ac>
     <hp>13 (3d6+3)</hp>
     <speed>walk 30 ft.</speed>
@@ -3137,7 +3137,7 @@ While grappled in this way, a creature's speed isn't reduced, but it can move on
     <ancestry>Darkling</ancestry>
     <size>M</size>
     <type>fey</type>
-    <alignment>typically chaotic neutral</alignment>
+    <alignment>Typically Chaotic Neutral</alignment>
     <ac>15 (studded leather armor)</ac>
     <hp>27 (5d8+5)</hp>
     <speed>walk 30 ft.</speed>
@@ -3185,8 +3185,8 @@ While grappled in this way, a creature's speed isn't reduced, but it can move on
   <monster>
     <name>Death Kiss</name>
     <size>L</size>
-    <type>aberration (beholder)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>aberration (Beholder)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>142 (15d10+60)</hp>
     <speed>walk 0 ft., fly 30 ft. (hover)</speed>
@@ -3237,8 +3237,8 @@ Until this grapple ends, the target is restrained, and the death kiss can't use 
     <name>Deathlock</name>
     <ancestry>Deathlock</ancestry>
     <size>M</size>
-    <type>undead (warlock)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>undead (Warlock)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>12</ac>
     <hp>36 (8d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -3301,8 +3301,8 @@ Until this grapple ends, the target is restrained, and the death kiss can't use 
     <sortname>Deathlock, Mastermind</sortname>
     <ancestry>Deathlock</ancestry>
     <size>M</size>
-    <type>undead (warlock)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>undead (Warlock)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>13</ac>
     <hp>110 (20d8+20)</hp>
     <speed>walk 30 ft.</speed>
@@ -3369,8 +3369,8 @@ Until this grapple ends, the target is restrained, and the death kiss can't use 
     <sortname>Deathlock, Wight</sortname>
     <ancestry>Deathlock</ancestry>
     <size>M</size>
-    <type>undead (warlock)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>undead (Warlock)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>12</ac>
     <hp>37 (5d8+15)</hp>
     <speed>walk 30 ft.</speed>
@@ -3432,7 +3432,7 @@ Until this grapple ends, the target is restrained, and the death kiss can't use 
   <monster>
     <name>Deep Rothé</name>
     <size>M</size>
-    <type>beast (cattle)</type>
+    <type>beast (Cattle)</type>
     <alignment>Unaligned</alignment>
     <ac>10</ac>
     <hp>13 (2d8+4)</hp>
@@ -3444,7 +3444,7 @@ Until this grapple ends, the target is restrained, and the death kiss can't use 
     <wis>10</wis>
     <cha>4</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -3477,7 +3477,7 @@ Until this grapple ends, the target is restrained, and the death kiss can't use 
     <name>Deep Scion</name>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>11</ac>
     <hp>67 (9d8+27)</hp>
     <speed>walk 30 ft. (20 ft. and swim 40 ft. in hybrid form)</speed>
@@ -3541,7 +3541,7 @@ Until this grapple ends, the target is restrained, and the death kiss can't use 
     <name>Deinonychus</name>
     <sortname>Dinosaur, Deinonychus</sortname>
     <size>M</size>
-    <type>beast (dinosaur)</type>
+    <type>beast (Dinosaur)</type>
     <alignment>Unaligned</alignment>
     <ac>13 (natural armor)</ac>
     <hp>26 (4d8+8)</hp>
@@ -3554,7 +3554,7 @@ Until this grapple ends, the target is restrained, and the death kiss can't use 
     <cha>6</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable/>
     <resist/>
@@ -3590,7 +3590,7 @@ Until this grapple ends, the target is restrained, and the death kiss can't use 
   <monster>
     <name>Demogorgon</name>
     <size>H</size>
-    <type>fiend (demon)</type>
+    <type>fiend (Demon)</type>
     <alignment>Chaotic Evil</alignment>
     <ac>22 (natural armor)</ac>
     <hp>464 (32d12+256)</hp>
@@ -3691,7 +3691,7 @@ Illusory Duplicate: Demogorgon creates an illusory duplicate of himself, which a
     <ancestry>Derro</ancestry>
     <size>S</size>
     <type>aberration</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>13 (leather armor)</ac>
     <hp>13 (3d6+3)</hp>
     <speed>walk 30 ft.</speed>
@@ -3741,8 +3741,8 @@ Illusory Duplicate: Demogorgon creates an illusory duplicate of himself, which a
     <sortname>Derro, Servant</sortname>
     <ancestry>Derro</ancestry>
     <size>S</size>
-    <type>aberration (sorcerer)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>aberration (Sorcerer)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>13 (leather armor)</ac>
     <hp>36 (8d6+8)</hp>
     <speed>walk 30 ft.</speed>
@@ -3798,7 +3798,7 @@ Illusory Duplicate: Demogorgon creates an illusory duplicate of himself, which a
     <name>Devourer</name>
     <size>L</size>
     <type>undead</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>189 (18d10+90)</hp>
     <speed>walk 30 ft.</speed>
@@ -3849,8 +3849,8 @@ Illusory Duplicate: Demogorgon creates an illusory duplicate of himself, which a
   <monster>
     <name>Dhergoloth</name>
     <size>M</size>
-    <type>fiend (yugoloth)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>fiend (Yugoloth)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>119 (14d8+56)</hp>
     <speed>walk 30 ft.</speed>
@@ -3910,7 +3910,7 @@ Illusory Duplicate: Demogorgon creates an illusory duplicate of himself, which a
     <name>Dimetrodon</name>
     <sortname>Dinosaur, Dimetrodon</sortname>
     <size>M</size>
-    <type>beast (dinosaur)</type>
+    <type>beast (Dinosaur)</type>
     <alignment>Unaligned</alignment>
     <ac>12 (natural armor)</ac>
     <hp>19 (3d8+6)</hp>
@@ -3923,7 +3923,7 @@ Illusory Duplicate: Demogorgon creates an illusory duplicate of himself, which a
     <cha>5</cha>
     <skill>Perception +2</skill>
     <passive>12</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -3949,7 +3949,7 @@ Illusory Duplicate: Demogorgon creates an illusory duplicate of himself, which a
     <ancestry>Troll</ancestry>
     <size>H</size>
     <type>giant</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>172 (15d12+75)</hp>
     <speed>walk 40 ft.</speed>
@@ -4007,7 +4007,7 @@ Illusory Duplicate: Demogorgon creates an illusory duplicate of himself, which a
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>90 (20d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -4080,7 +4080,7 @@ Illusory Duplicate: Demogorgon creates an illusory duplicate of himself, which a
     <cha>7</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/8</cr>
     <vulnerable/>
     <resist/>
@@ -4110,7 +4110,7 @@ Illusory Duplicate: Demogorgon creates an illusory duplicate of himself, which a
     <ancestry>Dolphin</ancestry>
     <size>M</size>
     <type>fey</type>
-    <alignment>typically chaotic good</alignment>
+    <alignment>Typically Chaotic Good</alignment>
     <ac>14 (natural armor)</ac>
     <hp>27 (5d8+5)</hp>
     <speed>walk 0 ft., swim 60 ft.</speed>
@@ -4162,8 +4162,8 @@ Illusory Duplicate: Demogorgon creates an illusory duplicate of himself, which a
   <monster>
     <name>Draegloth</name>
     <size>L</size>
-    <type>fiend (demon)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>123 (13d10+52)</hp>
     <speed>walk 30 ft.</speed>
@@ -4222,8 +4222,8 @@ Illusory Duplicate: Demogorgon creates an illusory duplicate of himself, which a
     <ancestry>Drow, Elf</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (elf)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>humanoid (Elf)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>15 (studded leather)</ac>
     <hp>162 (25d8+50)</hp>
     <speed>walk 30 ft., climb 30 ft.</speed>
@@ -4307,7 +4307,7 @@ If the poison damage reduces the target to 0 hit points, the target is stable bu
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid (elf, wizard)</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>15</ac>
     <hp>240 (32d8+96)</hp>
     <speed>walk 30 ft.</speed>
@@ -4377,8 +4377,8 @@ If the poison damage reduces the target to 0 hit points, the target is stable bu
     <ancestry>Drow, Elf</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (elf)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Elf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>16 (chain mail)</ac>
     <hp>162 (25d8+50)</hp>
     <speed>walk 30 ft.</speed>
@@ -4458,7 +4458,7 @@ If the saving throw fails by 5 or more, the target is also unconscious while poi
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid (cleric, elf)</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>16 (breastplate)</ac>
     <hp>149 (23d8+46)</hp>
     <speed>walk 30 ft.</speed>
@@ -4527,7 +4527,7 @@ If the saving throw fails by 5 or more, the target is also unconscious while poi
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid (cleric, elf)</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>17 (half plate armor)</ac>
     <hp>247 (33d8+99)</hp>
     <speed>walk 30 ft.</speed>
@@ -4636,8 +4636,8 @@ Telekinetic Throw. The drow targets one creature she can see within 60 feet of h
     <ancestry>Drow, Elf</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (elf)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Elf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>17 (studded leather)</ac>
     <hp>150 (20d8+60)</hp>
     <speed>walk 30 ft.</speed>
@@ -4711,8 +4711,8 @@ If the saving throw fails by 5 or more, the target is also unconscious while poi
     <ancestry>Duergar, Dwarf</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Dwarf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>21 (natural armor)</ac>
     <hp>119 (14d8+56)</hp>
     <speed>walk 25 ft.</speed>
@@ -4784,8 +4784,8 @@ If the saving throw fails by 5 or more, the target is also unconscious while poi
     <ancestry>Duergar, Dwarf</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>construct (dwarf)</type>
-    <alignment>any alignment</alignment>
+    <type>construct (Dwarf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>17 (natural armor)</ac>
     <hp>33 (6d8+6)</hp>
     <speed>walk 20 ft.</speed>
@@ -4840,8 +4840,8 @@ If the saving throw fails by 5 or more, the target is also unconscious while poi
     <ancestry>Duergar, Dwarf</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Dwarf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>16 (scale mail, shield)</ac>
     <hp>26 (4d8+8)</hp>
     <speed>walk 25 ft.</speed>
@@ -4904,8 +4904,8 @@ If the saving throw fails by 5 or more, the target is also unconscious while poi
     <ancestry>Duergar, Dwarf</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Dwarf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>14 (leather armor)</ac>
     <hp>39 (6d8+12)</hp>
     <speed>walk 25 ft.</speed>
@@ -4971,8 +4971,8 @@ If the saving throw fails by 5 or more, the target is also unconscious while poi
     <ancestry>Duergar, Dwarf</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>construct (dwarf)</type>
-    <alignment>any alignment</alignment>
+    <type>construct (Dwarf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>15 (natural armor)</ac>
     <hp>38 (7d8+7)</hp>
     <speed>walk 20 ft.</speed>
@@ -5021,8 +5021,8 @@ If the saving throw fails by 5 or more, the target is also unconscious while poi
     <ancestry>Duergar, Dwarf</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Dwarf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>14 (leather armor)</ac>
     <hp>27 (6d8)</hp>
     <speed>walk 25 ft.</speed>
@@ -5078,8 +5078,8 @@ If the saving throw fails by 5 or more, the target is also unconscious while poi
     <ancestry>Duergar, Dwarf</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Dwarf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>18 (chain mail, shield)</ac>
     <hp>39 (6d8+12)</hp>
     <speed>walk 25 ft.</speed>
@@ -5149,8 +5149,8 @@ If the saving throw fails by 5 or more, the target is also unconscious while poi
     <ancestry>Duergar, Dwarf</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Dwarf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>20 (plate armor, shield)</ac>
     <hp>75 (10d8+30)</hp>
     <speed>walk 25 ft.</speed>
@@ -5224,8 +5224,8 @@ If the saving throw fails by 5 or more, the target is also unconscious while poi
     <ancestry>Duergar, Dwarf</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Dwarf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>18 (plate armor)</ac>
     <hp>26 (4d8+8)</hp>
     <speed>walk 25 ft.</speed>
@@ -5283,8 +5283,8 @@ If the saving throw fails by 5 or more, the target is also unconscious while poi
   <monster>
     <name>Dybbuk</name>
     <size>M</size>
-    <type>fiend (demon)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>14</ac>
     <hp>37 (5d8+15)</hp>
     <speed>walk 40 ft. (hover)</speed>
@@ -5347,7 +5347,7 @@ If the saving throw fails by 5 or more, the target is also unconscious while poi
     <ancestry>Elemental</ancestry>
     <size>M</size>
     <type>elemental</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>18 (plate armor)</ac>
     <hp>127 (17d8+51)</hp>
     <speed>walk 30 ft.</speed>
@@ -5391,7 +5391,7 @@ If the saving throw fails by 5 or more, the target is also unconscious while poi
     <name>Eidolon</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>9</ac>
     <hp>63 (18d8-18)</hp>
     <speed>walk 0 ft., fly 40 ft. (hover)</speed>
@@ -5445,8 +5445,8 @@ If the saving throw fails by 5 or more, the target is also unconscious while poi
     <sortname>Brain, Elder</sortname>
     <ancestry>Brain</ancestry>
     <size>L</size>
-    <type>aberration (mind flayer)</type>
-    <alignment>typically lawful evil</alignment>
+    <type>aberration (Mind Flayer)</type>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>10</ac>
     <hp>210 (20d10+100)</hp>
     <speed>walk 5 ft., swim 10 ft.</speed>
@@ -5553,7 +5553,7 @@ Psychic Inspiration. The elder brain targets one friendly creature it can sense 
     <ancestry>Oblex</ancestry>
     <size>H</size>
     <type>ooze</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>16</ac>
     <hp>115 (10d12+50)</hp>
     <speed>walk 20 ft.</speed>
@@ -5629,7 +5629,7 @@ The oblex learns all the languages a memory-drained target knows and gains all i
     <ancestry>Tempest</ancestry>
     <size>G</size>
     <type>elemental</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>19</ac>
     <hp>264 (16d20+96)</hp>
     <speed>walk 0 ft., fly 120 ft. (hover)</speed>
@@ -5641,7 +5641,7 @@ The oblex learns all the languages a memory-drained target knows and gains all i
     <cha>18</cha>
     <save>Wis +12, Cha +11</save>
     <passive>15</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>23</cr>
     <vulnerable/>
     <resist>bludgeoning, piercing, and slashing from nonmagical attacks</resist>
@@ -5715,7 +5715,7 @@ The oblex learns all the languages a memory-drained target knows and gains all i
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>49 (11d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -5772,7 +5772,7 @@ The oblex learns all the languages a memory-drained target knows and gains all i
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>121 (22d8+22)</hp>
     <speed>walk 30 ft.</speed>
@@ -5839,7 +5839,7 @@ The oblex learns all the languages a memory-drained target knows and gains all i
     <cha>3</cha>
     <skill>Perception +4, Stealth +7</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable/>
     <resist/>
@@ -5879,7 +5879,7 @@ The oblex learns all the languages a memory-drained target knows and gains all i
     <ancestry>Elemental</ancestry>
     <size>M</size>
     <type>elemental</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>18 (plate armor)</ac>
     <hp>123 (19d8+38)</hp>
     <speed>walk 40 ft.</speed>
@@ -5933,7 +5933,7 @@ The oblex learns all the languages a memory-drained target knows and gains all i
     <ancestry>Dreadnought</ancestry>
     <size>H</size>
     <type>giant</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>21 (plate, Dual Shields)</ac>
     <hp>187 (15d12+90)</hp>
     <speed>walk 30 ft.</speed>
@@ -5990,7 +5990,7 @@ The oblex learns all the languages a memory-drained target knows and gains all i
     <ancestry>Firenewt</ancestry>
     <size>M</size>
     <type>elemental</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>10</ac>
     <hp>33 (6d8+6)</hp>
     <speed>walk 30 ft.</speed>
@@ -6055,7 +6055,7 @@ The oblex learns all the languages a memory-drained target knows and gains all i
     <ancestry>Firenewt</ancestry>
     <size>M</size>
     <type>elemental</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>13 (shield)</ac>
     <hp>27 (5d8+5)</hp>
     <speed>walk 30 ft.</speed>
@@ -6116,7 +6116,7 @@ The oblex learns all the languages a memory-drained target knows and gains all i
     <wis>10</wis>
     <cha>5</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>3</cr>
     <vulnerable/>
     <resist/>
@@ -6157,8 +6157,8 @@ The oblex learns all the languages a memory-drained target knows and gains all i
   <monster>
     <name>Flind</name>
     <size>M</size>
-    <type>fiend (gnoll)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>fiend (Gnoll)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>16 (breastplate)</ac>
     <hp>127 (15d8+60)</hp>
     <speed>walk 30 ft.</speed>
@@ -6221,7 +6221,7 @@ The oblex learns all the languages a memory-drained target knows and gains all i
   <monster>
     <name>Fraz-Urb'luu</name>
     <size>L</size>
-    <type>fiend (demon)</type>
+    <type>fiend (Demon)</type>
     <alignment>Chaotic Evil</alignment>
     <ac>18 (natural armor)</ac>
     <hp>337 (27d10+189)</hp>
@@ -6328,7 +6328,7 @@ Psychic Anguish: Fraz-Urb'luu creates a wave of anguish. Each creature he can se
     <save>Con +9, Wis +5</save>
     <skill>Perception +9, Stealth +5</skill>
     <passive>19</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>10</cr>
     <vulnerable/>
     <resist>fire, lightning</resist>
@@ -6381,7 +6381,7 @@ Until the grapple ends, the froghemoth can't use this tentacle on another target
     <ancestry>Frost Giant</ancestry>
     <size>H</size>
     <type>giant</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>15 (patchwork armor)</ac>
     <hp>189 (14d12+98)</hp>
     <speed>walk 40 ft.</speed>
@@ -6501,8 +6501,8 @@ Until the grapple ends, the froghemoth can't use this tentacle on another target
   <monster>
     <name>Gauth</name>
     <size>M</size>
-    <type>aberration (beholder)</type>
-    <alignment>typically lawful evil</alignment>
+    <type>aberration (Beholder)</type>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>52 (7d8+21)</hp>
     <speed>walk 0 ft., fly 20 ft. (hover)</speed>
@@ -6557,8 +6557,8 @@ Until the grapple ends, the froghemoth can't use this tentacle on another target
   <monster>
     <name>Gazer</name>
     <size>T</size>
-    <type>aberration (beholder)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>aberration (Beholder)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>13</ac>
     <hp>13 (3d4+6)</hp>
     <speed>walk 0 ft., fly 30 ft. (hover)</speed>
@@ -6571,7 +6571,7 @@ Until the grapple ends, the froghemoth can't use this tentacle on another target
     <save>Wis +2</save>
     <skill>Perception +4, Stealth +5</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/2</cr>
     <vulnerable/>
     <resist/>
@@ -6610,7 +6610,7 @@ Until the grapple ends, the froghemoth can't use this tentacle on another target
   <monster>
     <name>Geryon</name>
     <size>H</size>
-    <type>fiend (devil)</type>
+    <type>fiend (Devil)</type>
     <alignment>Lawful Evil</alignment>
     <ac>19 (natural armor)</ac>
     <hp>300 (24d12+144)</hp>
@@ -6722,7 +6722,7 @@ Chill Blast: Geryon causes a blast of cold to burst from the ground at a point h
     <wis>12</wis>
     <cha>6</cha>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable/>
     <resist/>
@@ -6756,7 +6756,7 @@ Chill Blast: Geryon causes a blast of cold to burst from the ground at a point h
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>16 (breastplate)</ac>
     <hp>60 (8d8+24)</hp>
     <speed>walk 30 ft.</speed>
@@ -6831,7 +6831,7 @@ Chill Blast: Geryon causes a blast of cold to burst from the ground at a point h
     <cha>7</cha>
     <skill>Perception +5, Stealth +5</skill>
     <passive>15</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>4</cr>
     <vulnerable/>
     <resist/>
@@ -6871,7 +6871,7 @@ Chill Blast: Geryon causes a blast of cold to burst from the ground at a point h
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid (gith, wizard)</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>17 (half plate armor)</ac>
     <hp>130 (20d8+40)</hp>
     <speed>walk 30 ft.</speed>
@@ -6934,8 +6934,8 @@ Chill Blast: Geryon causes a blast of cold to burst from the ground at a point h
     <ancestry>Githyanki</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (gith)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Gith)</type>
+    <alignment>Any Alignment</alignment>
     <ac>18 (plate armor)</ac>
     <hp>180 (24d8+72)</hp>
     <speed>walk 30 ft.</speed>
@@ -7000,8 +7000,8 @@ Chill Blast: Geryon causes a blast of cold to burst from the ground at a point h
     <ancestry>Githyanki</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (gith)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Gith)</type>
+    <alignment>Any Alignment</alignment>
     <ac>18 (plate armor)</ac>
     <hp>187 (22d8+88)</hp>
     <speed>walk 30 ft.</speed>
@@ -7079,8 +7079,8 @@ Chill Blast: Geryon causes a blast of cold to burst from the ground at a point h
     <ancestry>Githzerai</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (gith)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Gith)</type>
+    <alignment>Any Alignment</alignment>
     <ac>20 (psychic defense)</ac>
     <hp>144 (17d8+68)</hp>
     <speed>walk 30 ft., fly 40 ft. (hover)</speed>
@@ -7166,8 +7166,8 @@ Psionic Bolt. The anarch casts the lightning bolt spell (at 5th level), but the 
     <ancestry>Githzerai</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (gith)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Gith)</type>
+    <alignment>Any Alignment</alignment>
     <ac>18 (psychic defense)</ac>
     <hp>112 (15d8+45)</hp>
     <speed>walk 40 ft.</speed>
@@ -7233,7 +7233,7 @@ Psionic Bolt. The anarch casts the lightning bolt spell (at 5th level), but the 
     <ancestry>Gnoll</ancestry>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>14 (studded leather)</ac>
     <hp>22 (4d8+4)</hp>
     <speed>walk 30 ft.</speed>
@@ -7288,7 +7288,7 @@ Psionic Bolt. The anarch casts the lightning bolt spell (at 5th level), but the 
     <ancestry>Gnoll</ancestry>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>13 (leather armor)</ac>
     <hp>22 (4d8+4)</hp>
     <speed>walk 30 ft.</speed>
@@ -7345,7 +7345,7 @@ Psionic Bolt. The anarch casts the lightning bolt spell (at 5th level), but the 
     <ancestry>Gnoll</ancestry>
     <size>M</size>
     <type>undead</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>12 (natural armor)</ac>
     <hp>11 (2d8+2)</hp>
     <speed>walk 30 ft.</speed>
@@ -7403,7 +7403,7 @@ Psionic Bolt. The anarch casts the lightning bolt spell (at 5th level), but the 
     <ancestry>Render</ancestry>
     <size>L</size>
     <type>monstrosity</type>
-    <alignment>typically chaotic neutral</alignment>
+    <alignment>Typically Chaotic Neutral</alignment>
     <ac>19 (natural armor)</ac>
     <hp>189 (18d10+90)</hp>
     <speed>walk 30 ft.</speed>
@@ -7416,7 +7416,7 @@ Psionic Bolt. The anarch casts the lightning bolt spell (at 5th level), but the 
     <save>Str +8, Con +9</save>
     <skill>Perception +2</skill>
     <passive>12</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>12</cr>
     <vulnerable/>
     <resist/>
@@ -7452,7 +7452,7 @@ Psionic Bolt. The anarch casts the lightning bolt spell (at 5th level), but the 
   <monster>
     <name>Graz'zt</name>
     <size>L</size>
-    <type>fiend (demon)</type>
+    <type>fiend (Demon)</type>
     <alignment>Chaotic Evil</alignment>
     <ac>20 (natural armor)</ac>
     <hp>346 (33d10+165)</hp>
@@ -7551,8 +7551,8 @@ Conjure Mirrors: Smooth surfaces within the lair become as reflective as a polis
     <sortname>Abishai, Green</sortname>
     <ancestry>Abishai</ancestry>
     <size>M</size>
-    <type>fiend (devil)</type>
-    <alignment>typically lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>18 (natural armor)</ac>
     <hp>195 (26d8+78)</hp>
     <speed>walk 30 ft., fly 40 ft.</speed>
@@ -7612,7 +7612,7 @@ Conjure Mirrors: Smooth surfaces within the lair become as reflective as a polis
     <npc>YES</npc>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>11 (2d6+4)</hp>
     <speed>walk 25 ft., climb 25 ft.</speed>
@@ -7668,7 +7668,7 @@ Conjure Mirrors: Smooth surfaces within the lair become as reflective as a polis
     <npc>YES</npc>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>13</ac>
     <hp>49 (9d6+18)</hp>
     <speed>walk 25 ft., climb 25 ft.</speed>
@@ -7733,7 +7733,7 @@ Conjure Mirrors: Smooth surfaces within the lair become as reflective as a polis
     <ancestry>Grung</ancestry>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>16 (natural armor)</ac>
     <hp>27 (5d6+10)</hp>
     <speed>walk 25 ft., climb 25 ft.</speed>
@@ -7849,7 +7849,7 @@ Conjure Mirrors: Smooth surfaces within the lair become as reflective as a polis
     <name>Hadrosaurus</name>
     <sortname>Dinosaur, Hadrosaurus</sortname>
     <size>L</size>
-    <type>beast (dinosaur)</type>
+    <type>beast (Dinosaur)</type>
     <alignment>Unaligned</alignment>
     <ac>11 (natural armor)</ac>
     <hp>19 (3d10+3)</hp>
@@ -7862,7 +7862,7 @@ Conjure Mirrors: Smooth surfaces within the lair become as reflective as a polis
     <cha>5</cha>
     <skill>Perception +2</skill>
     <passive>12</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -7886,7 +7886,7 @@ Conjure Mirrors: Smooth surfaces within the lair become as reflective as a polis
     <name>Hellfire Engine</name>
     <size>H</size>
     <type>construct</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>18 (natural armor)</ac>
     <hp>216 (16d12+112)</hp>
     <speed>walk 40 ft.</speed>
@@ -7950,8 +7950,8 @@ If the chosen option kills a creature, the creature's soul rises from the River 
     <sortname>Hobgoblin, Devastator</sortname>
     <ancestry>Hobgoblin</ancestry>
     <size>M</size>
-    <type>fey (goblinoid)</type>
-    <alignment>typically lawful neutral</alignment>
+    <type>fey (Goblinoid)</type>
+    <alignment>Typically Lawful Neutral</alignment>
     <ac>13 (studded leather)</ac>
     <hp>45 (7d8+14)</hp>
     <speed>walk 30 ft.</speed>
@@ -8010,8 +8010,8 @@ If the chosen option kills a creature, the creature's soul rises from the River 
     <sortname>Hobgoblin, Iron Shadow</sortname>
     <ancestry>Hobgoblin</ancestry>
     <size>M</size>
-    <type>fey (goblinoid)</type>
-    <alignment>typically lawful neutral</alignment>
+    <type>fey (Goblinoid)</type>
+    <alignment>Typically Lawful Neutral</alignment>
     <ac>15 (unarmored defense)</ac>
     <hp>32 (5d8+10)</hp>
     <speed>walk 40 ft.</speed>
@@ -8072,7 +8072,7 @@ If the chosen option kills a creature, the creature's soul rises from the River 
     <name>Howler</name>
     <size>L</size>
     <type>fiend</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>90 (12d10+24)</hp>
     <speed>walk 40 ft.</speed>
@@ -8123,7 +8123,7 @@ If the chosen option kills a creature, the creature's soul rises from the River 
     <ancestry>Sorrowsworn</ancestry>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>17 (natural armor)</ac>
     <hp>225 (30d8+90)</hp>
     <speed>walk 30 ft.</speed>
@@ -8170,7 +8170,7 @@ If the chosen option kills a creature, the creature's soul rises from the River 
   <monster>
     <name>Hutijin</name>
     <size>L</size>
-    <type>fiend (devil)</type>
+    <type>fiend (Devil)</type>
     <alignment>Lawful Evil</alignment>
     <ac>19 (natural armor)</ac>
     <hp>200 (16d10+112)</hp>
@@ -8276,8 +8276,8 @@ If the chosen option kills a creature, the creature's soul rises from the River 
   <monster>
     <name>Hydroloth</name>
     <size>M</size>
-    <type>fiend (yugoloth)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>fiend (Yugoloth)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>15</ac>
     <hp>135 (18d8+54)</hp>
     <speed>walk 20 ft., swim 40 ft.</speed>
@@ -8358,7 +8358,7 @@ If the chosen option kills a creature, the creature's soul rises from the River 
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>44 (8d8+8)</hp>
     <speed>walk 30 ft.</speed>
@@ -8411,7 +8411,7 @@ If the chosen option kills a creature, the creature's soul rises from the River 
   <monster>
     <name>Juiblex</name>
     <size>H</size>
-    <type>fiend (demon)</type>
+    <type>fiend (Demon)</type>
     <alignment>Chaotic Evil</alignment>
     <ac>18 (natural armor)</ac>
     <hp>350 (28d12+168)</hp>
@@ -8510,7 +8510,7 @@ Until the slime is scraped off with an action, the target is poisoned, and any c
     <name>Ki-rin</name>
     <size>L</size>
     <type>celestial</type>
-    <alignment>typically lawful good</alignment>
+    <alignment>Typically Lawful Good</alignment>
     <ac>20 (natural armor)</ac>
     <hp>153 (18d10+54)</hp>
     <speed>walk 60 ft., fly 120 ft. (hover)</speed>
@@ -8601,7 +8601,7 @@ Create Wood. The ki-rin conjures up one or more permanent objects made of wood, 
     <ancestry>Kobold</ancestry>
     <size>S</size>
     <type>dragon</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>15 (leather, shield)</ac>
     <hp>44 (8d6+16)</hp>
     <speed>walk 20 ft.</speed>
@@ -8661,7 +8661,7 @@ Create Wood. The ki-rin conjures up one or more permanent objects made of wood, 
     <npc>YES</npc>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>13 (3d6+3)</hp>
     <speed>walk 30 ft.</speed>
@@ -8731,7 +8731,7 @@ A target covered in the slime takes 5 (1d10) acid damage at the start of each of
     <npc>YES</npc>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>15 (natural armor)</ac>
     <hp>27 (5d6+10)</hp>
     <speed>walk 30 ft.</speed>
@@ -8792,7 +8792,7 @@ A target covered in the slime takes 5 (1d10) acid damage at the start of each of
     <name>Korred</name>
     <size>S</size>
     <type>fey</type>
-    <alignment>typically chaotic neutral</alignment>
+    <alignment>Typically Chaotic Neutral</alignment>
     <ac>17 (natural armor)</ac>
     <hp>93 (11d6+55)</hp>
     <speed>walk 30 ft., burrow 30 ft.</speed>
@@ -8858,7 +8858,7 @@ A target covered in the slime takes 5 (1d10) acid damage at the start of each of
     <ancestry>Priest</ancestry>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>75 (10d8+30)</hp>
     <speed>walk 30 ft., swim 30 ft.</speed>
@@ -8982,7 +8982,7 @@ A target covered in the slime takes 5 (1d10) acid damage at the start of each of
     <name>Leucrotta</name>
     <size>L</size>
     <type>monstrosity</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>14 (natural armor)</ac>
     <hp>67 (9d10+18)</hp>
     <speed>walk 50 ft.</speed>
@@ -9039,7 +9039,7 @@ A target covered in the slime takes 5 (1d10) acid damage at the start of each of
     <name>Leviathan</name>
     <size>G</size>
     <type>elemental</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>17</ac>
     <hp>328 (16d20+160)</hp>
     <speed>walk 40 ft., swim 120 ft.</speed>
@@ -9051,7 +9051,7 @@ A target covered in the slime takes 5 (1d10) acid damage at the start of each of
     <cha>17</cha>
     <save>Wis +10, Cha +9</save>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>20</cr>
     <vulnerable/>
     <resist>bludgeoning, piercing, and slashing from nonmagical attacks</resist>
@@ -9121,7 +9121,7 @@ A target covered in the slime takes 5 (1d10) acid damage at the start of each of
     <ancestry>Lonely</ancestry>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>112 (15d8+45)</hp>
     <speed>walk 30 ft.</speed>
@@ -9176,7 +9176,7 @@ The sorrowsworn has two harpoon arms and can grapple up to two creatures at once
     <ancestry>Lost</ancestry>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>78 (12d8+24)</hp>
     <speed>walk 30 ft.</speed>
@@ -9240,7 +9240,7 @@ Until the grapple ends, the target is frightened, and it takes 27 (6d8) psychic 
     <cha>3</cha>
     <skill>Perception +4, Stealth +5</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -9278,7 +9278,7 @@ Until the grapple ends, the target is frightened, and it takes 27 (6d8) psychic 
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>16 (unarmored defense)</ac>
     <hp>60 (11d8+11)</hp>
     <speed>walk 40 ft.</speed>
@@ -9321,8 +9321,8 @@ Until the grapple ends, the target is frightened, and it takes 27 (6d8) psychic 
   <monster>
     <name>Marut</name>
     <size>L</size>
-    <type>construct (inevitable)</type>
-    <alignment>typically lawful neutral</alignment>
+    <type>construct (Inevitable)</type>
+    <alignment>Typically Lawful Neutral</alignment>
     <ac>22 (natural armor)</ac>
     <hp>432 (32d10+256)</hp>
     <speed>walk 40 ft., fly 30 ft. (hover)</speed>
@@ -9392,7 +9392,7 @@ Until the grapple ends, the target is frightened, and it takes 27 (6d8) psychic 
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>16 (studded leather)</ac>
     <hp>84 (13d8+26)</hp>
     <speed>walk 30 ft.</speed>
@@ -9449,8 +9449,8 @@ Until the grapple ends, the target is frightened, and it takes 27 (6d8) psychic 
   <monster>
     <name>Maurezhi</name>
     <size>M</size>
-    <type>fiend (demon)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>88 (16d8+16)</hp>
     <speed>walk 30 ft.</speed>
@@ -9509,8 +9509,8 @@ Until the grapple ends, the target is frightened, and it takes 27 (6d8) psychic 
     <sortname>Demon, Maw</sortname>
     <ancestry>Demon</ancestry>
     <size>M</size>
-    <type>fiend (demon)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>13 (natural armor)</ac>
     <hp>33 (6d8+6)</hp>
     <speed>walk 30 ft.</speed>
@@ -9550,7 +9550,7 @@ Until the grapple ends, the target is frightened, and it takes 27 (6d8) psychic 
     <name>Meazel</name>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>13</ac>
     <hp>35 (10d8-10)</hp>
     <speed>walk 30 ft.</speed>
@@ -9603,7 +9603,7 @@ Until the grapple ends, the target takes 10 (2d6 + 3) bludgeoning damage at the 
     <name>Meenlock</name>
     <size>S</size>
     <type>fey</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>31 (7d6+7)</hp>
     <speed>walk 30 ft.</speed>
@@ -9653,8 +9653,8 @@ The target can repeat the saving throw at the end of each of its turns, ending t
   <monster>
     <name>Merregon</name>
     <size>M</size>
-    <type>fiend (devil)</type>
-    <alignment>typically lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>45 (6d8+18)</hp>
     <speed>walk 30 ft.</speed>
@@ -9709,8 +9709,8 @@ The target can repeat the saving throw at the end of each of its turns, ending t
   <monster>
     <name>Merrenoloth</name>
     <size>M</size>
-    <type>fiend (yugoloth)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>fiend (Yugoloth)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>13</ac>
     <hp>40 (9d8)</hp>
     <speed>walk 30 ft., swim 40 ft.</speed>
@@ -9781,7 +9781,7 @@ Repair: The vessel regains 22 (4d10) hit points.</text>
     <name>Mindwitness</name>
     <size>L</size>
     <type>aberration</type>
-    <alignment>typically lawful neutral</alignment>
+    <alignment>Typically Lawful Neutral</alignment>
     <ac>15 (natural armor)</ac>
     <hp>75 (10d10+20)</hp>
     <speed>walk 0 ft., fly 20 ft. (hover)</speed>
@@ -9841,7 +9841,7 @@ Repair: The vessel regains 22 (4d10) hit points.</text>
   <monster>
     <name>Moloch</name>
     <size>L</size>
-    <type>fiend (devil)</type>
+    <type>fiend (Devil)</type>
     <alignment>Lawful Evil</alignment>
     <ac>19 (natural armor)</ac>
     <hp>253 (22d10+132)</hp>
@@ -9938,8 +9938,8 @@ Repair: The vessel regains 22 (4d10) hit points.</text>
   <monster>
     <name>Molydeus</name>
     <size>H</size>
-    <type>fiend (demon)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>19 (natural armor)</ac>
     <hp>216 (16d12+112)</hp>
     <speed>walk 40 ft.</speed>
@@ -10024,7 +10024,7 @@ Repair: The vessel regains 22 (4d10) hit points.</text>
     <name>Morkoth</name>
     <size>L</size>
     <type>aberration</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>17 (natural armor)</ac>
     <hp>165 (22d10+44)</hp>
     <speed>walk 25 ft., swim 50 ft.</speed>
@@ -10099,8 +10099,8 @@ Hypnotize: The morkoth uses its Hypnosis action, originating at a point within 1
   <monster>
     <name>Mouth of Grolantor</name>
     <size>H</size>
-    <type>giant (hill giant)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>giant (Hill Giant)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>14 (natural armor)</ac>
     <hp>105 (10d12+40)</hp>
     <speed>walk 50 ft.</speed>
@@ -10153,8 +10153,8 @@ d10 | Action
   <monster>
     <name>Nabassu</name>
     <size>M</size>
-    <type>fiend (demon)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>18 (natural armor)</ac>
     <hp>190 (20d8+100)</hp>
     <speed>walk 40 ft., fly 60 ft.</speed>
@@ -10215,8 +10215,8 @@ d10 | Action
   <monster>
     <name>Nagpa</name>
     <size>M</size>
-    <type>monstrosity (wizard)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>monstrosity (Wizard)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>19 (natural armor)</ac>
     <hp>203 (37d8+37)</hp>
     <speed>walk 30 ft.</speed>
@@ -10279,8 +10279,8 @@ d10 | Action
   <monster>
     <name>Narzugon</name>
     <size>M</size>
-    <type>fiend (devil)</type>
-    <alignment>typically lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>20 (plate armor, shield)</ac>
     <hp>112 (15d8+45)</hp>
     <speed>walk 30 ft.</speed>
@@ -10345,7 +10345,7 @@ d10 | Action
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>110 (20d8+20)</hp>
     <speed>walk 30 ft.</speed>
@@ -10406,7 +10406,7 @@ d10 | Action
     <ancestry>Neogi</ancestry>
     <size>S</size>
     <type>aberration</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>33 (6d6+12)</hp>
     <speed>walk 30 ft., climb 30 ft.</speed>
@@ -10468,7 +10468,7 @@ A target can repeat the saving throw at the end of each of its turns, ending the
     <ancestry>Neogi</ancestry>
     <size>T</size>
     <type>aberration</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>11</ac>
     <hp>7 (3d4)</hp>
     <speed>walk 20 ft., climb 20 ft.</speed>
@@ -10479,7 +10479,7 @@ A target can repeat the saving throw at the end of each of its turns, ending the
     <wis>10</wis>
     <cha>9</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/8</cr>
     <vulnerable/>
     <resist/>
@@ -10514,8 +10514,8 @@ A target can repeat the saving throw at the end of each of its turns, ending the
     <sortname>Neogi, Master</sortname>
     <ancestry>Neogi</ancestry>
     <size>M</size>
-    <type>aberration (warlock)</type>
-    <alignment>typically lawful evil</alignment>
+    <type>aberration (Warlock)</type>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>71 (11d8+22)</hp>
     <speed>walk 30 ft., climb 30 ft.</speed>
@@ -10593,7 +10593,7 @@ A target can repeat the saving throw at the end of each of its turns, ending the
     <name>Neothelid</name>
     <size>G</size>
     <type>aberration</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>232 (15d20+75)</hp>
     <speed>walk 30 ft.</speed>
@@ -10605,7 +10605,7 @@ A target can repeat the saving throw at the end of each of its turns, ending the
     <cha>12</cha>
     <save>Int +1, Wis +8, Cha +6</save>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>13</cr>
     <vulnerable/>
     <resist/>
@@ -10651,7 +10651,7 @@ A target can repeat the saving throw at the end of each of its turns, ending the
     <name>Nightwalker</name>
     <size>H</size>
     <type>undead</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>14</ac>
     <hp>337 (25d12+175)</hp>
     <speed>walk 40 ft., fly 40 ft.</speed>
@@ -10663,7 +10663,7 @@ A target can repeat the saving throw at the end of each of its turns, ending the
     <cha>8</cha>
     <save>Con +13</save>
     <passive>9</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>20</cr>
     <vulnerable/>
     <resist>acid, cold, fire, lightning, thunder; bludgeoning, piercing, and slashing from nonmagical attacks</resist>
@@ -10707,8 +10707,8 @@ A target can repeat the saving throw at the end of each of its turns, ending the
   <monster>
     <name>Nilbog</name>
     <size>S</size>
-    <type>fey (goblinoid)</type>
-    <alignment>typically chaotic neutral</alignment>
+    <type>fey (Goblinoid)</type>
+    <alignment>Typically Chaotic Neutral</alignment>
     <ac>13 (leather armor)</ac>
     <hp>7 (2d6)</hp>
     <speed>walk 30 ft.</speed>
@@ -10768,8 +10768,8 @@ The nilbog can't regain hit points, including through magical healing, except th
   <monster>
     <name>Nupperibo</name>
     <size>M</size>
-    <type>fiend (devil)</type>
-    <alignment>typically lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>13 (natural armor)</ac>
     <hp>11 (2d8+2)</hp>
     <speed>walk 20 ft.</speed>
@@ -10815,7 +10815,7 @@ The nilbog can't regain hit points, including through magical healing, except th
     <ancestry>Oblex</ancestry>
     <size>T</size>
     <type>ooze</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>13</ac>
     <hp>18 (4d4+8)</hp>
     <speed>walk 20 ft.</speed>
@@ -10827,7 +10827,7 @@ The nilbog can't regain hit points, including through magical healing, except th
     <cha>10</cha>
     <save>Int +4, Cha +2</save>
     <passive>12</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -10865,7 +10865,7 @@ The nilbog can't regain hit points, including through magical healing, except th
     <ancestry>Ogre</ancestry>
     <size>L</size>
     <type>giant</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>11 (hide armor)</ac>
     <hp>76 (9d10+27)</hp>
     <speed>walk 40 ft.</speed>
@@ -10914,7 +10914,7 @@ The nilbog can't regain hit points, including through magical healing, except th
     <ancestry>Ogre</ancestry>
     <size>L</size>
     <type>giant</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>13 (hide armor)</ac>
     <hp>59 (7d10+21)</hp>
     <speed>walk 40 ft.</speed>
@@ -10956,7 +10956,7 @@ The nilbog can't regain hit points, including through magical healing, except th
     <ancestry>Ogre</ancestry>
     <size>L</size>
     <type>giant</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>11 (hide armor)</ac>
     <hp>59 (7d10+21)</hp>
     <speed>walk 40 ft.</speed>
@@ -11005,7 +11005,7 @@ The target repeats the saving throw if it takes damage and at the end of each of
     <ancestry>Ogre</ancestry>
     <size>L</size>
     <type>giant</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>15 (breastplate, shield)</ac>
     <hp>59 (7d10+21)</hp>
     <speed>walk 40 ft.</speed>
@@ -11043,8 +11043,8 @@ The target repeats the saving throw if it takes damage and at the end of each of
   <monster>
     <name>Oinoloth</name>
     <size>M</size>
-    <type>fiend (yugoloth)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>fiend (Yugoloth)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>17 (natural armor)</ac>
     <hp>119 (14d8+56)</hp>
     <speed>walk 40 ft.</speed>
@@ -11113,7 +11113,7 @@ The poisoned creature can't regain hit points. After every 24 hours that elapse,
   <monster>
     <name>Orcus</name>
     <size>H</size>
-    <type>fiend (demon)</type>
+    <type>fiend (Demon)</type>
     <alignment>Chaotic Evil</alignment>
     <ac>17 (natural armor), 20 (with the Wand of Orcus)</ac>
     <hp>405 (30d12+210)</hp>
@@ -11224,8 +11224,8 @@ Undead Servants. Orcus causes up to six corpses within the lair to rise as skele
   <monster>
     <name>Orthon</name>
     <size>L</size>
-    <type>fiend (devil)</type>
-    <alignment>typically lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>17 (half plate armor)</ac>
     <hp>105 (10d10+50)</hp>
     <speed>walk 30 ft., climb 30 ft.</speed>
@@ -11294,7 +11294,7 @@ Tracking: For the next 24 hours, the orthon knows the direction and distance to 
   <monster>
     <name>Ox</name>
     <size>L</size>
-    <type>beast (cattle)</type>
+    <type>beast (Cattle)</type>
     <alignment>Unaligned</alignment>
     <ac>10</ac>
     <hp>15 (2d10+4)</hp>
@@ -11306,7 +11306,7 @@ Tracking: For the next 24 hours, the orthon knows the direction and distance to 
     <wis>10</wis>
     <cha>4</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -11335,7 +11335,7 @@ Tracking: For the next 24 hours, the orthon knows the direction and distance to 
     <ancestry>Phoenix</ancestry>
     <size>G</size>
     <type>elemental</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>18</ac>
     <hp>175 (10d20+70)</hp>
     <speed>walk 20 ft., fly 120 ft.</speed>
@@ -11347,7 +11347,7 @@ Tracking: For the next 24 hours, the orthon knows the direction and distance to 
     <cha>18</cha>
     <save>Wis +10, Cha +9</save>
     <passive>15</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>16</cr>
     <vulnerable/>
     <resist>bludgeoning, piercing, and slashing from nonmagical attacks</resist>
@@ -11425,7 +11425,7 @@ The explosion destroys the phoenix's body and leaves behind an egg-shaped cinder
   <monster>
     <name>Quetzalcoatlus</name>
     <size>H</size>
-    <type>beast (dinosaur)</type>
+    <type>beast (Dinosaur)</type>
     <alignment>Unaligned</alignment>
     <ac>13 (natural armor)</ac>
     <hp>30 (4d12+4)</hp>
@@ -11438,7 +11438,7 @@ The explosion destroys the phoenix's body and leaves behind an egg-shaped cinder
     <cha>5</cha>
     <skill>Perception +2</skill>
     <passive>12</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -11466,7 +11466,7 @@ The explosion destroys the phoenix's body and leaves behind an egg-shaped cinder
     <name>Quickling</name>
     <size>T</size>
     <type>fey</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>16</ac>
     <hp>10 (3d4+3)</hp>
     <speed>walk 120 ft.</speed>
@@ -11515,8 +11515,8 @@ The explosion destroys the phoenix's body and leaves behind an egg-shaped cinder
     <sortname>Abishai, Red</sortname>
     <ancestry>Abishai</ancestry>
     <size>M</size>
-    <type>fiend (devil)</type>
-    <alignment>typically lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>22 (natural armor)</ac>
     <hp>289 (34d8+136)</hp>
     <speed>walk 30 ft., fly 50 ft.</speed>
@@ -11582,7 +11582,7 @@ The explosion destroys the phoenix's body and leaves behind an egg-shaped cinder
     <name>Redcap</name>
     <size>S</size>
     <type>fey</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>14 (natural armor)</ac>
     <hp>45 (6d6+24)</hp>
     <speed>walk 25 ft.</speed>
@@ -11634,7 +11634,7 @@ The explosion destroys the phoenix's body and leaves behind an egg-shaped cinder
     <name>Retriever</name>
     <size>L</size>
     <type>construct</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>19 (natural armor)</ac>
     <hp>210 (20d10+100)</hp>
     <speed>walk 40 ft., climb 40 ft.</speed>
@@ -11698,7 +11698,7 @@ The explosion destroys the phoenix's body and leaves behind an egg-shaped cinder
     <ancestry>Troll</ancestry>
     <size>L</size>
     <type>giant</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>138 (12d10+72)</hp>
     <speed>walk 30 ft.</speed>
@@ -11746,8 +11746,8 @@ The explosion destroys the phoenix's body and leaves behind an egg-shaped cinder
   <monster>
     <name>Rutterkin</name>
     <size>M</size>
-    <type>fiend (demon)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>12</ac>
     <hp>37 (5d8+15)</hp>
     <speed>walk 20 ft.</speed>
@@ -11791,7 +11791,7 @@ Source:	Mordenkainen Presents: Monsters of the Multiverse p. 114,
     <name>Sea Spawn</name>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>11 (natural armor)</ac>
     <hp>32 (5d8+10)</hp>
     <speed>walk 20 ft., swim 30 ft.</speed>
@@ -11849,8 +11849,8 @@ Until this grapple ends, the sea spawn can't use this tentacle on another target
     <ancestry>Shadar-kai</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (elf)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>humanoid (Elf)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>14</ac>
     <hp>104 (16d8+32)</hp>
     <speed>walk 30 ft.</speed>
@@ -11913,8 +11913,8 @@ Until this grapple ends, the sea spawn can't use this tentacle on another target
     <ancestry>Shadar-kai</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (elf)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Elf)</type>
+    <alignment>Any Alignment</alignment>
     <ac>15 (studded leather)</ac>
     <hp>71 (13d8+13)</hp>
     <speed>walk 30 ft.</speed>
@@ -11972,8 +11972,8 @@ d6 | Effect
     <ancestry>Shadar-kai</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (elf)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>humanoid (Elf)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>15 (studded leather)</ac>
     <hp>136 (21d8+42)</hp>
     <speed>walk 30 ft.</speed>
@@ -12045,7 +12045,7 @@ Hit or Miss: The dagger magically returns to the shadar-kai's hand immediately a
     <ancestry>Shadow Mastiff</ancestry>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>12</ac>
     <hp>44 (8d8+8)</hp>
     <speed>walk 40 ft.</speed>
@@ -12057,7 +12057,7 @@ Hit or Miss: The dagger magically returns to the shadar-kai's hand immediately a
     <cha>5</cha>
     <skill>Perception +5, Stealth +6</skill>
     <passive>15</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>3</cr>
     <vulnerable/>
     <resist>bludgeoning, piercing, and slashing from nonmagical attacks while in dim light or darkness</resist>
@@ -12100,7 +12100,7 @@ Hit or Miss: The dagger magically returns to the shadar-kai's hand immediately a
     <ancestry>Shadow Mastiff</ancestry>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>12</ac>
     <hp>33 (6d8+6)</hp>
     <speed>walk 40 ft.</speed>
@@ -12112,7 +12112,7 @@ Hit or Miss: The dagger magically returns to the shadar-kai's hand immediately a
     <cha>5</cha>
     <skill>Perception +5, Stealth +6</skill>
     <passive>15</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist>bludgeoning, piercing, and slashing from nonmagical attacks while in dim light or darkness</resist>
@@ -12147,8 +12147,8 @@ Hit or Miss: The dagger magically returns to the shadar-kai's hand immediately a
   <monster>
     <name>Shoosuva</name>
     <size>L</size>
-    <type>fiend (demon)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>14 (natural armor)</ac>
     <hp>136 (16d10+48)</hp>
     <speed>walk 40 ft.</speed>
@@ -12198,8 +12198,8 @@ While poisoned in this way, the target is also paralyzed. The target can repeat 
   <monster>
     <name>Sibriex</name>
     <size>H</size>
-    <type>fiend (demon)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>19 (natural armor)</ac>
     <hp>150 (12d12+72)</hp>
     <speed>walk 0 ft., fly 20 ft. (hover)</speed>
@@ -12286,7 +12286,7 @@ While poisoned in this way, the target is also paralyzed. The target can repeat 
     <name>Skulk</name>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>typically chaotic neutral</alignment>
+    <alignment>Typically Chaotic Neutral</alignment>
     <ac>14</ac>
     <hp>18 (4d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -12334,8 +12334,8 @@ Reflective Surfaces. The skulk appears as a drab, smoothskinned biped if its ref
   <monster>
     <name>Skull Lord</name>
     <size>M</size>
-    <type>undead (sorcerer)</type>
-    <alignment>typically lawful evil</alignment>
+    <type>undead (Sorcerer)</type>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>18 (plate armor)</ac>
     <hp>112 (15d8+45)</hp>
     <speed>walk 30 ft.</speed>
@@ -12423,7 +12423,7 @@ Reflective Surfaces. The skulk appears as a drab, smoothskinned biped if its ref
     <name>Slithering Tracker</name>
     <size>M</size>
     <type>ooze</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>14</ac>
     <hp>39 (6d8+12)</hp>
     <speed>walk 30 ft., climb 30 ft., swim 30 ft.</speed>
@@ -12481,7 +12481,7 @@ While grappling the target, the slithering tracker takes only half any damage de
     <name>Spawn of Kyuss</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>10</ac>
     <hp>76 (9d8+36)</hp>
     <speed>walk 30 ft.</speed>
@@ -12539,7 +12539,7 @@ While grappling the target, the slithering tracker takes only half any damage de
     <ancestry>Troll</ancestry>
     <size>L</size>
     <type>giant</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>17 (natural armor)</ac>
     <hp>130 (20d10+20)</hp>
     <speed>walk 30 ft.</speed>
@@ -12596,8 +12596,8 @@ The stunned target can repeat the saving throw at the end of each of its turns, 
     <ancestry>Eladrin, Elf</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>fey (elf)</type>
-    <alignment>typically chaotic neutral</alignment>
+    <type>fey (Elf)</type>
+    <alignment>Typically Chaotic Neutral</alignment>
     <ac>19 (natural armor)</ac>
     <hp>165 (22d8+66)</hp>
     <speed>walk 30 ft.</speed>
@@ -12667,7 +12667,7 @@ The stunned target can repeat the saving throw at the end of each of its turns, 
     <ancestry>Star Spawn</ancestry>
     <size>S</size>
     <type>aberration</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>11</ac>
     <hp>17 (5d6)</hp>
     <speed>walk 30 ft.</speed>
@@ -12708,7 +12708,7 @@ The stunned target can repeat the saving throw at the end of each of its turns, 
     <ancestry>Star Spawn</ancestry>
     <size>L</size>
     <type>aberration</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>136 (13d10+65)</hp>
     <speed>walk 30 ft.</speed>
@@ -12760,7 +12760,7 @@ The stunned target can repeat the saving throw at the end of each of its turns, 
     <ancestry>Star Spawn</ancestry>
     <size>M</size>
     <type>aberration</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>168 (16d8+96)</hp>
     <speed>walk 30 ft.</speed>
@@ -12846,7 +12846,7 @@ The stunned target can repeat the saving throw at the end of each of its turns, 
     <ancestry>Star Spawn</ancestry>
     <size>M</size>
     <type>aberration</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>14</ac>
     <hp>71 (13d8+13)</hp>
     <speed>walk 40 ft., climb 40 ft.</speed>
@@ -12902,7 +12902,7 @@ The stunned target can repeat the saving throw at the end of each of its turns, 
     <ancestry>Star Spawn</ancestry>
     <size>M</size>
     <type>aberration</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>17 (natural armor)</ac>
     <hp>153 (18d8+72)</hp>
     <speed>walk 30 ft.</speed>
@@ -12964,7 +12964,7 @@ The seer takes 5 (1d10) force damage if it ends its turn inside an object.</text
     <name>Steel Predator</name>
     <size>L</size>
     <type>construct</type>
-    <alignment>typically lawful neutral</alignment>
+    <alignment>Typically Lawful Neutral</alignment>
     <ac>20 (natural armor)</ac>
     <hp>207 (18d10+108)</hp>
     <speed>walk 40 ft.</speed>
@@ -13029,7 +13029,7 @@ The seer takes 5 (1d10) force damage if it ends its turn inside an object.</text
     <name>Stegosaurus</name>
     <sortname>Dinosaur, Stegosaurus</sortname>
     <size>H</size>
-    <type>beast (dinosaur)</type>
+    <type>beast (Dinosaur)</type>
     <alignment>Unaligned</alignment>
     <ac>13 (natural armor)</ac>
     <hp>76 (8d12+24)</hp>
@@ -13041,7 +13041,7 @@ The seer takes 5 (1d10) force damage if it ends its turn inside an object.</text
     <wis>11</wis>
     <cha>5</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>4</cr>
     <vulnerable/>
     <resist/>
@@ -13064,7 +13064,7 @@ The seer takes 5 (1d10) force damage if it ends its turn inside an object.</text
   <monster>
     <name>Stench Kow</name>
     <size>L</size>
-    <type>fiend (cattle)</type>
+    <type>fiend (Cattle)</type>
     <alignment>Unaligned</alignment>
     <ac>10</ac>
     <hp>15 (2d10+4)</hp>
@@ -13076,7 +13076,7 @@ The seer takes 5 (1d10) force damage if it ends its turn inside an object.</text
     <wis>10</wis>
     <cha>4</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/2</cr>
     <vulnerable/>
     <resist>cold, fire, poison</resist>
@@ -13104,7 +13104,7 @@ The seer takes 5 (1d10) force damage if it ends its turn inside an object.</text
     <name>Stone Cursed</name>
     <size>M</size>
     <type>construct</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>17 (natural armor)</ac>
     <hp>19 (3d8+6)</hp>
     <speed>walk 10 ft.</speed>
@@ -13153,7 +13153,7 @@ The seer takes 5 (1d10) force damage if it ends its turn inside an object.</text
     <ancestry>Stone Giant</ancestry>
     <size>H</size>
     <type>giant</type>
-    <alignment>typically chaotic neutral</alignment>
+    <alignment>Typically Chaotic Neutral</alignment>
     <ac>18 (natural armor)</ac>
     <hp>161 (14d12+70)</hp>
     <speed>walk 40 ft.</speed>
@@ -13209,7 +13209,7 @@ The seer takes 5 (1d10) force damage if it ends its turn inside an object.</text
     <ancestry>Storm Giant</ancestry>
     <size>H</size>
     <type>giant</type>
-    <alignment>typically chaotic good</alignment>
+    <alignment>Typically Chaotic Good</alignment>
     <ac>12</ac>
     <hp>230 (20d12+100)</hp>
     <speed>walk 50 ft., fly 50 ft. (hover), swim 50 ft.</speed>
@@ -13291,8 +13291,8 @@ Gale: The giant creates a 60-foot-long, 10-foot-wide line of strong wind (or str
     <sortname>Eladrin, Summer</sortname>
     <ancestry>Eladrin, Elf</ancestry>
     <size>M</size>
-    <type>fey (elf)</type>
-    <alignment>typically chaotic neutral</alignment>
+    <type>fey (Elf)</type>
+    <alignment>Typically Chaotic Neutral</alignment>
     <ac>19 (natural armor)</ac>
     <hp>165 (22d8+66)</hp>
     <speed>walk 50 ft.</speed>
@@ -13357,7 +13357,7 @@ Gale: The giant creates a 60-foot-long, 10-foot-wide line of strong wind (or str
     <ancestry>Rat</ancestry>
     <size>M</size>
     <type>swarm of tiny aberrations</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>12</ac>
     <hp>76 (17d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -13425,7 +13425,7 @@ Gale: The giant creates a 60-foot-long, 10-foot-wide line of strong wind (or str
     <wis>2</wis>
     <cha>1</cha>
     <passive>6</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/2</cr>
     <vulnerable>fire</vulnerable>
     <resist>piercing, slashing</resist>
@@ -13456,7 +13456,7 @@ At the end of each of the poisoned target's turns, the target takes 3 (1d6) pois
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>17 (leather armor, suave defense)</ac>
     <hp>66 (12d8+12)</hp>
     <speed>walk 30 ft.</speed>
@@ -13511,7 +13511,7 @@ At the end of each of the poisoned target's turns, the target takes 3 (1d6) pois
     <ancestry>Sword Wraith</ancestry>
     <size>M</size>
     <type>undead</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>18 (breastplate, shield)</ac>
     <hp>127 (15d8+60)</hp>
     <speed>walk 30 ft.</speed>
@@ -13576,7 +13576,7 @@ At the end of each of the poisoned target's turns, the target takes 3 (1d6) pois
     <ancestry>Sword Wraith</ancestry>
     <size>M</size>
     <type>undead</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>16 (chain shirt, shield)</ac>
     <hp>45 (6d8+18)</hp>
     <speed>walk 30 ft.</speed>
@@ -13624,8 +13624,8 @@ At the end of each of the poisoned target's turns, the target takes 3 (1d6) pois
   <monster>
     <name>Tanarukk</name>
     <size>M</size>
-    <type>fiend (demon)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>14 (natural armor)</ac>
     <hp>95 (10d8+50)</hp>
     <speed>walk 30 ft.</speed>
@@ -13684,7 +13684,7 @@ At the end of each of the poisoned target's turns, the target takes 3 (1d6) pois
     <ancestry>Vegepygmy</ancestry>
     <size>M</size>
     <type>plant</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>14 (natural armor)</ac>
     <hp>27 (5d8+5)</hp>
     <speed>walk 30 ft.</speed>
@@ -13696,7 +13696,7 @@ At the end of each of the poisoned target's turns, the target takes 3 (1d6) pois
     <cha>6</cha>
     <skill>Perception +4, Stealth +3</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable/>
     <resist>lightning, piercing</resist>
@@ -13731,7 +13731,7 @@ At the end of each of the poisoned target's turns, the target takes 3 (1d6) pois
   <monster>
     <name>Titivilus</name>
     <size>M</size>
-    <type>fiend (devil)</type>
+    <type>fiend (Devil)</type>
     <alignment>Lawful Evil</alignment>
     <ac>20 (natural armor)</ac>
     <hp>150 (20d8+60)</hp>
@@ -13828,7 +13828,7 @@ At the end of each of the poisoned target's turns, the target takes 3 (1d6) pois
     <name>Tlincalli</name>
     <size>L</size>
     <type>monstrosity</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>15 (natural armor)</ac>
     <hp>85 (10d10+30)</hp>
     <speed>walk 40 ft.</speed>
@@ -13884,7 +13884,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>17 (natural armor)</ac>
     <hp>22 (4d8+4)</hp>
     <speed>walk 30 ft.</speed>
@@ -13942,7 +13942,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>17 (natural armor)</ac>
     <hp>33 (6d8+6)</hp>
     <speed>walk 30 ft.</speed>
@@ -14006,7 +14006,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>49 (11d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -14073,7 +14073,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <cha>4</cha>
     <skill>Stealth +2</skill>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>3</cr>
     <vulnerable/>
     <resist/>
@@ -14103,8 +14103,8 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
   <monster>
     <name>Ulitharid</name>
     <size>L</size>
-    <type>aberration (mind flayer)</type>
-    <alignment>typically lawful evil</alignment>
+    <type>aberration (Mind Flayer)</type>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>15 (breastplate)</ac>
     <hp>127 (17d10+14)</hp>
     <speed>walk 30 ft.</speed>
@@ -14171,7 +14171,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <name>Vampiric Mist</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>13</ac>
     <hp>30 (4d8+12)</hp>
     <speed>walk 0 ft., fly 30 ft. (hover)</speed>
@@ -14183,7 +14183,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <cha>7</cha>
     <save>Wis +3</save>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>3</cr>
     <vulnerable/>
     <resist>acid, cold, lightning, necrotic, thunder; bludgeoning, piercing, and slashing from nonmagical attacks</resist>
@@ -14226,7 +14226,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <name>Vargouille</name>
     <size>T</size>
     <type>fiend</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>12</ac>
     <hp>18 (4d4+8)</hp>
     <speed>walk 5 ft., fly 40 ft.</speed>
@@ -14271,7 +14271,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <ancestry>Vegepygmy</ancestry>
     <size>S</size>
     <type>plant</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>13 (natural armor)</ac>
     <hp>13 (3d6+3)</hp>
     <speed>walk 30 ft.</speed>
@@ -14322,7 +14322,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <ancestry>Vegepygmy</ancestry>
     <size>S</size>
     <type>plant</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>14 (natural armor)</ac>
     <hp>33 (6d6+12)</hp>
     <speed>walk 30 ft.</speed>
@@ -14381,7 +14381,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <name>Velociraptor</name>
     <sortname>Dinosaur, Velociraptor</sortname>
     <size>T</size>
-    <type>beast (dinosaur)</type>
+    <type>beast (Dinosaur)</type>
     <alignment>Unaligned</alignment>
     <ac>13 (natural armor)</ac>
     <hp>10 (3d4+3)</hp>
@@ -14394,7 +14394,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <cha>6</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -14433,7 +14433,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <ancestry>Troll</ancestry>
     <size>L</size>
     <type>giant</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>94 (9d10+45)</hp>
     <speed>walk 30 ft.</speed>
@@ -14493,8 +14493,8 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <ancestry>Priest</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (cleric)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Cleric)</type>
+    <alignment>Any Alignment</alignment>
     <ac>18 (plate armor)</ac>
     <hp>117 (18d8+36)</hp>
     <speed>walk 30 ft.</speed>
@@ -14555,7 +14555,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>13 (16 with mage armor)</ac>
     <hp>67 (15d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -14616,7 +14616,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>13 (16 with mage armor)</ac>
     <hp>78 (12d8+24)</hp>
     <speed>walk 30 ft.</speed>
@@ -14682,7 +14682,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>13 (16 with mage armor)</ac>
     <hp>91 (14d8+28)</hp>
     <speed>walk 30 ft.</speed>
@@ -14740,7 +14740,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>18 (plate armor)</ac>
     <hp>229 (27d8+108)</hp>
     <speed>walk 30 ft.</speed>
@@ -14811,8 +14811,8 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
   <monster>
     <name>Wastrilith</name>
     <size>L</size>
-    <type>fiend (demon)</type>
-    <alignment>typically chaotic evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>18 (natural armor)</ac>
     <hp>157 (15d10+75)</hp>
     <speed>walk 30 ft., swim 80 ft.</speed>
@@ -14881,7 +14881,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <ancestry>Elemental</ancestry>
     <size>M</size>
     <type>elemental</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>18 (plate armor)</ac>
     <hp>127 (17d8+51)</hp>
     <speed>walk 40 ft., swim 40 ft.</speed>
@@ -14927,8 +14927,8 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <sortname>Abishai, White</sortname>
     <ancestry>Abishai</ancestry>
     <size>M</size>
-    <type>fiend (devil)</type>
-    <alignment>typically lawful evil</alignment>
+    <type>fiend (Devil)</type>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>68 (8d8+32)</hp>
     <speed>walk 30 ft., fly 40 ft.</speed>
@@ -14997,8 +14997,8 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <ancestry>Eladrin, Elf</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>fey (elf)</type>
-    <alignment>typically chaotic neutral</alignment>
+    <type>fey (Elf)</type>
+    <alignment>Typically Chaotic Neutral</alignment>
     <ac>19 (natural armor)</ac>
     <hp>165 (22d8+66)</hp>
     <speed>walk 30 ft.</speed>
@@ -15070,7 +15070,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <ancestry>Woad</ancestry>
     <size>M</size>
     <type>plant</type>
-    <alignment>typically lawful neutral</alignment>
+    <alignment>Typically Lawful Neutral</alignment>
     <ac>18 (natural armor, shield)</ac>
     <hp>75 (10d8+30)</hp>
     <speed>walk 30 ft., climb 30 ft.</speed>
@@ -15124,7 +15124,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <ancestry>Sorrowsworn</ancestry>
     <size>S</size>
     <type>monstrosity</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>10 (4d6-4)</hp>
     <speed>walk 40 ft.</speed>
@@ -15135,7 +15135,7 @@ If it fails the saving throw by 5 or more, the target is also paralyzed while po
     <wis>6</wis>
     <cha>5</cha>
     <passive>8</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist>bludgeoning, piercing, and slashing while in dim light or darkness</resist>
@@ -15165,7 +15165,7 @@ While attached, the sorrowsworn can't attack, and at the start of each of the so
     <name>Xvart</name>
     <size>S</size>
     <type>monstrosity</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>13 (leather armor)</ac>
     <hp>7 (2d6)</hp>
     <speed>walk 30 ft.</speed>
@@ -15214,7 +15214,7 @@ While attached, the sorrowsworn can't attack, and at the start of each of the so
     <name>Xvart Warlock of Raxivort</name>
     <size>S</size>
     <type>monstrosity</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>12</ac>
     <hp>22 (5d6+5)</hp>
     <speed>walk 30 ft.</speed>
@@ -15278,8 +15278,8 @@ While attached, the sorrowsworn can't attack, and at the start of each of the so
   <monster>
     <name>Yagnoloth</name>
     <size>L</size>
-    <type>fiend (yugoloth)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>fiend (Yugoloth)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>17 (natural armor)</ac>
     <hp>147 (14d10+70)</hp>
     <speed>walk 40 ft.</speed>
@@ -15351,7 +15351,7 @@ The target must succeed on a DC 16 Constitution saving throw, or its hit point m
   <monster>
     <name>Yeenoghu</name>
     <size>H</size>
-    <type>fiend (demon)</type>
+    <type>fiend (Demon)</type>
     <alignment>Chaotic Evil</alignment>
     <ac>20 (natural armor)</ac>
     <hp>333 (23d12+184)</hp>
@@ -15449,7 +15449,7 @@ Pack Rush. Each gnoll or hyena that Yeenoghu can see can use its reaction to mov
     <ancestry>Hound</ancestry>
     <size>L</size>
     <type>fey</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>14 (natural armor)</ac>
     <hp>51 (6d10+18)</hp>
     <speed>walk 40 ft., fly 40 ft. (hover)</speed>
@@ -15545,7 +15545,7 @@ Pack Rush. Each gnoll or hyena that Yeenoghu can see can use its reaction to mov
     <ancestry>Yuan-ti</ancestry>
     <size>H</size>
     <type>monstrosity</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>189 (18d12+72)</hp>
     <speed>walk 40 ft., climb 40 ft., swim 40 ft.</speed>
@@ -15623,7 +15623,7 @@ Until this grapple ends, the target is restrained, and it takes 16 (3d6 + 6) blu
     <ancestry>Yuan-ti</ancestry>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>14 (natural armor)</ac>
     <hp>45 (7d8+14)</hp>
     <speed>walk 30 ft.</speed>
@@ -15674,8 +15674,8 @@ Until this grapple ends, the target is restrained, and it takes 16 (3d6 + 6) blu
     <sortname>Yuan-ti, Mind Whisperer</sortname>
     <ancestry>Yuan-ti</ancestry>
     <size>M</size>
-    <type>monstrosity (warlock)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>monstrosity (Warlock)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>14 (natural armor)</ac>
     <hp>71 (13d8+13)</hp>
     <speed>walk 30 ft.</speed>
@@ -15753,8 +15753,8 @@ Until this grapple ends, the target is restrained, and it takes 16 (3d6 + 6) blu
     <sortname>Yuan-ti, Nightmare Speaker</sortname>
     <ancestry>Yuan-ti</ancestry>
     <size>M</size>
-    <type>monstrosity (warlock)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>monstrosity (Warlock)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>14 (natural armor)</ac>
     <hp>71 (13d8+13)</hp>
     <speed>walk 30 ft.</speed>
@@ -15837,8 +15837,8 @@ The target must make a DC 13 Intelligence saving throw. On a failed save, the ta
     <sortname>Yuan-ti, Pit Master</sortname>
     <ancestry>Yuan-ti</ancestry>
     <size>M</size>
-    <type>monstrosity (warlock)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>monstrosity (Warlock)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>14 (natural armor)</ac>
     <hp>88 (16d8+16)</hp>
     <speed>walk 30 ft.</speed>
@@ -15911,7 +15911,7 @@ The target must make a DC 13 Intelligence saving throw. On a failed save, the ta
     <name>Zaratan</name>
     <size>G</size>
     <type>elemental</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>21 (natural armor)</ac>
     <hp>307 (15d20+150)</hp>
     <speed>walk 40 ft., swim 40 ft.</speed>
@@ -15923,7 +15923,7 @@ The target must make a DC 13 Intelligence saving throw. On a failed save, the ta
     <cha>18</cha>
     <save>Wis +12, Cha +11</save>
     <passive>15</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>22</cr>
     <vulnerable/>
     <resist>cold, fire, lightning; bludgeoning, piercing, and slashing from nonmagical attacks</resist>
@@ -16009,7 +16009,7 @@ The next time it takes a legendary action, it must take its Revitalize or Emerge
   <monster>
     <name>Zariel</name>
     <size>L</size>
-    <type>fiend (devil)</type>
+    <type>fiend (Devil)</type>
     <alignment>Lawful Evil</alignment>
     <ac>21 (natural armor)</ac>
     <hp>420 (29d10+261)</hp>
@@ -16111,7 +16111,7 @@ Infernal Illusions: Zariel casts the major image spell four times, targeting dif
   <monster>
     <name>Zuggtmoy</name>
     <size>L</size>
-    <type>fiend (demon)</type>
+    <type>fiend (Demon)</type>
     <alignment>Chaotic Evil</alignment>
     <ac>18 (natural armor)</ac>
     <hp>304 (32d10+128)</hp>

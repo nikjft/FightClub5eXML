@@ -25,7 +25,7 @@
     <cha>4</cha>
     <skill>Perception +4</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>5</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Necrotic, Poison, Psychic</resist>
@@ -169,7 +169,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <save>Str +9, Con +8</save>
     <passive>12</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>13</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Psychic</resist>
@@ -249,7 +249,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>11</wis>
     <cha>5</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>5</cr>
     <vulnerable/>
     <resist/>
@@ -290,7 +290,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>11</wis>
     <cha>5</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>8</cr>
     <vulnerable/>
     <resist/>
@@ -405,7 +405,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>5</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>3</cr>
     <vulnerable/>
     <resist/>
@@ -451,7 +451,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>12</wis>
     <cha>7</cha>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable/>
     <resist/>
@@ -479,7 +479,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Apprentice (SW5e)</name>
     <size>M</size>
-    <type>humanoid (any)</type>
+    <type>humanoid (Any)</type>
     <alignment>any dark</alignment>
     <ac>13 (combat suit)</ac>
     <hp>33 (6d8+6)</hp>
@@ -530,7 +530,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Aqualish Enforcer</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>chaotic dark</alignment>
+    <alignment>Chaotic dark</alignment>
     <ac>16 (durasteel armor)</ac>
     <hp>93 (11d8+44)</hp>
     <speed>walk 30 ft.</speed>
@@ -587,8 +587,8 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Aquatic Jedi Master</name>
     <size>M</size>
-    <type>humanoid (nautolan)</type>
-    <alignment>chaotic light</alignment>
+    <type>humanoid (Nautolan)</type>
+    <alignment>Chaotic light</alignment>
     <ac>18 (heavy combat suit, light shield generator) or 20 (knight speed)</ac>
     <hp>195 (30d8+60)</hp>
     <speed>walk 40 ft., swim 30 ft.</speed>
@@ -698,8 +698,8 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Armstech Specialist</name>
     <size>M</size>
-    <type>humanoid (duros)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Duros)</type>
+    <alignment>Any Alignment</alignment>
     <ac>17 (heavy combat suit)</ac>
     <hp>98 (13d8+39)</hp>
     <speed>walk 30 ft.</speed>
@@ -791,7 +791,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>10</wis>
     <cha>5</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -816,8 +816,8 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Assassin (SW5e)</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>15 (heavy combat suit)</ac>
     <hp>78 (12d8+24)</hp>
     <speed>walk 30 ft.</speed>
@@ -881,7 +881,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>10</wis>
     <cha>7</cha>
     <save>STR +14, CON +12</save>
-    <languages>—</languages>
+    <languages/>
     <cr>19</cr>
     <vulnerable/>
     <resist>Psychic</resist>
@@ -972,7 +972,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>10</wis>
     <cha>7</cha>
     <save>Dex +5</save>
-    <languages>—</languages>
+    <languages/>
     <cr>4</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Necrotic, Poison, Psychic</resist>
@@ -1029,7 +1029,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>14</wis>
     <cha>7</cha>
     <save>Str +10, Con +8</save>
-    <languages>—</languages>
+    <languages/>
     <cr>11</cr>
     <vulnerable/>
     <resist>Psychic</resist>
@@ -1096,7 +1096,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>10</wis>
     <cha>7</cha>
     <save>Str +12, Con +10</save>
-    <languages>—</languages>
+    <languages/>
     <cr>18</cr>
     <vulnerable/>
     <resist>Psychic</resist>
@@ -1215,7 +1215,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Avatar of Abeloth</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>neutral dark</alignment>
+    <alignment>Neutral dark</alignment>
     <ac>17 (force shield)</ac>
     <hp>153 (18d6+90)</hp>
     <speed>walk 40 ft.</speed>
@@ -1326,7 +1326,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>10</wis>
     <cha>6</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable>fire</vulnerable>
     <resist>kinetic</resist>
@@ -1362,7 +1362,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>10</wis>
     <cha>7</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable>fire</vulnerable>
     <resist>kinetic</resist>
@@ -1398,7 +1398,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>7</wis>
     <cha>4</cha>
     <passive>8</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable>Fire</vulnerable>
     <resist/>
@@ -1439,7 +1439,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>4</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Necrotic, Poison, Psychic</resist>
@@ -1510,7 +1510,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>B'omarr Monk Initiate</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any neutral alignment</alignment>
+    <alignment>Any Neutral Alignment</alignment>
     <ac>12 (Combat Suit)</ac>
     <hp>9 (2d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -1820,7 +1820,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>11</wis>
     <cha>6</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>4</cr>
     <vulnerable/>
     <resist/>
@@ -1865,7 +1865,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>11</wis>
     <cha>6</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>6</cr>
     <vulnerable/>
     <resist/>
@@ -1899,7 +1899,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Battle Hydra</name>
     <size>H</size>
     <type>aberration</type>
-    <alignment>neutral dark</alignment>
+    <alignment>Neutral dark</alignment>
     <ac>14 (natural armor)</ac>
     <hp>126 (11d12+55)</hp>
     <speed>walk 30 ft., fly 60 ft.</speed>
@@ -1911,7 +1911,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <skill>Perception +7</skill>
     <passive>17</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>9</cr>
     <vulnerable/>
     <resist/>
@@ -2201,8 +2201,8 @@ Source:	SW5e Fisto's Codex</description>
   <monster>
     <name>Berserker (SW5e)</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13 (heavy combat suit)</ac>
     <hp>67 (9d8+27)</hp>
     <speed>walk 35 ft.</speed>
@@ -2235,7 +2235,7 @@ Source:	SW5e Fisto's Codex</description>
   <monster>
     <name>Black Sun Human Replica Droid (HRD)</name>
     <size>M</size>
-    <type>droid (appears human)</type>
+    <type>droid (Appears Human)</type>
     <alignment>unaligned</alignment>
     <ac>19 (concealed armored alloy)</ac>
     <hp>95 (12d8+36)</hp>
@@ -2303,7 +2303,7 @@ Source:	SW5e Fisto's Codex</description>
   <monster>
     <name>Black Sun Vigo</name>
     <size>M</size>
-    <type>humanoid (falleen)</type>
+    <type>humanoid (Falleen)</type>
     <alignment>lawful dark</alignment>
     <ac>16 (heavy combat suit and light shield generator)</ac>
     <hp>98 (10d8+53)</hp>
@@ -2448,7 +2448,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>5</cha>
     <skill>Athletics +6</skill>
     <passive>8</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -2496,7 +2496,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>7</wis>
     <cha>5</cha>
     <passive>8</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -2541,7 +2541,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>5</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable/>
     <resist/>
@@ -2586,7 +2586,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>5</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/8</cr>
     <vulnerable/>
     <resist/>
@@ -2705,7 +2705,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Bounty Hunter</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>neutral balanced</alignment>
+    <alignment>Neutral balanced</alignment>
     <ac>18 (heavy durasteel armor)</ac>
     <hp>98 (15d8+30)</hp>
     <speed>walk 30 ft.</speed>
@@ -3037,8 +3037,8 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Captain</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>20 (powered durasteel armor, heavy shield)</ac>
     <hp>97 (6d8+12)</hp>
     <speed>walk 30 ft.</speed>
@@ -3141,7 +3141,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>10</wis>
     <cha>2</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable>fire</vulnerable>
     <resist>acid</resist>
@@ -3167,8 +3167,8 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Cato Neimodian Citizen</name>
     <size>M</size>
-    <type>humanoid (neimoidian)</type>
-    <alignment>any</alignment>
+    <type>humanoid (Neimoidian)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -3208,7 +3208,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>10</wis>
     <cha>5</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -3232,7 +3232,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Combat Engineer</name>
     <size>M</size>
-    <type>humanoid (any)</type>
+    <type>humanoid (Any)</type>
     <alignment>unaligned</alignment>
     <ac>13 (heavy combat suit)</ac>
     <hp>45 (7d8+14)</hp>
@@ -3338,8 +3338,8 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Commoner (SW5e)</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -3380,7 +3380,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>6</cha>
     <skill>Perception +4</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>3</cr>
     <vulnerable>Ion</vulnerable>
     <resist/>
@@ -3413,7 +3413,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Darga The Hutt</name>
     <size>L</size>
-    <type>humanoid (hutt)</type>
+    <type>humanoid (Hutt)</type>
     <alignment>unaligned</alignment>
     <ac>14 (Hide, Survival Instinct)</ac>
     <hp>128 (14d10+60)</hp>
@@ -3496,7 +3496,7 @@ Intelligence modifier (rounded down, included in Armor Class).</text>
   <monster>
     <name>Cyborg Khagan</name>
     <size>M</size>
-    <type>humanoid (kaleesh)</type>
+    <type>humanoid (Kaleesh)</type>
     <alignment>any dark</alignment>
     <ac>17 (natural armor)</ac>
     <hp>77 (14d8+14)</hp>
@@ -3592,7 +3592,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Cyborg Khagan (revised)</name>
     <size>M</size>
-    <type>humanoid (kaleesh)</type>
+    <type>humanoid (Kaleesh)</type>
     <alignment>any dark</alignment>
     <ac>17 (natural armor)</ac>
     <hp>133 (11d8+22)</hp>
@@ -3709,8 +3709,8 @@ Source:	by zheadings Source:by zheadings: https://www.gmbinder.com/share/-LyjlWI
   <monster>
     <name>Dark Acolyte</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>11 (unarmored)</ac>
     <hp>9 (2d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -3750,7 +3750,7 @@ Source:	by zheadings Source:by zheadings: https://www.gmbinder.com/share/-LyjlWI
   <monster>
     <name>Dark Lord</name>
     <size>M</size>
-    <type>humanoid (any)</type>
+    <type>humanoid (Any)</type>
     <alignment>any dark</alignment>
     <ac>12 (15 with *battle precognition (universal Force)*)</ac>
     <hp>99 (18d8+18)</hp>
@@ -3804,7 +3804,7 @@ Source:	by zheadings Source:by zheadings: https://www.gmbinder.com/share/-LyjlWI
     <name>Dark Lord Spirit</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>neutral dark</alignment>
+    <alignment>Neutral dark</alignment>
     <ac>20 (natural armor)</ac>
     <hp>313 (33d8+165)</hp>
     <speed>walk 40 ft.</speed>
@@ -3898,7 +3898,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Dark Side Spirit</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>neutral dark</alignment>
+    <alignment>Neutral dark</alignment>
     <ac>13 (natural armor)</ac>
     <hp>40 (9d8)</hp>
     <speed>walk 30 ft., fly 40 ft. (hover)</speed>
@@ -4134,7 +4134,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Detention Warden</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>lawful neutral</alignment>
+    <alignment>Lawful Neutral</alignment>
     <ac>12 (Combat Suit)</ac>
     <hp>18 (4d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -4179,7 +4179,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable/>
     <resist/>
@@ -4232,7 +4232,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable/>
     <resist/>
@@ -4284,7 +4284,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>4</cha>
     <skill>Perception +4</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>8</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Necrotic, Poison, Psychic</resist>
@@ -4605,7 +4605,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>5</cha>
     <skill>Perception +4, Stealth +5</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>8</cr>
     <vulnerable/>
     <resist/>
@@ -4767,7 +4767,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>11</cha>
     <skill>Arcana +3, Investigation +3</skill>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Necrotic, Poison, Psychic</resist>
@@ -4867,7 +4867,7 @@ ELITE MANDALORIAN -->
     <save>Dex +10, Con +9, Int +7</save>
     <skill>Acrobatics +10, Athletics +6, Deception +9, Insight +9, Perception +9, Sleight of Hand +10, Stealth +10</skill>
     <passive>19</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>16</cr>
     <vulnerable/>
     <resist/>
@@ -4966,7 +4966,7 @@ ELITE MANDALORIAN -->
     <cha>4</cha>
     <skill>Stealth +7, Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/2</cr>
     <vulnerable>Ion</vulnerable>
     <resist>RESISTANCES</resist>
@@ -5025,7 +5025,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>8</wis>
     <cha>4</cha>
     <passive>9</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/8</cr>
     <vulnerable/>
     <resist/>
@@ -5057,7 +5057,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>11</wis>
     <cha>7</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/8</cr>
     <vulnerable/>
     <resist/>
@@ -5090,7 +5090,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>8</cha>
     <save>Con +8, Wis +4</save>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>11</cr>
     <vulnerable/>
     <resist/>
@@ -5150,7 +5150,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>4</cha>
     <save>Con +8, Wis +4</save>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>11</cr>
     <vulnerable/>
     <resist/>
@@ -5211,7 +5211,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <save>CON +5</save>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>3</cr>
     <vulnerable/>
     <resist/>
@@ -5263,7 +5263,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <save>CON +5</save>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>5</cr>
     <vulnerable/>
     <resist/>
@@ -5319,7 +5319,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>8</cha>
     <skill>Athletics +6</skill>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/2</cr>
     <vulnerable/>
     <resist/>
@@ -5456,7 +5456,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>8</cha>
     <skill>Stealth +3</skill>
     <passive>12</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable/>
     <resist/>
@@ -5503,7 +5503,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <save>DEX +7</save>
     <skill>Stealth +7, Perception +3</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>3</cr>
     <vulnerable>Ion</vulnerable>
     <resist/>
@@ -5714,7 +5714,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>4</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable/>
     <resist/>
@@ -5755,7 +5755,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>18</cha>
     <save>Wis +12, Cha +11</save>
     <passive>15</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>23</cr>
     <vulnerable/>
     <resist>Energy, Ion, and kinetic from unenhanced weapons</resist>
@@ -5846,7 +5846,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <skill>Stealth +5</skill>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/2</cr>
     <vulnerable/>
     <resist/>
@@ -5878,8 +5878,8 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Gamorrean Guard</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>15 (natural armor)</ac>
     <hp>84 (9d8+36)</hp>
     <speed>walk 40 ft.</speed>
@@ -5915,8 +5915,8 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Gamorrean Minion</name>
     <size>M</size>
-    <type>humanoid (gamorrean)</type>
-    <alignment>chaotic dark</alignment>
+    <type>humanoid (Gamorrean)</type>
+    <alignment>Chaotic dark</alignment>
     <ac>15 (natural armor)</ac>
     <hp>23 (3d8+9)</hp>
     <speed>walk 40 ft.</speed>
@@ -5966,8 +5966,8 @@ Source:	SW5e Fisto's Codex</description>
   <monster>
     <name>Gamorrean Jailer</name>
     <size>M</size>
-    <type>humanoid (gamorrean)</type>
-    <alignment>chaotic dark</alignment>
+    <type>humanoid (Gamorrean)</type>
+    <alignment>Chaotic dark</alignment>
     <ac>15 (natural armor)</ac>
     <hp>23 (3d8+9)</hp>
     <speed>walk 40 ft.</speed>
@@ -6022,8 +6022,8 @@ Source:	SW5e Dawn of Defiance: A Wretched Hive</description>
   <monster>
     <name>Gamorrean Thug</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (heavy combat suit)</ac>
     <hp>11 (2d8+2)</hp>
     <speed>walk 30 ft.</speed>
@@ -6076,8 +6076,8 @@ Source:	Dawn of Defiance: The Traitor's Gambit</description>
   <monster>
     <name>Gamorrean Warlord</name>
     <size>M</size>
-    <type>humanoid (gamorrean)</type>
-    <alignment>chaotic dark</alignment>
+    <type>humanoid (Gamorrean)</type>
+    <alignment>Chaotic dark</alignment>
     <ac>16 (composite armor)</ac>
     <hp>30 (4d8+12)</hp>
     <speed>walk 40 ft.</speed>
@@ -6137,8 +6137,8 @@ Source:	SW5e Dawn of Defiance: A Wretched Hive</description>
   <monster>
     <name>Gamorrean Warrior</name>
     <size>M</size>
-    <type>humanoid (gamorrean)</type>
-    <alignment>chaotic dark</alignment>
+    <type>humanoid (Gamorrean)</type>
+    <alignment>Chaotic dark</alignment>
     <ac>15 (natural armor)</ac>
     <hp>30 (4d8+12)</hp>
     <speed>walk 40 ft.</speed>
@@ -6189,7 +6189,7 @@ Source:	SW5e Fisto's Codex</description>
     <name>Ganga Lor</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>chaotic neutral</alignment>
+    <alignment>Chaotic Neutral</alignment>
     <ac>13 (Heavy Combat Suit)</ac>
     <hp>11 (2d8+2)</hp>
     <speed>walk 30 ft.</speed>
@@ -6234,7 +6234,7 @@ Source:	SW5e Fisto's Codex</description>
     <cha>7</cha>
     <skill>Perception +3</skill>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable/>
     <resist/>
@@ -6321,7 +6321,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <skill>Stealth +5, Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>6</cr>
     <vulnerable/>
     <resist/>
@@ -6384,7 +6384,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>10</wis>
     <cha>5</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable/>
     <resist/>
@@ -6428,7 +6428,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>14</wis>
     <cha>5</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -6460,8 +6460,8 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Gladiator (SW5e)</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>chaotic dark</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Chaotic dark</alignment>
     <ac>16 (combat suit, heavy shield)</ac>
     <hp>112 (15d8+45)</hp>
     <speed>walk 30 ft.</speed>
@@ -6792,7 +6792,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>13</wis>
     <cha>6</cha>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/8</cr>
     <vulnerable/>
     <resist/>
@@ -6833,7 +6833,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>8</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/2</cr>
     <vulnerable/>
     <resist/>
@@ -6888,7 +6888,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>8</cha>
     <skill>Perception +4</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -6948,7 +6948,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>9</cr>
     <vulnerable/>
     <resist/>
@@ -7013,7 +7013,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <save>Dex +4, Con +4</save>
     <skill>Perception +4</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>4</cr>
     <vulnerable/>
     <resist/>
@@ -7076,7 +7076,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>8</wis>
     <cha>5</cha>
     <passive>9</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>4</cr>
     <vulnerable/>
     <resist/>
@@ -7123,7 +7123,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>5</cha>
     <skill>Perception +6</skill>
     <passive>16</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -7176,7 +7176,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>5</cha>
     <skill>Perception +6</skill>
     <passive>16</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -7272,7 +7272,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>4</cha>
     <skill>Perception +3, Stealth +4</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist>Acid, Poison</resist>
@@ -7367,7 +7367,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>12</wis>
     <cha>6</cha>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -7394,7 +7394,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Hssiss</name>
     <size>L</size>
     <type>aberration</type>
-    <alignment>chaotic dark</alignment>
+    <alignment>Chaotic dark</alignment>
     <ac>18 (natural armor)</ac>
     <hp>125 (15d10+45)</hp>
     <speed>walk 30 ft., swim 40 ft..</speed>
@@ -7455,7 +7455,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Hutt Crime Lord</name>
     <size>L</size>
-    <type>humanoid (hutt)</type>
+    <type>humanoid (Hutt)</type>
     <alignment>unaligned</alignment>
     <ac>14 (hide, survival instinct)</ac>
     <hp>128 (14d10+60)</hp>
@@ -7569,7 +7569,7 @@ Source:	SW5e Fisto's Codex</description>
   <monster>
     <name>Hutt Wrestler</name>
     <size>L</size>
-    <type>humanoid (hutt)</type>
+    <type>humanoid (Hutt)</type>
     <alignment>unaligned</alignment>
     <ac>11 (hide)</ac>
     <hp>126 (12d10+60)</hp>
@@ -7714,7 +7714,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>10</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Necrotic, Poison, Psychic</resist>
@@ -7938,7 +7938,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Igren Demos</name>
     <size>M</size>
-    <type>humanoid (neimoidian)</type>
+    <type>humanoid (Neimoidian)</type>
     <alignment>Neutral Dark</alignment>
     <ac>10 (16 with battle precognition)</ac>
     <hp>78 (12d8+12)</hp>
@@ -7983,7 +7983,7 @@ Source:	SW5e Dawn of Defiance: A Wretched Hive</description>
     <name>Imperial Comm Operator</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>lawful neutral</alignment>
+    <alignment>Lawful Neutral</alignment>
     <ac>12 (Combat Suit)</ac>
     <hp>18 (4d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -8116,7 +8116,7 @@ IMPERIAL KNIGHT SQUIRE -->
     <name>Imperial Prison Guard</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>lawful neutral</alignment>
+    <alignment>Lawful Neutral</alignment>
     <ac>12 (Heavy Combat Suit)</ac>
     <hp>18 (4d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -8157,7 +8157,7 @@ IMPERIAL KNIGHT SQUIRE -->
     <name>Imperial Gunner</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>lawful neutral</alignment>
+    <alignment>Lawful Neutral</alignment>
     <ac>12 (Heavy Combat Suit)</ac>
     <hp>33 (6d8+6)</hp>
     <speed>walk 30 ft.</speed>
@@ -8189,8 +8189,8 @@ IMPERIAL KNIGHT SQUIRE -->
   <monster>
     <name>Imperial Informant</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>9 (2d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -8360,7 +8360,7 @@ Source:	SW5e Fisto's Codex</description>
     <name>Imperial Soldier</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>lawful neutral</alignment>
+    <alignment>Lawful Neutral</alignment>
     <ac>12 (Heavy Combat Suit)</ac>
     <hp>9 (2d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -8749,7 +8749,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>8</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable/>
     <resist/>
@@ -8773,8 +8773,8 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Jawa Scrapper</name>
     <size>S</size>
-    <type>humanoid (jawa)</type>
-    <alignment>chaotic balanced</alignment>
+    <type>humanoid (Jawa)</type>
+    <alignment>Chaotic balanced</alignment>
     <ac>12</ac>
     <hp>13 (3d6+3)</hp>
     <speed>walk 30 ft.</speed>
@@ -8818,8 +8818,8 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Jawa Shaman</name>
     <size>S</size>
-    <type>humanoid (jawa)</type>
-    <alignment>chaotic balanced</alignment>
+    <type>humanoid (Jawa)</type>
+    <alignment>Chaotic balanced</alignment>
     <ac>12</ac>
     <hp>27 (6d6+6)</hp>
     <speed>walk 30 ft.</speed>
@@ -8871,8 +8871,8 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Jawa Tinkerer</name>
     <size>S</size>
-    <type>humanoid (jawa)</type>
-    <alignment>chaotic balanced</alignment>
+    <type>humanoid (Jawa)</type>
+    <alignment>Chaotic balanced</alignment>
     <ac>12</ac>
     <hp>10 (3d6)</hp>
     <speed>walk 30 ft.</speed>
@@ -8918,7 +8918,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Jedi Master Denia</name>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Neutral Light</alignment>
     <ac>10 (19 with battle precognition)</ac>
     <hp>188 (25d8+75)</hp>
@@ -9235,7 +9235,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>2</cha>
     <skill>Perception +3</skill>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -9277,7 +9277,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>10</wis>
     <cha>5</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/8</cr>
     <vulnerable/>
     <resist/>
@@ -9314,7 +9314,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>8</cha>
     <skill>Stealth +4</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/2</cr>
     <vulnerable/>
     <resist/>
@@ -9363,7 +9363,7 @@ Source:	Dawn of Defiance: The Traitor's Gambit</description>
     <save>Dex +5</save>
     <skill>Perception +3, Stealth +7</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -9422,7 +9422,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>6</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/2</cr>
     <vulnerable/>
     <resist/>
@@ -9463,7 +9463,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>6</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -9554,7 +9554,7 @@ Source:	SW5e Dawn of Defiance: A Wretched Hive</description>
     <cha>5</cha>
     <skill>Stealth +2</skill>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>5</cr>
     <vulnerable>Fire</vulnerable>
     <resist/>
@@ -9619,7 +9619,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>5</cha>
     <skill>Stealth +3</skill>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable>Fire</vulnerable>
     <resist/>
@@ -10003,7 +10003,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <save>Str +12, Con +11, Wis +7</save>
     <skill>Perception +7, Stealth +5</skill>
     <passive>18</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>17</cr>
     <vulnerable/>
     <resist/>
@@ -10080,7 +10080,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <save>Dex +7, Con +16</save>
     <passive>21</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>23</cr>
     <vulnerable/>
     <resist/>
@@ -10162,7 +10162,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <save>Dex +4, Con +9</save>
     <passive>18</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>9</cr>
     <vulnerable/>
     <resist/>
@@ -10287,7 +10287,7 @@ LEGENDARY MANDALORIAN -->
   <monster>
     <name>Legendary T'Doshok Hunter</name>
     <size>M</size>
-    <type>humanoid (trandoshan)</type>
+    <type>humanoid (Trandoshan)</type>
     <alignment>lawful dark</alignment>
     <ac>17 (natural armor)</ac>
     <hp>144 (17d8+68)</hp>
@@ -10454,7 +10454,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>11</wis>
     <cha>4</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>3</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Necrotic, Poison, Psychic</resist>
@@ -10497,7 +10497,7 @@ Source:	SW5e Fisto's Codex</description>
     <cha>5</cha>
     <skill>Perception +6</skill>
     <passive>16</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>7</cr>
     <vulnerable/>
     <resist/>
@@ -10549,7 +10549,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <save>Dex +4</save>
     <skill>Stealth +6</skill>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -10600,7 +10600,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Manifestation of Abeloth</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>neutral dark</alignment>
+    <alignment>Neutral dark</alignment>
     <ac>22 (natural armor)</ac>
     <hp>406 (28d12+224)</hp>
     <speed>walk 30 ft.</speed>
@@ -10685,7 +10685,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>4</cha>
     <skill>Acrobatics +5</skill>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Necrotic, Poison, Psychic</resist>
@@ -10736,7 +10736,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable/>
     <resist/>
@@ -10773,8 +10773,8 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Maya (Normal)</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>chaotic good</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>14 (Combat Suit)</ac>
     <hp>5 (1d8+1)</hp>
     <speed>walk 30 ft.</speed>
@@ -10811,8 +10811,8 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Maya (Wounded)</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>chaotic good</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>14 (Combat Suit)</ac>
     <hp>2</hp>
     <speed>walk 30 ft.</speed>
@@ -10882,7 +10882,7 @@ MIRIALAN JEDI PADAWAN -->
   <monster>
     <name>Mistryl Apprentice</name>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>unaligned</alignment>
     <ac>16</ac>
     <hp>60 (11d8+11)</hp>
@@ -11151,7 +11151,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <save>Con +10, Wis +4</save>
     <skill>Stealth +15, Perception +4</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>10</cr>
     <vulnerable/>
     <resist>acid (interior only)</resist>
@@ -11189,7 +11189,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>12</wis>
     <cha>6</cha>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable/>
     <resist/>
@@ -11225,7 +11225,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>6</cha>
     <skill>Perception +5</skill>
     <passive>15</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/2</cr>
     <vulnerable/>
     <resist>Energy, Kinetic</resist>
@@ -11264,7 +11264,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>12</wis>
     <cha>5</cha>
     <passive>9</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -11304,7 +11304,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>9</wis>
     <cha>5</cha>
     <passive>9</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -11351,7 +11351,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>5</cha>
     <skill>Athletics +5, Stealth +5</skill>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable>lightning in liquid form</vulnerable>
     <resist>Energy, Ion, and kinetic from unenhanced weapons in solid form</resist>
@@ -11401,7 +11401,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Mynock</name>
     <size>S</size>
     <type>beast</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>14 (natural armor)</ac>
     <hp>6 (1d12)</hp>
     <speed>walk 5 ft., fly 40 ft.</speed>
@@ -11412,7 +11412,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>8</wis>
     <cha>6</cha>
     <passive>9</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/8</cr>
     <vulnerable/>
     <resist/>
@@ -11456,7 +11456,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>6</cha>
     <skill>Perception +1</skill>
     <passive>9</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist>Energy, Kinetic</resist>
@@ -11502,7 +11502,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <save>Dex +7</save>
     <skill>Stealth +10, Perception +5</skill>
     <passive>12</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>3</cr>
     <vulnerable>Energy</vulnerable>
     <resist>ion and kinetic from unenhanced weapons</resist>
@@ -11561,7 +11561,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <save>Dex +4, Int +4</save>
     <skill>Perception +3, Religion +4</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/8</cr>
     <vulnerable/>
     <resist/>
@@ -11642,7 +11642,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <alignment>unaligned</alignment>
     <ac>14 (natural armor)</ac>
     <hp>50 (11d6+11)</hp>
-    <speed>walk 10 ft., 60 ft. fly</speed>
+    <speed>walk 10 ft., fly 60 ft.</speed>
     <str>10</str>
     <dex>16</dex>
     <con>12</con>
@@ -11651,7 +11651,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>6</cha>
     <skill>Perception +4</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable/>
     <resist/>
@@ -11698,7 +11698,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>5</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -11741,7 +11741,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <save>Dex +8</save>
     <skill>Perception +5, Stealth +8</skill>
     <passive>15</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>5</cr>
     <vulnerable/>
     <resist/>
@@ -11802,7 +11802,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <save>Dex +8</save>
     <skill>Perception +5, Stealth +12</skill>
     <passive>15</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>5</cr>
     <vulnerable/>
     <resist/>
@@ -11924,7 +11924,7 @@ Source:	SW5e Codex</description>
     <wis>13</wis>
     <cha>5</cha>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist>kinetic while inflated</resist>
@@ -12075,7 +12075,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>6</cha>
     <skill>Stealth +6</skill>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>5</cr>
     <vulnerable/>
     <resist/>
@@ -12148,7 +12148,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>4</wis>
     <cha>3</cha>
     <passive>7</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>3</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Lightning</resist>
@@ -12195,7 +12195,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>2</cha>
     <skill>Stealth +4</skill>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable>Fire, Cold, Lightning, Energy</vulnerable>
     <resist/>
@@ -12227,7 +12227,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>12</wis>
     <cha>4</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>3</cr>
     <vulnerable>Fire, Cold, Lightning, Energy</vulnerable>
     <resist>Kinetic</resist>
@@ -12264,7 +12264,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>10</wis>
     <cha>2</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Necrotic, Poison, Psychic</resist>
@@ -12345,7 +12345,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <alignment>unaligned</alignment>
     <ac>12</ac>
     <hp>1 (1d4-1)</hp>
-    <speed>walk 10 ft. fly 50 ft.</speed>
+    <speed>walk 10 ft., fly 50 ft.</speed>
     <str>2</str>
     <dex>14</dex>
     <con>8</con>
@@ -12354,7 +12354,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>6</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable/>
     <resist/>
@@ -12390,7 +12390,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>6</cha>
     <skill>Perception +5</skill>
     <passive>15</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist>Energy, Kinetic</resist>
@@ -12418,7 +12418,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Prisoner</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>lawful neutral</alignment>
+    <alignment>Lawful Neutral</alignment>
     <ac>11</ac>
     <hp>16 (3d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -12459,7 +12459,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <skill>Perception +3, Stealth +3, Survival +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Necrotic, Poison, Psychic</resist>
@@ -12510,7 +12510,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <skill>Investigation +5, Perception +4</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable>Ion</vulnerable>
     <resist/>
@@ -12555,7 +12555,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>12</wis>
     <cha>4</cha>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>4</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Necrotic, Poison, Psychic, Kinetic, Energy</resist>
@@ -12723,7 +12723,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Quarren Assassin</name>
     <size>M</size>
-    <type>humanoid (quarren)</type>
+    <type>humanoid (Quarren)</type>
     <alignment>Lawful Dark</alignment>
     <ac>15 (mesh armor)</ac>
     <hp>26 (4d8+8)</hp>
@@ -12843,7 +12843,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>6</cha>
     <skill>Perception +2</skill>
     <passive>12</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable/>
     <resist/>
@@ -12887,7 +12887,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>6</cha>
     <skill>Athletics +6, Perception +3</skill>
     <passive>12</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>5</cr>
     <vulnerable/>
     <resist/>
@@ -12934,7 +12934,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>9</wis>
     <cha>6</cha>
     <passive>9</passive>
-    <languages>-</languages>
+    <languages/>
     <cr>8</cr>
     <vulnerable/>
     <resist/>
@@ -12980,7 +12980,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>6</cha>
     <save>Str +10, Dex +4, Con +10, Wis +4</save>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>12</cr>
     <vulnerable/>
     <resist/>
@@ -13032,7 +13032,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <save>Str +13, Dex +6, Con +13, Wis +6</save>
     <skill>Athletics +13</skill>
     <passive>16</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>19</cr>
     <vulnerable/>
     <resist>Energy, Ion, and kinetic from unenhanced weapons</resist>
@@ -13107,7 +13107,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>9</wis>
     <cha>6</cha>
     <passive>9</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -13146,7 +13146,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <save>Con +7</save>
     <skill>Stealth +4</skill>
     <passive>15</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>9</cr>
     <vulnerable/>
     <resist>Ion, poison; energy, and kinetic from unenhanced weapons</resist>
@@ -13213,7 +13213,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <save>Con +7</save>
     <skill>Stealth +6</skill>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>5</cr>
     <vulnerable/>
     <resist>Poison</resist>
@@ -13276,7 +13276,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>12</wis>
     <cha>6</cha>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -13309,7 +13309,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>12</wis>
     <cha>6</cha>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>7</cr>
     <vulnerable/>
     <resist/>
@@ -13343,7 +13343,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>10</cha>
     <save>Dex +5, Con +3</save>
     <passive>12</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable>Ion, lightning</vulnerable>
     <resist>Necrotic, psychic</resist>
@@ -13434,7 +13434,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>3</cha>
     <skill>Stealth +4</skill>
     <passive>16</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/8</cr>
     <vulnerable>Ion</vulnerable>
     <resist/>
@@ -13466,7 +13466,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>1</wis>
     <cha>6</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>4</cr>
     <vulnerable/>
     <resist/>
@@ -13496,7 +13496,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Ruffian</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>neutral dark</alignment>
+    <alignment>Neutral dark</alignment>
     <ac>14 (battle armor)</ac>
     <hp>13 (2d8+4)</hp>
     <speed>walk 30 ft.</speed>
@@ -13532,7 +13532,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>RX-13, Aka "Crash"</name>
     <size>M</size>
     <type>droid</type>
-    <alignment>chaotic good</alignment>
+    <alignment>Chaotic Good</alignment>
     <ac>12 (Combat Armor)</ac>
     <hp>16 (3d8+3)</hp>
     <speed>walk 25 ft.</speed>
@@ -13606,7 +13606,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Salvager</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>14 (heavy combat suit)</ac>
     <hp>33 (6d8+6)</hp>
     <speed>walk 30 ft.</speed>
@@ -13758,7 +13758,7 @@ Source:	SW5e Dawn of Defiance: A Wretched hive</description>
     <save>Str +18, Dex +10, Con +17, Int +7, Wis +12</save>
     <skill>Stealth +10, Insight +12, Perception +12, Intimidation +12</skill>
     <passive>16</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>25</cr>
     <vulnerable/>
     <resist/>
@@ -13866,7 +13866,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <save>Str +14, Dex +6, Con +14, Wis +6</save>
     <skill>Stealth +6, perception +6</skill>
     <passive>16</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>21</cr>
     <vulnerable/>
     <resist>Ion, sonic; energy, and kinetic from unenhanced weapons</resist>
@@ -13952,8 +13952,8 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Scout (SW5e)</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13 (combat suit)</ac>
     <hp>16 (3d8+3)</hp>
     <speed>walk 30 ft.</speed>
@@ -14007,7 +14007,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <skill>Stealth +7, Perception +4</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>7</cr>
     <vulnerable/>
     <resist/>
@@ -14060,7 +14060,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>10</wis>
     <cha>4</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -14106,7 +14106,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <skill>Investigation +4, Perception +4, Stealth +5</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>4</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Necrotic, Poison, Psychic</resist>
@@ -14162,7 +14162,7 @@ Source:	SW5e Codex</description>
     <name>Security Officer</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>14 (battle armor)</ac>
     <hp>13 (2d8+4)</hp>
     <speed>walk 30 ft.</speed>
@@ -14195,7 +14195,7 @@ Source:	SW5e Codex</description>
     <name>Security Officer (DoD variant)</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>12 (Heavy Combat Suit)</ac>
     <hp>9 (2d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -14231,8 +14231,8 @@ Source:	SW5e Codex</description>
   <monster>
     <name>Seer</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with battle precognition (universal Force))</ac>
     <hp>27 (6d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -14279,8 +14279,8 @@ Source:	SW5e Codex</description>
   <monster>
     <name>Sergeant (SW5e)</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>16 (durasteel armor)</ac>
     <hp>39 (6d8+12)</hp>
     <speed>walk 30 ft.</speed>
@@ -14325,8 +14325,8 @@ Source:	SW5e Codex</description>
   <monster>
     <name>Security Sergeant</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10 (Combat Suit)</ac>
     <hp>22 (5d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -14378,7 +14378,7 @@ Source:	SW5e Codex</description>
     <wis>10</wis>
     <cha>5</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/8</cr>
     <vulnerable/>
     <resist>kinetic from unenhanced weapons</resist>
@@ -14486,7 +14486,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>6</cha>
     <skill>Perception +3, Stealth +4</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -14512,7 +14512,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Sirona O'Keefe</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>chaotic good</alignment>
+    <alignment>Chaotic Good</alignment>
     <ac>14 (Combat Suit)</ac>
     <hp>27 (6d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -14603,7 +14603,7 @@ SITH ZOMBIE -->
     <wis>8</wis>
     <cha>5</cha>
     <passive>9</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -14625,7 +14625,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Smuggler</name>
     <size>M</size>
-    <type>humanoid (any)</type>
+    <type>humanoid (Any)</type>
     <alignment>unaligned</alignment>
     <ac>17 (heavy combat suit)</ac>
     <hp>60 (9d8+18)</hp>
@@ -14690,8 +14690,8 @@ Source:	SW5e Codex</description>
   <monster>
     <name>Soldier (SW5e)</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>15 (light battle armor, light shield generator)</ac>
     <hp>11 (2d8+2)</hp>
     <speed>walk 30 ft.</speed>
@@ -14740,7 +14740,7 @@ Source:	SW5e Codex</description>
     <wis>14</wis>
     <cha>6</cha>
     <passive>12</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -14775,8 +14775,8 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Spy (SW5e)</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (unarmored)</ac>
     <hp>27 (6d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -14822,7 +14822,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>STAP</name>
     <size>L</size>
     <type>construct</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>13 (armor plating)</ac>
     <hp>32 (5d10+5)</hp>
     <speed>fly 40 ft.</speed>
@@ -14833,7 +14833,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>10</wis>
     <cha>7</cha>
     <save>Dex +5</save>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Necrotic, Poison, Psychic</resist>
@@ -14867,7 +14867,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Starweird</name>
     <size>M</size>
     <type>aberration</type>
-    <alignment>chaotic balanced</alignment>
+    <alignment>Chaotic balanced</alignment>
     <ac>15 (natural armor)</ac>
     <hp>66 (12d8+12)</hp>
     <speed>walk 0 ft., fly 40 ft. (hover)</speed>
@@ -14879,7 +14879,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>17</cha>
     <save>Wis +7, Cha +7</save>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>4</cr>
     <vulnerable/>
     <resist>Acid, Fire, Lightning, Ion, sonic; energy, and kinetic from unenhanced weapons</resist>
@@ -14953,7 +14953,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>4</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/8</cr>
     <vulnerable/>
     <resist/>
@@ -14994,7 +14994,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>3</cha>
     <skill>Stealth +4, Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist>Energy, Ion, and kinetic from unenhanced weapons</resist>
@@ -15038,7 +15038,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>10</wis>
     <cha>4</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable/>
     <resist/>
@@ -15073,7 +15073,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>10</wis>
     <cha>4</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist>Energy, Kinetic</resist>
@@ -15210,7 +15210,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <save>Con +11</save>
     <skill>Perception +6</skill>
     <passive>16</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>14</cr>
     <vulnerable/>
     <resist>Energy, Ion, and kinetic from unenhanced weapons</resist>
@@ -15308,7 +15308,7 @@ Source:	Dawn of Defiance: The Traitor's Gambit</description>
     <wis>10</wis>
     <cha>7</cha>
     <save>Dex +5</save>
-    <languages>—</languages>
+    <languages/>
     <cr>1/8</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Necrotic, Poison, Psychic</resist>
@@ -15475,7 +15475,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>8</wis>
     <cha>5</cha>
     <passive>9</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/8</cr>
     <vulnerable/>
     <resist/>
@@ -15493,7 +15493,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Terentatek</name>
     <size>L</size>
     <type>aberration</type>
-    <alignment>chaotic dark</alignment>
+    <alignment>Chaotic dark</alignment>
     <ac>16 (natural armor)</ac>
     <hp>173 (10d20+73)</hp>
     <speed>walk 30 ft.</speed>
@@ -15549,7 +15549,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>The Karg Brothers</name>
     <size>M</size>
-    <type>humanoid (gamorrean)</type>
+    <type>humanoid (Gamorrean)</type>
     <alignment>Chaotic Dark</alignment>
     <ac>15 (Natural Armor)</ac>
     <hp>30 (4d8+12)</hp>
@@ -15587,8 +15587,8 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Trandoshan Bodyguard</name>
     <size>M</size>
-    <type>humanoid (trandoshan)</type>
-    <alignment>lawful neutral</alignment>
+    <type>humanoid (Trandoshan)</type>
+    <alignment>Lawful Neutral</alignment>
     <ac>17 (composite armor)</ac>
     <hp>30 (4d8+12)</hp>
     <speed>walk 40 ft.</speed>
@@ -15635,8 +15635,8 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Thug (SW5e)</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (heavy combat suit)</ac>
     <hp>11 (2d8+2)</hp>
     <speed>walk 30 ft.</speed>
@@ -15672,7 +15672,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Trandoshan Elite Warrior</name>
     <size>M</size>
-    <type>humanoid (trandoshan)</type>
+    <type>humanoid (Trandoshan)</type>
     <alignment>any dark</alignment>
     <ac>15 (heavy combat suit)</ac>
     <hp>127 (15d8+60)</hp>
@@ -15743,7 +15743,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Trandoshan Hunter</name>
     <size>M</size>
-    <type>humanoid (trandoshan)</type>
+    <type>humanoid (Trandoshan)</type>
     <alignment>any dark</alignment>
     <ac>15 (combat suit)</ac>
     <hp>77 (14d8+14)</hp>
@@ -15802,7 +15802,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Trandoshan Huntmaster</name>
     <size>M</size>
-    <type>humanoid (trandoshan)</type>
+    <type>humanoid (Trandoshan)</type>
     <alignment>any dark</alignment>
     <ac>16 (heavy combat suit, shield)</ac>
     <hp>127 (17d8+51)</hp>
@@ -15874,7 +15874,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Trandoshan Warrior</name>
     <size>M</size>
-    <type>humanoid (trandoshan)</type>
+    <type>humanoid (Trandoshan)</type>
     <alignment>any dark</alignment>
     <ac>14 (natural armor)</ac>
     <hp>60 (11d8+11)</hp>
@@ -15934,7 +15934,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Trooper</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>15 (light battle armor)</ac>
     <hp>13 (2d8+4)</hp>
     <speed>walk 30 ft.</speed>
@@ -15967,7 +15967,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Trooper, Captain</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>16 (durasteel armor)</ac>
     <hp>90 (10d8+45)</hp>
     <speed>walk 30 ft.</speed>
@@ -16018,7 +16018,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Trooper, Demolitions</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>16 (durasteel armor)</ac>
     <hp>16 (2d10+6)</hp>
     <speed>walk 30 ft.</speed>
@@ -16059,7 +16059,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Trooper, Flame</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>16 (durasteel armor)</ac>
     <hp>45 (6d10+15)</hp>
     <speed>walk 30 ft.</speed>
@@ -16097,7 +16097,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Trooper, Headhunter</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>14 (combat suit)</ac>
     <hp>23 (5d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -16140,7 +16140,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Trooper, Heavy</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>17 (powered durasteel armor)</ac>
     <hp>42 (5d10+15)</hp>
     <speed>walk 30 ft.</speed>
@@ -16178,7 +16178,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Trooper, Jump</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>15 (light battle armor)</ac>
     <hp>32 (5d8+10)</hp>
     <speed>walk 30 ft., fly 30 ft.</speed>
@@ -16221,7 +16221,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Trooper, Mounted</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>19 (light battle armor)</ac>
     <hp>75 (10d8+30)</hp>
     <speed>walk 40 ft.</speed>
@@ -16342,8 +16342,8 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Trooper Recruit</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>11 (light battle armor)</ac>
     <hp>6 (1d8+1)</hp>
     <speed>walk 30 ft.</speed>
@@ -16378,7 +16378,7 @@ Source:	Unknown</description>
     <name>Trooper, Scout</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>15 (light battle armor)</ac>
     <hp>13 (2d8+4)</hp>
     <speed>walk 30 ft.</speed>
@@ -16424,7 +16424,7 @@ Source:	Unknown</description>
     <name>Trooper, Shore</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>16 (battle armor)</ac>
     <hp>26 (4d8+8)</hp>
     <speed>walk 30 ft.</speed>
@@ -16469,7 +16469,7 @@ Source:	Unknown</description>
     <name>Trooper, Sniper</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>17 (natural armor)</ac>
     <hp>13 (2d8+4)</hp>
     <speed>walk 30 ft.</speed>
@@ -16638,7 +16638,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <skill>Perception +4</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -16672,7 +16672,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Tusken Brute</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>chaotic dark</alignment>
+    <alignment>Chaotic dark</alignment>
     <ac>13 (heavy combat suit)</ac>
     <hp>68 (8d8+32)</hp>
     <speed>walk 30 ft.</speed>
@@ -16718,7 +16718,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Tusken Cheiftain</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>chaotic dark</alignment>
+    <alignment>Chaotic dark</alignment>
     <ac>16 (durasteel armor)</ac>
     <hp>93 (11d8+44)</hp>
     <speed>walk 30 ft.</speed>
@@ -16773,7 +16773,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Tusken Raider</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>chaotic dark</alignment>
+    <alignment>Chaotic dark</alignment>
     <ac>12 (combat suit)</ac>
     <hp>15 (2d8+6)</hp>
     <speed>walk 30 ft.</speed>
@@ -16869,7 +16869,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>6</cha>
     <skill>Perception +4</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/2</cr>
     <vulnerable/>
     <resist/>
@@ -16909,7 +16909,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>10</wis>
     <cha>7</cha>
     <save>Str +9, Con +7</save>
-    <languages>—</languages>
+    <languages/>
     <cr>6</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Psychic</resist>
@@ -17018,7 +17018,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>11</wis>
     <cha>7</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -17051,7 +17051,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>12</wis>
     <cha>7</cha>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/2</cr>
     <vulnerable/>
     <resist/>
@@ -17085,7 +17085,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>5</cha>
     <skill>Athletics +5, Stealth +5, Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist>Energy, Ion, and kinetic from unenhanced weapons</resist>
@@ -17120,7 +17120,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Vessel of Abeloth</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>neutral dark</alignment>
+    <alignment>Neutral dark</alignment>
     <ac>17 (force shield)</ac>
     <hp>153 (18d6+90)</hp>
     <speed>walk 30 ft.</speed>
@@ -17303,7 +17303,7 @@ Vines - See Awakened Vines  -->
     <cha>7</cha>
     <skill>Perception +4, Stealth +6</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable/>
     <resist/>
@@ -17341,7 +17341,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>Voxyn</name>
     <size>L</size>
     <type>beast</type>
-    <alignment>chaotic balanced</alignment>
+    <alignment>Chaotic balanced</alignment>
     <ac>17 (natural armor)</ac>
     <hp>170 (20d10+60)</hp>
     <speed>walk 50 ft., climb 30 ft.</speed>
@@ -17429,7 +17429,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <skill>Perception +6, Stealth +4</skill>
     <passive>16</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/8</cr>
     <vulnerable/>
     <resist/>
@@ -17526,7 +17526,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>12</cha>
     <skill>Athletics +8, Perception +4, Stealth +3</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>5</cr>
     <vulnerable/>
     <resist/>
@@ -17578,7 +17578,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>11</cha>
     <skill>Perception +3, Stealth +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>3</cr>
     <vulnerable/>
     <resist/>
@@ -17634,7 +17634,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>11</cha>
     <skill>Perception +2, Stealth +2</skill>
     <passive>12</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>4</cr>
     <vulnerable/>
     <resist/>
@@ -17670,7 +17670,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <name>War Wyrm</name>
     <size>G</size>
     <type>aberration</type>
-    <alignment>chaotic dark</alignment>
+    <alignment>Chaotic dark</alignment>
     <ac>19 (natural armor)</ac>
     <hp>261 (18d20+72)</hp>
     <speed>walk 50 ft., burrow 30 ft.</speed>
@@ -17781,7 +17781,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Warrick Raden</name>
     <size>M</size>
-    <type>humanoid (devaronian)</type>
+    <type>humanoid (Devaronian)</type>
     <alignment>Neutral Dark</alignment>
     <ac>15 (fiber armor)</ac>
     <hp>52 (8d8+16)</hp>
@@ -17885,7 +17885,7 @@ Source:	SW5e Dawn of Defiance - A Wretched Hive</description>
     <cha>7</cha>
     <skill>Stealth +3</skill>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable/>
     <resist/>
@@ -17931,7 +17931,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>6</cha>
     <skill>Perception +3, Stealth +4</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -17976,7 +17976,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>8</cha>
     <skill>Perception +4</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/2</cr>
     <vulnerable/>
     <resist/>
@@ -18016,7 +18016,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>12</wis>
     <cha>5</cha>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>3</cr>
     <vulnerable/>
     <resist>Poison, Sonic</resist>
@@ -18257,7 +18257,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Wookie Slaver</name>
     <size>M</size>
-    <type>humanoid (wookie)</type>
+    <type>humanoid (Wookie)</type>
     <alignment>Neutral Dark</alignment>
     <ac>14 (mesh armor)</ac>
     <hp>30 (4d8+12)</hp>
@@ -18315,7 +18315,7 @@ WORLD DEVASTATOR, JUVENILE -->
     <cha>3</cha>
     <skill>Perception +3, Stealth +3</skill>
     <passive>13</passive>
-    <languages>-</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -18365,7 +18365,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>3</cha>
     <skill>Perception +4, Stealth +3</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>4</cr>
     <vulnerable/>
     <resist/>
@@ -18411,7 +18411,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>8</cha>
     <skill>Athletics +5</skill>
     <passive>10</passive>
-    <languages>-</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -18470,7 +18470,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>4</cha>
     <skill>Stealth +9</skill>
     <passive>11</passive>
-    <languages>-</languages>
+    <languages/>
     <cr>4</cr>
     <vulnerable/>
     <resist/>
@@ -18586,7 +18586,7 @@ Source:	SW5e Fisto's Codex</description>
     <wis>8</wis>
     <cha>3</cha>
     <passive>9</passive>
-    <languages>-</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable/>
     <resist/>
@@ -18629,7 +18629,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <wis>8</wis>
     <cha>3</cha>
     <passive>9</passive>
-    <languages>-</languages>
+    <languages/>
     <cr>1/2</cr>
     <vulnerable/>
     <resist/>
@@ -18685,7 +18685,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>-</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Necrotic, Poison, Psychic</resist>
@@ -18734,7 +18734,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
     <cha>7</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>-</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -18767,7 +18767,7 @@ Source:	SW5e Scum and Villainy v2019-11-05</description>
   <monster>
     <name>Zayda</name>
     <size>M</size>
-    <type>humanoid (rodian)</type>
+    <type>humanoid (Rodian)</type>
     <alignment>Lawful Dark</alignment>
     <ac>17 (composite armor)</ac>
     <hp>46 (7d8+14)</hp>

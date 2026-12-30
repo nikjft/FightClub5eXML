@@ -9,7 +9,7 @@
     <alignment>unaligned</alignment>
     <ac>15 (natural armor)</ac>
     <hp>92 (8d10+48)</hp>
-    <speed>Walk 40  ft., burrow 40 ft.</speed>
+    <speed>walk 40  ft., burrow 40 ft.</speed>
     <str>19</str>
     <dex>12</dex>
     <con>22</con>
@@ -64,10 +64,10 @@
     <ancestry>Gargoyle</ancestry>
     <size>M</size>
     <type>elemental</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>45 (7d8+14)</hp>
-    <speed>Walk 30  ft., climb 20 ft., fly 60 f.</speed>
+    <speed>walk 30  ft., climb 20 ft., fly 60 f.</speed>
     <str>15</str>
     <dex>14</dex>
     <con>15</con>
@@ -115,10 +115,10 @@
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid (any race, shapechanger)</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>10</ac>
     <hp>114 (12d8+60)</hp>
-    <speed>Walk 30  ft., 40 ft. in mammoth or hybrid form</speed>
+    <speed>walk 30  ft., 40 ft. in mammoth or hybrid form</speed>
     <str>24</str>
     <dex>10</dex>
     <con>21</con>
@@ -184,10 +184,10 @@
     <ancestry>Wraith</ancestry>
     <size>M</size>
     <type>undead</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>60 (8d8+24)</hp>
-    <speed>Walk 30  ft., fly 60 ft. (hover)</speed>
+    <speed>walk 30  ft., fly 60 ft. (hover)</speed>
     <str>6</str>
     <dex>16</dex>
     <con>17</con>
@@ -246,10 +246,10 @@
     <ancestry>Sporehusk</ancestry>
     <size>M</size>
     <type>undead</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>9</ac>
     <hp>37 (5d8+15)</hp>
-    <speed>Walk 20  ft.</speed>
+    <speed>walk 20  ft.</speed>
     <str>13</str>
     <dex>6</dex>
     <con>16</con>
@@ -294,11 +294,11 @@
     <sortname>Sporehusk, Scout</sortname>
     <ancestry>Sporehusk</ancestry>
     <size>M</size>
-    <type>humanoid (human)</type>
-    <alignment>neutral evil</alignment>
+    <type>humanoid (Human)</type>
+    <alignment>Neutral Evil</alignment>
     <ac>13 (natural armor)</ac>
     <hp>37 (5d8+15)</hp>
-    <speed>Walk 30  ft.</speed>
+    <speed>walk 30  ft.</speed>
     <str>13</str>
     <dex>12</dex>
     <con>16</con>
@@ -364,7 +364,7 @@
     <alignment>unaligned</alignment>
     <ac>12 (natural armor)</ac>
     <hp>42 (5d10+15)</hp>
-    <speed>Walk 40  ft.</speed>
+    <speed>walk 40  ft.</speed>
     <str>16</str>
     <dex>12</dex>
     <con>17</con>
@@ -408,7 +408,7 @@
     <alignment>unaligned</alignment>
     <ac>15 (natural armor)</ac>
     <hp>102 (12d12+24)</hp>
-    <speed>Walk 10  ft., fly 80 ft.</speed>
+    <speed>walk 10  ft., fly 80 ft.</speed>
     <str>21</str>
     <dex>17</dex>
     <con>15</con>
@@ -447,10 +447,10 @@
     <ancestry>Winged Wretch</ancestry>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>13</ac>
     <hp>33 (6d8+6)</hp>
-    <speed>Walk 30  ft., fly 50 ft.</speed>
+    <speed>walk 30  ft., fly 50 ft.</speed>
     <str>13</str>
     <dex>16</dex>
     <con>12</con>
@@ -496,10 +496,10 @@
     <ancestry>Winged Wretch</ancestry>
     <size>M</size>
     <type>monstrosity</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>15</ac>
     <hp>75 (10d10+20)</hp>
-    <speed>Walk 40  ft., fly 60 ft.</speed>
+    <speed>walk 40  ft., fly 60 ft.</speed>
     <str>18</str>
     <dex>17</dex>
     <con>15</con>
@@ -544,7 +544,7 @@
     <action>
       <name>Thunderous Shriek (Recharge 5-6)</name>
       <recharge>D5</recharge>
-      <text>The greater winged wretch shrieks, emitting a wave of thunderous force in a 30-foot cone that originates from the wretch. Each creature in the area must make a DC 12 Constitution saving throw. On a failed save, a creature takes 17(5d6) thunder damage and is deafened for 1 minute. On a successful save, a creature takes half as much damage and isn't deafened.</text>
+      <text>The greater winged wretch shrieks, emitting a wave of thunderous force in a 30-foot cone that originates from the wretch. Each creature in the area must make a DC 12 Constitution saving throw. On a failed save, a creature takes 17 (5d6) thunder damage and is deafened for 1 minute. On a successful save, a creature takes half as much damage and isn't deafened.</text>
       <attack>Thunder Damage||5d6</attack>
     </action>
     <description>Source:	The Griffon's Saddlebag: Book One p. 195 (Indie)</description>
@@ -556,11 +556,11 @@
     <ancestry>Dendallen</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
-    <alignment>neutral evil</alignment>
+    <type>humanoid (Human)</type>
+    <alignment>Neutral Evil</alignment>
     <ac>13</ac>
     <hp>130 (20d8+40)</hp>
-    <speed>Walk 30  ft.</speed>
+    <speed>walk 30  ft.</speed>
     <str>11</str>
     <dex>16</dex>
     <con>14</con>
@@ -613,10 +613,10 @@
     <npc>YES</npc>
     <size>H</size>
     <type>undead</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>18 (natural armor)</ac>
     <hp>237 (19d12+114)</hp>
-    <speed>Walk 0  ft. (see the Attuned Thrall ability)</speed>
+    <speed>walk 0  ft. (see the Attuned Thrall ability)</speed>
     <str>19</str>
     <dex>17</dex>
     <con>23</con>
@@ -737,10 +737,10 @@
     <ancestry>Dendallen</ancestry>
     <size>L</size>
     <type>undead</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>22 (3d10+6)</hp>
-    <speed>Walk 0  ft.</speed>
+    <speed>walk 0  ft.</speed>
     <str>22</str>
     <dex>15</dex>
     <con>15</con>

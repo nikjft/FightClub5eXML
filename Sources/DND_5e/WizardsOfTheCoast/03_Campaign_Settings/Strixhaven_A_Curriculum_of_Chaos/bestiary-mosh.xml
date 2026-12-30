@@ -4,7 +4,7 @@
     <name>Archaic</name>
     <size>G</size>
     <type>celestial</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>20 (natural armor)</ac>
     <hp>245 (14d20+98)</hp>
     <speed>walk 40 ft.</speed>
@@ -98,7 +98,7 @@
     <ancestry>Elemental, Mascot</ancestry>
     <size>S</size>
     <type>elemental</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>11</ac>
     <hp>18 (4d6+4)</hp>
     <speed>walk 30 ft.</speed>
@@ -148,8 +148,8 @@
     <name>Beledros Witherbloom</name>
     <sortname>Witherbloom, Beledros</sortname>
     <size>G</size>
-    <type>dragon (druid)</type>
-    <alignment>neutral good</alignment>
+    <type>dragon (Druid)</type>
+    <alignment>Neutral Good</alignment>
     <ac>22 (natural armor)</ac>
     <hp>444 (24d20+192)</hp>
     <speed>walk 40 ft., fly 80 ft., swim 40 ft.</speed>
@@ -250,7 +250,7 @@
     <save/>
     <skill>Perception +4</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>3</cr>
     <vulnerable/>
     <resist>fire</resist>
@@ -279,7 +279,7 @@
     <ancestry>Cogwork</ancestry>
     <size>L</size>
     <type>construct</type>
-    <alignment>typically lawful neutral</alignment>
+    <alignment>Typically Lawful Neutral</alignment>
     <ac>17 (natural armor)</ac>
     <hp>90 (12d10+24)</hp>
     <speed>walk 40 ft.</speed>
@@ -335,7 +335,7 @@ The archivist can have no more than two targets grappled at a time.</text>
     <ancestry>Titan</ancestry>
     <size>G</size>
     <type>fiend</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>17 (natural armor)</ac>
     <hp>203 (11d20+88)</hp>
     <speed>walk 40 ft.</speed>
@@ -407,7 +407,7 @@ The titan chooses one spell from the necromancy or enchantment school that is 8t
     <name>Daemogoth</name>
     <size>H</size>
     <type>fiend</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>157 (15d12+60)</hp>
     <speed>walk 40 ft., climb 40 ft.</speed>
@@ -460,8 +460,8 @@ The daemogoth chooses one spell from the necromancy or enchantment school that i
     <sortname>Student, First-Year</sortname>
     <ancestry>Student</ancestry>
     <size>M</size>
-    <type>humanoid (wizard)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Wizard)</type>
+    <alignment>Any Alignment</alignment>
     <ac>11</ac>
     <hp>33 (6d8+6)</hp>
     <speed>walk 30 ft.</speed>
@@ -516,7 +516,7 @@ The daemogoth chooses one spell from the necromancy or enchantment school that i
     <ancestry>Mascot</ancestry>
     <size>S</size>
     <type>construct</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>12</ac>
     <hp>27 (6d6+6)</hp>
     <speed>walk 30 ft.</speed>
@@ -564,7 +564,7 @@ The daemogoth chooses one spell from the necromancy or enchantment school that i
   <monster>
     <name>Galazeth Prismari</name>
     <size>G</size>
-    <type>dragon (sorcerer)</type>
+    <type>dragon (Sorcerer)</type>
     <alignment>Chaotic Neutral</alignment>
     <ac>21 (natural armor)</ac>
     <hp>402 (23d20+161)</hp>
@@ -658,7 +658,7 @@ The daemogoth chooses one spell from the necromancy or enchantment school that i
     <save/>
     <skill>Perception +3, Stealth +4</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>4</cr>
     <vulnerable/>
     <resist/>
@@ -702,7 +702,7 @@ An engulfed target can repeat the saving throw at the end of its turns. On a suc
     <ancestry>Mascot</ancestry>
     <size>T</size>
     <type>ooze</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>13</ac>
     <hp>18 (4d4+8)</hp>
     <speed>walk 10 ft., fly 30 ft. (hover)</speed>
@@ -752,8 +752,8 @@ An engulfed target can repeat the saving throw at the end of its turns. On a suc
     <sortname>Lorehold, Apprentice</sortname>
     <ancestry>Lorehold</ancestry>
     <size>M</size>
-    <type>humanoid (wizard)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Wizard)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>33 (6d8+6)</hp>
     <speed>walk 30 ft.</speed>
@@ -809,8 +809,8 @@ An engulfed target can repeat the saving throw at the end of its turns. On a suc
     <sortname>Lorehold, Pledgemage</sortname>
     <ancestry>Lorehold</ancestry>
     <size>M</size>
-    <type>humanoid (wizard)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Wizard)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13</ac>
     <hp>60 (11d8+11)</hp>
     <speed>walk 30 ft.</speed>
@@ -876,8 +876,8 @@ An engulfed target can repeat the saving throw at the end of its turns. On a suc
     <sortname>Lorehold, Professor of Chaos</sortname>
     <ancestry>Lorehold</ancestry>
     <size>M</size>
-    <type>humanoid (wizard)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Wizard)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>110 (17d8+34)</hp>
     <speed>walk 30 ft.</speed>
@@ -936,8 +936,8 @@ An engulfed target can repeat the saving throw at the end of its turns. On a suc
     <sortname>Lorehold, Professor of Order</sortname>
     <ancestry>Lorehold</ancestry>
     <size>M</size>
-    <type>humanoid (wizard)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Wizard)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>104 (16d8+32)</hp>
     <speed>walk 30 ft.</speed>
@@ -1002,7 +1002,7 @@ An engulfed target can repeat the saving throw at the end of its turns. On a suc
     <ancestry>Mage</ancestry>
     <size>L</size>
     <type>monstrosity</type>
-    <alignment>typically lawful evil</alignment>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>85 (10d10+30)</hp>
     <speed>walk 40 ft., climb 40 ft. (hunter form only), fly 10 ft. (hover sentry form only)</speed>
@@ -1071,7 +1071,7 @@ While marked, a creature can't become hidden from the hunter and gains no benefi
     <name>Murgaxor</name>
     <size>M</size>
     <type>humanoid (bullywug, warlock)</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>16 (blood aegis)</ac>
     <hp>127 (15d8+60)</hp>
     <speed>walk 30 ft.</speed>
@@ -1131,7 +1131,7 @@ While marked, a creature can't become hidden from the hunter and gains no benefi
     <ancestry>Oracle</ancestry>
     <size>M</size>
     <type>humanoid (human, wizard)</type>
-    <alignment>neutral good</alignment>
+    <alignment>Neutral Good</alignment>
     <ac>12</ac>
     <hp>150 (20d8+60)</hp>
     <speed>walk 30 ft., fly 15 ft. (hover)</speed>
@@ -1213,8 +1213,8 @@ While marked, a creature can't become hidden from the hunter and gains no benefi
     <sortname>Oriq, Blood Mage</sortname>
     <ancestry>Mage, Oriq</ancestry>
     <size>M</size>
-    <type>humanoid (warlock)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>humanoid (Warlock)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>16 (blood aegis)</ac>
     <hp>127 (15d8+60)</hp>
     <speed>walk 30 ft.</speed>
@@ -1273,8 +1273,8 @@ While marked, a creature can't become hidden from the hunter and gains no benefi
     <sortname>Oriq, Recruiter</sortname>
     <ancestry>Oriq</ancestry>
     <size>M</size>
-    <type>humanoid (warlock)</type>
-    <alignment>typically lawful evil</alignment>
+    <type>humanoid (Warlock)</type>
+    <alignment>Typically Lawful Evil</alignment>
     <ac>16 (misdirecting defense)</ac>
     <hp>55 (10d8+10)</hp>
     <speed>walk 30 ft.</speed>
@@ -1346,7 +1346,7 @@ While marked, a creature can't become hidden from the hunter and gains no benefi
     <save/>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -1379,8 +1379,8 @@ While marked, a creature can't become hidden from the hunter and gains no benefi
     <sortname>Prismari, Apprentice</sortname>
     <ancestry>Prismari</ancestry>
     <size>M</size>
-    <type>humanoid (sorcerer)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Sorcerer)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>44 (8d8+8)</hp>
     <speed>walk 35 ft.</speed>
@@ -1430,8 +1430,8 @@ While marked, a creature can't become hidden from the hunter and gains no benefi
     <sortname>Prismari, Pledgemage</sortname>
     <ancestry>Prismari</ancestry>
     <size>M</size>
-    <type>humanoid (sorcerer)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Sorcerer)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>66 (12d8+12)</hp>
     <speed>walk 35 ft.</speed>
@@ -1496,8 +1496,8 @@ While marked, a creature can't become hidden from the hunter and gains no benefi
     <sortname>Prismari, Professor of Expression</sortname>
     <ancestry>Prismari</ancestry>
     <size>M</size>
-    <type>humanoid (sorcerer)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Sorcerer)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13</ac>
     <hp>97 (15d8+30)</hp>
     <speed>walk 40 ft.</speed>
@@ -1557,8 +1557,8 @@ While marked, a creature can't become hidden from the hunter and gains no benefi
     <sortname>Prismari, Professor of Perfection</sortname>
     <ancestry>Prismari</ancestry>
     <size>M</size>
-    <type>humanoid (sorcerer)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Sorcerer)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13</ac>
     <hp>97 (15d8+30)</hp>
     <speed>walk 30 ft.</speed>
@@ -1616,8 +1616,8 @@ While marked, a creature can't become hidden from the hunter and gains no benefi
     <sortname>Quandrix, Apprentice</sortname>
     <ancestry>Quandrix</ancestry>
     <size>M</size>
-    <type>humanoid (wizard)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Wizard)</type>
+    <alignment>Any Alignment</alignment>
     <ac>11</ac>
     <hp>44 (8d8+8)</hp>
     <speed>walk 30 ft.</speed>
@@ -1666,8 +1666,8 @@ While marked, a creature can't become hidden from the hunter and gains no benefi
     <sortname>Quandrix, Pledgemage</sortname>
     <ancestry>Quandrix</ancestry>
     <size>M</size>
-    <type>humanoid (wizard)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Wizard)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>66 (12d8+12)</hp>
     <speed>walk 30 ft.</speed>
@@ -1722,8 +1722,8 @@ While marked, a creature can't become hidden from the hunter and gains no benefi
     <sortname>Quandrix, Professor of Substance</sortname>
     <ancestry>Quandrix</ancestry>
     <size>M</size>
-    <type>humanoid (wizard)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Wizard)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>104 (16d8+32)</hp>
     <speed>walk 30 ft.</speed>
@@ -1787,8 +1787,8 @@ While marked, a creature can't become hidden from the hunter and gains no benefi
     <sortname>Quandrix, Professor of Theory</sortname>
     <ancestry>Quandrix</ancestry>
     <size>M</size>
-    <type>humanoid (wizard)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Wizard)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>97 (15d8+30)</hp>
     <speed>walk 30 ft.</speed>
@@ -1861,7 +1861,7 @@ While marked, a creature can't become hidden from the hunter and gains no benefi
     <save/>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -1955,7 +1955,7 @@ The relic sloth can grapple no more than two targets at a time.</text>
     <save/>
     <skill/>
     <passive>6</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable/>
     <resist/>
@@ -1979,7 +1979,7 @@ The relic sloth can grapple no more than two targets at a time.</text>
     <sortname>Silverquill, Shadrix</sortname>
     <ancestry>Silverquill</ancestry>
     <size>G</size>
-    <type>dragon (bard)</type>
+    <type>dragon (Bard)</type>
     <alignment>Neutral</alignment>
     <ac>21 (natural armor)</ac>
     <hp>363 (22d20+132)</hp>
@@ -2062,8 +2062,8 @@ The relic sloth can grapple no more than two targets at a time.</text>
     <ancestry>Silverquill</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (bard)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Bard)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>44 (8d8+8)</hp>
     <speed>walk 30 ft.</speed>
@@ -2113,8 +2113,8 @@ The relic sloth can grapple no more than two targets at a time.</text>
     <ancestry>Silverquill</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (bard)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Bard)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13</ac>
     <hp>66 (12d8+12)</hp>
     <speed>walk 30 ft.</speed>
@@ -2169,8 +2169,8 @@ The relic sloth can grapple no more than two targets at a time.</text>
     <ancestry>Silverquill</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (bard)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Bard)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>97 (15d8+30)</hp>
     <speed>walk 30 ft.</speed>
@@ -2221,8 +2221,8 @@ The relic sloth can grapple no more than two targets at a time.</text>
     <ancestry>Silverquill</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (bard)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Bard)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>97 (15d8+30)</hp>
     <speed>walk 30 ft.</speed>
@@ -2275,7 +2275,7 @@ The relic sloth can grapple no more than two targets at a time.</text>
     <name>Spirit Statue Mascot</name>
     <size>M</size>
     <type>construct</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>14 (natural armor)</ac>
     <hp>26 (4d8+8)</hp>
     <speed>walk 30 ft.</speed>
@@ -2320,7 +2320,7 @@ The relic sloth can grapple no more than two targets at a time.</text>
     <name>Strixhaven Campus Guide</name>
     <size>S</size>
     <type>construct</type>
-    <alignment>typically lawful good</alignment>
+    <alignment>Typically Lawful Good</alignment>
     <ac>17 (natural armor)</ac>
     <hp>31 (7d6+7)</hp>
     <speed>walk 30 ft.</speed>
@@ -2385,7 +2385,7 @@ A target that successfully saves is immune to any guide's Smile and Wave ability
     <sortname>Quandrix, Tanazir</sortname>
     <ancestry>Quandrix</ancestry>
     <size>G</size>
-    <type>dragon (wizard)</type>
+    <type>dragon (Wizard)</type>
     <alignment>Lawful Neutral</alignment>
     <ac>21 (natural armor)</ac>
     <hp>444 (24d20+192)</hp>
@@ -2471,7 +2471,7 @@ A target that successfully saves is immune to any guide's Smile and Wave ability
     <sortname>Lorehold, Velomachus</sortname>
     <ancestry>Lorehold</ancestry>
     <size>G</size>
-    <type>dragon (wizard)</type>
+    <type>dragon (Wizard)</type>
     <alignment>Lawful Neutral</alignment>
     <ac>21 (natural armor)</ac>
     <hp>487 (25d20+225)</hp>
@@ -2554,8 +2554,8 @@ A target that successfully saves is immune to any guide's Smile and Wave ability
     <ancestry>Witherbloom</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (druid)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Druid)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13 (leather armor)</ac>
     <hp>44 (8d8+8)</hp>
     <speed>walk 30 ft.</speed>
@@ -2613,8 +2613,8 @@ A target that successfully saves is immune to any guide's Smile and Wave ability
     <ancestry>Witherbloom</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (druid)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Druid)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with vociferous form)</ac>
     <hp>66 (12d8+12)</hp>
     <speed>walk 30 ft.</speed>
@@ -2677,8 +2677,8 @@ A target that successfully saves is immune to any guide's Smile and Wave ability
     <ancestry>Witherbloom</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (druid)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Druid)</type>
+    <alignment>Any Alignment</alignment>
     <ac>14 (hide armor)</ac>
     <hp>105 (14d8+42)</hp>
     <speed>walk 30 ft.</speed>
@@ -2739,8 +2739,8 @@ A target that successfully saves is immune to any guide's Smile and Wave ability
     <ancestry>Witherbloom</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (druid)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Druid)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13 (hide armor)</ac>
     <hp>112 (15d8+45)</hp>
     <speed>walk 30 ft.</speed>
@@ -2794,7 +2794,7 @@ A target that successfully saves is immune to any guide's Smile and Wave ability
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid (human, warlock)</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>16 (blood aegis)</ac>
     <hp>127 (15d8+60)</hp>
     <speed>walk 30 ft.</speed>

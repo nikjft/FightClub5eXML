@@ -237,10 +237,8 @@ Source:	Obojima: Tales from the Tall Grass p. 185 (Third Party)</text>
     <duration>10 minutes</duration>
     <classes>School: Conjuration, Druid, Ranger, Sorcerer</classes>
     <text>You create a Small animated shrub, which grows from the ground in an unoccupied space of your choice that you can see within range. The shrub has a number of human-like characteristics, such as a wooden body and face, but it lacks hands and arms and can't move.
-
-Any creature hostile to you that moves to a space within 10 feet of the shrub for the first time on a turn or starts its turn there, is targeted by the shrub's leaf attack. The shrub makes a ranged weapon attack, using your spell attack modifier. On a hit, a creature takes 1d4 slashing damage.
-
-On your turn, you can use a bonus action to make a shrub use its leaf attack against one creature within 10 feet of it. If multiple shrubs created by you are within 10 feet of the target, this attack deals 1d4 slashing damage per shrub on a hit.
+	Any creature hostile to you that moves to a space within 10 feet of the shrub for the first time on a turn or starts its turn there, is targeted by the shrub's leaf attack. The shrub makes a ranged weapon attack, using your spell attack modifier. On a hit, a creature takes 1d4 slashing damage.
+	On your turn, you can use a bonus action to make a shrub use its leaf attack against one creature within 10 feet of it. If multiple shrubs created by you are within 10 feet of the target, this attack deals 1d4 slashing damage per shrub on a hit.
 
 At Higher Levels: When you cast this spell using a spell slot of 2nd level or higher, you can create one additional shrub for every two slot levels above 1st.
 
@@ -676,12 +674,12 @@ Source:	Obojima: Tales from the Tall Grass p. 191 (Third Party)</text>
     <name>Swallow Magic (TP)</name>
     <level>1</level>
     <school>T</school>
-    <time>1 reaction, which you take when a spell cast</time>
+    <time>1 reaction, which you take when a spell cast by another creature fails to affect you</time>
     <range>Self</range>
     <components>S</components>
     <duration>Instantaneous</duration>
     <classes>School: Transmutation, Bard, Wizard</classes>
-    <text>by another creature fails to affect you You chomp down on the threads of magic left in the air after the triggering spell fails to affect you, swallowing the now latent magic and gaining one of the following effects of your choice:
+    <text>You chomp down on the threads of magic left in the air after the triggering spell fails to affect you, swallowing the now latent magic and gaining one of the following effects of your choice:
 
 	• You regain hit points equal to 1d4 + your spellcasting ability modifier.
 

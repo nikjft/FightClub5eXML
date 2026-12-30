@@ -59,9 +59,7 @@ Family Names: Salaa, Leeru, Sharan, Eeless, Lasaad</text>
     </trait>
     <trait category="species">
       <name>Amphibious</name>
-      <text>You can breathe both air and water.
-
-Source:	Auroboros: Coils of the Serpent p.142 Homebrew</text>
+      <text>You can breathe both air and water.</text>
     </trait>
     <trait category="species">
       <name>Darkvision</name>
@@ -162,7 +160,7 @@ Size modifier = 2d4 Height = 3 feet + 8 inches + your size modifier in inches We
     </trait>
     <trait>
       <name>Speed</name>
-      <text>Your speed is not reduced by wearing heavy armor.</text>
+      <text>Your base walking speed is 25 feet. Your speed is not reduced by wearing heavy armor.</text>
     </trait>
     <trait category="species">
       <name>Darkvision</name>

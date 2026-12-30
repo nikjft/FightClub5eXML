@@ -162,8 +162,8 @@ Sunlight Hypersensitivity: Anastrasya takes 20 radiant damage when it starts its
     <name>Arabelle</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>2 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -237,7 +237,7 @@ Sunlight Hypersensitivity: Anastrasya takes 20 radiant damage when it starts its
     <name>Arrigal</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
+    <type>humanoid (Any Race)</type>
     <alignment>Any Non-Good Alignment</alignment>
     <ac>15 (studded leather armor)</ac>
     <hp>78 (12d8+24)</hp>
@@ -452,8 +452,8 @@ Source:	Curse of Strahd p. 226</description>
     <ancestry>Noble</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>15 (breastplate)</ac>
     <hp>9 (2d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -491,8 +491,8 @@ Source:	Curse of Strahd p. 226</description>
     <ancestry>Commoner</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -524,8 +524,8 @@ Source:	Curse of Strahd p. 226</description>
     <ancestry>Scout</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13 (leather armor)</ac>
     <hp>16 (3d8+3)</hp>
     <speed>walk 30 ft.</speed>
@@ -572,7 +572,7 @@ Source:	Curse of Strahd p. 226</description>
     <ancestry>Witch</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Chaotic Evil</alignment>
     <ac>10</ac>
     <hp>16 (3d8+3)</hp>
@@ -675,8 +675,8 @@ Source:	Curse of Strahd p. 229</description>
     <sortname>Krogarov, Bluto</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -770,8 +770,8 @@ Source:	Curse of Strahd p. 226</description>
     <sortname>Belview, Clovin</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (mongrelfolk)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Mongrelfolk)</type>
+    <alignment>Any Alignment</alignment>
     <ac>11 (natural armor)</ac>
     <hp>26 (4d8+8)</hp>
     <speed>walk 20 ft.</speed>
@@ -826,8 +826,8 @@ Source:	Curse of Strahd p. 226</description>
     <sortname>Belview, Cyrus</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (mongrelfolk)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Mongrelfolk)</type>
+    <alignment>Any Alignment</alignment>
     <ac>11 (natural armor)</ac>
     <hp>26 (4d8+8)</hp>
     <speed>walk 20 ft.</speed>
@@ -938,8 +938,8 @@ Source:	Curse of Strahd p. 226</description>
     <sortname>Corpse, Distended</sortname>
     <ancestry>Corpse</ancestry>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -971,8 +971,8 @@ Source:	Curse of Strahd p. 226</description>
     <name>Donavich</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>9 (2d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -1289,7 +1289,7 @@ Sunlight Hypersensitivity: Escher takes 20 radiant damage when it starts its tur
     <sortname>d'Avenir, Ezmerelda</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Chaotic Good</alignment>
     <ac>17 (+1 studded leather armor)</ac>
     <hp>82 (11d8+33)</hp>
@@ -1390,8 +1390,8 @@ Source:	Curse of Strahd p. 231</description>
     <sortname>Blinsky, Gadof</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -1421,8 +1421,8 @@ Source:	Curse of Strahd p. 231</description>
     <name>Gertruda</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -1574,8 +1574,8 @@ Sunlight Hypersensitivity: Helga takes 20 radiant damage when it starts its turn
     <sortname>van der Voort, Henrik</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -1607,7 +1607,7 @@ Sunlight Hypersensitivity: Helga takes 20 radiant damage when it starts its turn
     <ancestry>Noble</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Lawful Good</alignment>
     <ac>15 (breastplate)</ac>
     <hp>14 (2d8)</hp>
@@ -1650,8 +1650,8 @@ Source:	Curse of Strahd p. 44</description>
     <sortname>Kolyanovich, Ismark</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>17 (splint armor)</ac>
     <hp>58 (9d8+18)</hp>
     <speed>walk 30 ft.</speed>
@@ -1697,7 +1697,7 @@ Source:	Curse of Strahd p. 44</description>
     <sortname>Strazni, Izek</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Neutral Evil</alignment>
     <ac>14 (studded leather armor)</ac>
     <hp>112 (15d8+45)</hp>
@@ -1767,8 +1767,8 @@ Source:	Curse of Strahd p. 232</description>
     <sortname>Velikov, Kasimir</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>40 (9d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -1952,8 +1952,8 @@ Source:	Curse of Strahd p. 232</description>
     <ancestry>priest</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>27 (5d8+5)</hp>
     <speed>walk 30 ft.</speed>
@@ -2000,8 +2000,8 @@ Source:	Curse of Strahd p. 232</description>
     <sortname>Petrovna, Lydia</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -2032,8 +2032,8 @@ Source:	Curse of Strahd p. 232</description>
     <sortname>Lipsiege, Lief</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -2128,7 +2128,7 @@ Sunlight Hypersensitivity: Ludmilla takes 20 radiant damage when it starts its t
     <name>Luvash</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
+    <type>humanoid (Any Race)</type>
     <alignment>Any Non-Lawful Alignment</alignment>
     <ac>15 (studded leather armor)</ac>
     <hp>65 (10d8+20)</hp>
@@ -2176,8 +2176,8 @@ Sunlight Hypersensitivity: Ludmilla takes 20 radiant damage when it starts its t
     <ancestry>Mary</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -2211,7 +2211,7 @@ Sunlight Hypersensitivity: Ludmilla takes 20 radiant damage when it starts its t
     <ancestry>Eva</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Chaotic Neutral</alignment>
     <ac>10</ac>
     <hp>88 (16d8+16)</hp>
@@ -2287,7 +2287,7 @@ Source:	Curse of Strahd p. 233</description>
   <monster>
     <name>Majesto</name>
     <size>T</size>
-    <type>fiend (devil)</type>
+    <type>fiend (Devil)</type>
     <alignment>Lawful Evil</alignment>
     <ac>13</ac>
     <hp>10 (3d4+3)</hp>
@@ -2344,8 +2344,8 @@ Familiar: Majesto can enter into a contract to serve another creature as a famil
     <sortname>Belview, Marzena</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (mongrelfolk)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Mongrelfolk)</type>
+    <alignment>Any Alignment</alignment>
     <ac>11 (natural armor)</ac>
     <hp>26 (4d8+8)</hp>
     <speed>walk 20 ft.</speed>
@@ -2399,8 +2399,8 @@ Familiar: Majesto can enter into a contract to serve another creature as a famil
     <name>Milivoj</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -2433,8 +2433,8 @@ Familiar: Majesto can enter into a contract to serve another creature as a famil
     <sortname>Belview, Mishka</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (mongrelfolk)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Mongrelfolk)</type>
+    <alignment>Any Alignment</alignment>
     <ac>11 (natural armor)</ac>
     <hp>26 (4d8+8)</hp>
     <speed>walk 20 ft.</speed>
@@ -2488,8 +2488,8 @@ Familiar: Majesto can enter into a contract to serve another creature as a famil
     <name>Mongrelfolk</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (mongrelfolk)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Mongrelfolk)</type>
+    <alignment>Any Alignment</alignment>
     <ac>11 (natural armor)</ac>
     <hp>26 (4d8+8)</hp>
     <speed>walk 20 ft.</speed>
@@ -2661,8 +2661,8 @@ For casting these spells, each hag is a 12th-level spellcaster that uses Intelli
     <sortname>Wachter, Nikolai</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>15 (breastplate)</ac>
     <hp>9 (2d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -2698,8 +2698,8 @@ For casting these spells, each hag is a 12th-level spellcaster that uses Intelli
     <sortname>Belview, Otto</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (mongrelfolk)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Mongrelfolk)</type>
+    <alignment>Any Alignment</alignment>
     <ac>11 (natural armor)</ac>
     <hp>26 (4d8+8)</hp>
     <speed>walk 20 ft.</speed>
@@ -2754,7 +2754,7 @@ For casting these spells, each hag is a 12th-level spellcaster that uses Intelli
     <ancestry>Gladiator</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Lawful Good</alignment>
     <ac>14 (studded leather)</ac>
     <hp>112 (15d8+45)</hp>
@@ -2808,7 +2808,7 @@ Source:	Curse of Strahd p. 43</description>
     <ancestry>Gladiator</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Lawful Good</alignment>
     <ac>14 (studded leather)</ac>
     <hp>112 (15d8+45)</hp>
@@ -2860,8 +2860,8 @@ Source:	Curse of Strahd p. 43</description>
     <sortname>Velikovna, Patrina</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>99 (18d8+18)</hp>
     <speed>walk 30 ft.</speed>
@@ -2924,7 +2924,7 @@ Source:	Curse of Strahd p. 43</description>
     <ancestry>Phantom</ancestry>
     <size>M</size>
     <type>undead</type>
-    <alignment>Any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>16</ac>
     <hp>45 (6d8+18)</hp>
     <speed>walk 30 ft.</speed>
@@ -3091,7 +3091,7 @@ Source:	Curse of Strahd p. 236</description>
     <name>Rahadin</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (elf)</type>
+    <type>humanoid (Elf)</type>
     <alignment>Lawful Evil</alignment>
     <ac>18 (studded leather armor)</ac>
     <hp>135 (18d8+54)</hp>
@@ -3179,7 +3179,7 @@ Source:	Curse of Strahd p. 237</description>
     <name>Rictavio</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Lawful Good</alignment>
     <ac>12 (leather armor)</ac>
     <hp>77 (14d8+14)</hp>
@@ -3257,7 +3257,7 @@ Source:	Curse of Strahd p. 238</description>
     <sortname>Durst, Rosavalda "Rose"</sortname>
     <size>S</size>
     <type>undead</type>
-    <alignment>Any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>11</ac>
     <hp>35 (10d6)</hp>
     <speed>walk 0 ft., fly 40 ft.</speed>
@@ -3348,8 +3348,8 @@ The possession lasts until the body drops to 0 hit points, Rose ends it as a bon
     <name>Savid</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13 (leather armor)</ac>
     <hp>16 (3d8+3)</hp>
     <speed>walk 30 ft.</speed>
@@ -3496,8 +3496,8 @@ The possession lasts until the body drops to 0 hit points, Rose ends it as a bon
     <name>Stanimir</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>40 (9d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -3547,8 +3547,8 @@ The possession lasts until the body drops to 0 hit points, Rose ends it as a bon
     <sortname>Wachter, Stella</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -3581,7 +3581,7 @@ The possession lasts until the body drops to 0 hit points, Rose ends it as a bon
     <sortname>Zarovich, Strahd von</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>undead (shapechanger)</type>
+    <type>undead (Shapechanger)</type>
     <alignment>Lawful Evil</alignment>
     <ac>16 (natural armor)</ac>
     <hp>144 (17d8+68)</hp>
@@ -3886,8 +3886,8 @@ Source:	Curse of Strahd p. 227</description>
     <ancestry>Szoldarovich</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13 (leather armor)</ac>
     <hp>16 (3d8+3)</hp>
     <speed>walk 30 ft.</speed>
@@ -3996,8 +3996,8 @@ In a new form, The Abbot retains its game statistics and ability to speak, but i
     <name>Mad Mage of Mount Baratok</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>99 (18d8+18)</hp>
     <speed>walk 30 ft.</speed>
@@ -4061,7 +4061,7 @@ In a new form, The Abbot retains its game statistics and ability to speak, but i
     <npc>YES</npc>
     <size>S</size>
     <type>undead</type>
-    <alignment>Any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>11</ac>
     <hp>35 (10d6)</hp>
     <speed>walk 0 ft., fly 40 ft.</speed>
@@ -4240,8 +4240,8 @@ Vasilka's creator, if within 60 feet of the berserk golem, can try to calm it by
     <sortname>Vallakovich, Victor</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>40 (9d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -4290,8 +4290,8 @@ Vasilka's creator, if within 60 feet of the berserk golem, can try to calm it by
     <name>Vilnius</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>40 (9d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -4582,8 +4582,8 @@ Source:	Curse of Strahd p. 242</description>
     <sortname>Krushkin, Yevgeni</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13 (leather armor)</ac>
     <hp>16 (3d8+3)</hp>
     <speed>walk 30 ft.</speed>
@@ -4689,8 +4689,8 @@ Source:	Curse of Strahd p. 242</description>
     <sortname>Belview, Zygfrek</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (mongrelfolk)</type>
-    <alignment>Any alignment</alignment>
+    <type>humanoid (Mongrelfolk)</type>
+    <alignment>Any Alignment</alignment>
     <ac>11 (natural armor)</ac>
     <hp>26 (4d8+8)</hp>
     <speed>walk 20 ft.</speed>

@@ -231,7 +231,7 @@ Source:	Player's Guide to Tanares p. 282 (Indie)</text>
     <level>9</level>
     <school>C</school>
     <time>1 action</time>
-    <range>self</range>
+    <range>Self</range>
     <components>V</components>
     <duration>Concentration, up to 1 minute</duration>
     <classes>School: Conjuration, Cleric</classes>
@@ -502,9 +502,10 @@ Source:	Player's Guide to Tanares p. 285 (Indie)</text>
     <school>D</school>
     <time>1 action</time>
     <range>Half mile</range>
+    <components>V, S</components>
     <duration>Concentration, up to 30 minutes</duration>
     <classes>School: Divination, Ranger, Warlock, Wizard</classes>
-    <text>Component: V, S When casting this spell, you can feel the connections between this world and the Penumbral Plane, indicating where a nearby portal or rift to the Penumbral Plane may be located.
+    <text>When casting this spell, you can feel the connections between this world and the Penumbral Plane, indicating where a nearby portal or rift to the Penumbral Plane may be located.
 	You constantly sense the direction of the portal while it is within the spell's range.
 	If you are playing outside of Tanares, you can find passages to the Shadowfell instead.
 
@@ -597,7 +598,8 @@ Source:	Player's Guide to Tanares p. 286 (Indie)</text>
     <name>Mind Reshaping (HB)</name>
     <level>5</level>
     <school>EN</school>
-    <time>2 hours (ritual)</time>
+    <ritual>YES</ritual>
+    <time>2 hours</time>
     <range>10 feet</range>
     <components>V, S, M (between 100 and 1,000 gp of tameranium and bauronite equally divided, which the spell consumes)</components>
     <duration>Permanent</duration>

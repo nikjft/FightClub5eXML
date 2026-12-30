@@ -5,7 +5,7 @@
     <sortname>Corpse Walker, Ancient</sortname>
     <ancestry>Corpse Walker</ancestry>
     <size>L</size>
-    <type>undead (shapechanger)</type>
+    <type>undead (Shapechanger)</type>
     <alignment>Chaotic Evil</alignment>
     <ac>16 (Natural Armor)</ac>
     <hp>123 (13d10+52)</hp>
@@ -312,7 +312,7 @@ Source:	Grim Hollow: Lairs of Etharis p. 68 (Third Party)</description>
     <sortname>Gnoll, Beast</sortname>
     <ancestry>Gnoll</ancestry>
     <size>M</size>
-    <type>humanoid (gnoll)</type>
+    <type>humanoid (Gnoll)</type>
     <alignment>Chaotic Evil</alignment>
     <ac>11</ac>
     <hp>9 (2d8)</hp>
@@ -681,7 +681,7 @@ Source:	Grim Hollow: Lairs of Etharis p. 91 (Third Party)</description>
     <ancestry>Chapped Brute</ancestry>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>Any Non-good Alignment</alignment>
+    <alignment>Any Non-Good Alignment</alignment>
     <ac>13 (natural armor)</ac>
     <hp>95 (10d8+50)</hp>
     <speed>walk 30 ft.</speed>
@@ -1042,7 +1042,7 @@ Source:	Grim Hollow: Lairs of Etharis p. 47 (Third Party)</description>
     <ancestry>Apostate</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (downcast)</type>
+    <type>humanoid (Downcast)</type>
     <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>150 (20d8+60)</hp>
@@ -1164,7 +1164,7 @@ Source:	Grim Hollow: Lairs of Etharis p. 49 (Third Party)</description>
     <ancestry>Herald</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
+    <type>humanoid (Any Race)</type>
     <alignment>Any Non-Good Alignment</alignment>
     <ac>16 (breastplate)</ac>
     <hp>78 (12d8+24)</hp>
@@ -1214,8 +1214,8 @@ Source:	Grim Hollow: Lairs of Etharis p. 49 (Third Party)</description>
     <ancestry>Priest</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>Any Non-good Alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Non-Good Alignment</alignment>
     <ac>13 (chain shirt)</ac>
     <hp>22 (4d8+4)</hp>
     <speed>walk 30 ft.</speed>
@@ -1267,7 +1267,7 @@ Source:	Grim Hollow: Lairs of Etharis p. 41 (Third Party)</description>
     <name>Elf Vampire (Ancient)</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>Lawful Nx Chaotic Evil</alignment>
+    <alignment>Any Evil Alignment</alignment>
     <ac>18 (natural armor)</ac>
     <hp>209 (22d8+110)</hp>
     <speed>walk 40 ft., climb 40 ft.</speed>
@@ -1964,7 +1964,7 @@ Source:	Grim Hollow: Lairs of Etharis p. 95 (Third Party)</description>
     <sortname>Gnoll, Brute</sortname>
     <ancestry>Gnoll</ancestry>
     <size>M</size>
-    <type>humanoid (gnoll)</type>
+    <type>humanoid (Gnoll)</type>
     <alignment>Chaotic Evil</alignment>
     <ac>13 (natural armor)</ac>
     <hp>52 (8d8+16)</hp>
@@ -3532,7 +3532,7 @@ Source:	Grim Hollow: Lairs of Etharis p. 72 (Third Party)</description>
     <sortname>Kobold, Morbus</sortname>
     <ancestry>Kobold</ancestry>
     <size>S</size>
-    <type>humanoid (kobold)</type>
+    <type>humanoid (Kobold)</type>
     <alignment>Lawful Evil</alignment>
     <ac>12</ac>
     <hp>9 (2d6+2)</hp>
@@ -5213,7 +5213,7 @@ Source:	Grim Hollow: Lairs of Etharis p. 73 (Third Party)</description>
     <sortname>Gnoll, Venomous</sortname>
     <ancestry>Gnoll</ancestry>
     <size>M</size>
-    <type>humanoid (gnoll)</type>
+    <type>humanoid (Gnoll)</type>
     <alignment>Chaotic Evil</alignment>
     <ac>13 (natural armor)</ac>
     <hp>33 (6d8+6)</hp>
@@ -5532,7 +5532,7 @@ Source:	Grim Hollow: Lairs of Etharis p. 73 (Third Party)</description>
     <sortname>Blightscale Dragon, Young</sortname>
     <ancestry>Blightscale Dragon</ancestry>
     <size>L</size>
-    <type>dragon (cursed)</type>
+    <type>dragon (Cursed)</type>
     <alignment>Neutral Evil</alignment>
     <ac>18 (natural armor)</ac>
     <hp>152 (16d10+64)</hp>

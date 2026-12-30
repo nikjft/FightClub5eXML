@@ -4,7 +4,7 @@
     <name>2-1B Medical Droid</name>
     <size>M</size>
     <type>droid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>10</ac>
     <hp>9 (2d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -38,7 +38,7 @@
     <name>3PO Series Protocol Droid</name>
     <size>M</size>
     <type>droid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>10 (armor plating)</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 20 ft.</speed>
@@ -90,7 +90,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <cha>7</cha>
     <save>Dexterity +5</save>
     <passive>0</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable>ion</vulnerable>
     <resist>necrotic, poison, psychic</resist>
@@ -131,7 +131,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Admiral Nathan Gilder Varth</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>11</ac>
     <hp>54 (12d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -207,7 +207,7 @@ Contingency Plan, Firing Command, Observant Leader, Running on Fumes, Tactical R
     <wis>11</wis>
     <cha>5</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>5</cr>
     <vulnerable/>
     <resist/>
@@ -246,7 +246,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <wis>11</wis>
     <cha>6</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>4</cr>
     <vulnerable/>
     <resist/>
@@ -287,7 +287,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <cha>7</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable/>
     <resist/>
@@ -330,7 +330,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <wis>9</wis>
     <cha>6</cha>
     <passive>9</passive>
-    <languages>-</languages>
+    <languages/>
     <cr>8</cr>
     <vulnerable/>
     <resist/>
@@ -377,7 +377,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <wis>12</wis>
     <cha>6</cha>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -412,7 +412,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <wis>11</wis>
     <cha>7</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -448,7 +448,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <wis>11</wis>
     <cha>5</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>8</cr>
     <vulnerable/>
     <resist/>
@@ -489,7 +489,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <wis>11</wis>
     <cha>6</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>6</cr>
     <vulnerable/>
     <resist/>
@@ -532,7 +532,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <cha>7</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable/>
     <resist/>
@@ -578,7 +578,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <cha>6</cha>
     <save>Wisdom +4</save>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>12</cr>
     <vulnerable/>
     <resist/>
@@ -633,7 +633,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <wis>12</wis>
     <cha>6</cha>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>7</cr>
     <vulnerable/>
     <resist/>
@@ -669,7 +669,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <wis>12</wis>
     <cha>7</cha>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/2</cr>
     <vulnerable/>
     <resist/>
@@ -707,7 +707,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <save>Wisdom +6</save>
     <skill>Athletics +13</skill>
     <passive>16</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>19</cr>
     <vulnerable/>
     <resist>Energy, Ion, and kinetic from unenhanced weapons</resist>
@@ -774,7 +774,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Aqualish Enforcer</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>chaotic evil</alignment>
+    <alignment>Chaotic Evil</alignment>
     <ac>16 (durasteel armor)</ac>
     <hp>93 (11d8+44)</hp>
     <speed>walk 30 ft.</speed>
@@ -830,8 +830,8 @@ Source:	Star Wars 5e Monster Manual</description>
   <monster>
     <name>Assassin (Star Wars 5e)</name>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>any non-good alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Non-Good Alignment</alignment>
     <ac>15 (heavy combat suit)</ac>
     <hp>78 (12d8+24)</hp>
     <speed>walk 30 ft.</speed>
@@ -898,7 +898,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <cha>7</cha>
     <save>Constitution +12</save>
     <passive>0</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>19</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Psychic</resist>
@@ -990,7 +990,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <cha>7</cha>
     <save>Dexterity +5</save>
     <passive>0</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>4</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Necrotic, Poison, Psychic</resist>
@@ -1044,7 +1044,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <cha>7</cha>
     <save>Constitution +8</save>
     <passive>0</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>11</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Psychic</resist>
@@ -1342,8 +1342,8 @@ Source:	Star Wars 5e Monster Manual</description>
   <monster>
     <name>Berserker (Star Wars 5e)</name>
     <size>M</size>
-    <type>humanoid (any species)</type>
-    <alignment>any chaotic alignment</alignment>
+    <type>humanoid (Any Species)</type>
+    <alignment>Any Chaotic Alignment</alignment>
     <ac>13 (heavy combat suit)</ac>
     <hp>67 (9d8+27)</hp>
     <speed>walk 35 ft.</speed>
@@ -1485,8 +1485,8 @@ Source:	Star Wars 5e Monster Manual</description>
   <monster>
     <name>Captain (Star Wars 5e)</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>20 (powered durasteel armor, heavy shield)</ac>
     <hp>97 (6d8+12)</hp>
     <speed>walk 30 ft.</speed>
@@ -1540,7 +1540,7 @@ one target. Hit: 6 (1d6+3) kinetic damage</text>
     <name>Captain Vischera</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>13 (Heavy Combat Suit)</ac>
     <hp>22 (5d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -1581,7 +1581,7 @@ one target. Hit: 6 (1d6+3) kinetic damage</text>
     <name>Class Four Droid Companion (Star Wars 5e)</name>
     <size>M</size>
     <type>droid</type>
-    <alignment>Any</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>8 (1d8)</hp>
     <speed>walk 30</speed>
@@ -1632,7 +1632,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Class Three Droid Companion (Star Wars 5e)</name>
     <size>M</size>
     <type>droid</type>
-    <alignment>Any</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>8 (1d8)</hp>
     <speed>walk 25</speed>
@@ -1683,7 +1683,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Class Two Droid Companion (Star Wars 5e)</name>
     <size>S</size>
     <type>droid</type>
-    <alignment>Any</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>6 (1d8)</hp>
     <speed>walk 25</speed>
@@ -1746,7 +1746,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <cha>12</cha>
     <skill>Stealth +3</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>5</cr>
     <vulnerable/>
     <resist/>
@@ -1786,7 +1786,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Commoner (Star Wars 5e)</name>
     <size>M</size>
     <type>humanoid (any), star wars 5e custom</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -1814,7 +1814,7 @@ Source:	Star Wars 5e Monster Manual</description>
   <monster>
     <name>Dark Acolyte</name>
     <size>M</size>
-    <type>force-wielder (any)</type>
+    <type>force-wielder (Any)</type>
     <alignment>any dark</alignment>
     <ac>11 (unarmored)</ac>
     <hp>9 (2d8)</hp>
@@ -1854,7 +1854,7 @@ At-will: slow (Dark Force), Denounce (Dark Force), force push/pull (Universal Fo
   <monster>
     <name>Dark Apprentice</name>
     <size>M</size>
-    <type>force-wielder (any)</type>
+    <type>force-wielder (Any)</type>
     <alignment>any dark</alignment>
     <ac>13 (combat suit)</ac>
     <hp>33 (6d8+6)</hp>
@@ -2013,7 +2013,7 @@ At-will: affect mind (universal force), denounce (dark force), force push/pull (
     <name>Demolitions Trooper</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>16 (durasteel armor)</ac>
     <hp>16 (2d10+6)</hp>
     <speed>walk 30 ft.</speed>
@@ -2061,7 +2061,7 @@ At-will: affect mind (universal force), denounce (dark force), force push/pull (
     <name>Demolitions Trooper</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>16 (durasteel armor)</ac>
     <hp>16 (2d10+6)</hp>
     <speed>walk 30 ft.</speed>
@@ -2153,7 +2153,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Detention Warden</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>lawful neutral</alignment>
+    <alignment>Lawful Neutral</alignment>
     <ac>12 (Combat Suit)</ac>
     <hp>18 (4d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -2230,7 +2230,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Felucian</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>11</ac>
     <hp>22 (4d8+4)</hp>
     <speed>walk 30 ft.</speed>
@@ -2276,7 +2276,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Felucian Chief</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>11</ac>
     <hp>85 (9d8+9)</hp>
     <speed>walk 30 ft.</speed>
@@ -2326,7 +2326,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Flame Trooper</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>16 (durasteel armor)</ac>
     <hp>45 (6d10+15)</hp>
     <speed>walk 30 ft.</speed>
@@ -2366,8 +2366,8 @@ Source:	Star Wars 5e Monster Manual</description>
   <monster>
     <name>Gamorrean Guard Thug</name>
     <size>M</size>
-    <type>humanoid (gamorrean)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Gamorrean)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (heavy combat suit)</ac>
     <hp>11 (2d8+2)</hp>
     <speed>walk 30 ft.</speed>
@@ -2408,7 +2408,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Ganga Lor</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>chaotic neutral</alignment>
+    <alignment>Chaotic Neutral</alignment>
     <ac>13 (Heavy Combat Suit)</ac>
     <hp>11 (2d8+2)</hp>
     <speed>walk 30 ft.</speed>
@@ -2441,7 +2441,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Genetically Modified Felucian</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>11</ac>
     <hp>38 (4d8+20)</hp>
     <speed>walk 30 ft.</speed>
@@ -2453,7 +2453,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <cha>8</cha>
     <skill>Stealth +3</skill>
     <passive>12</passive>
-    <languages>None</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -2487,7 +2487,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Gladiator (Star Wars 5e)</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>16 (combat suit, heavy shield)</ac>
     <hp>112 (15d8+45)</hp>
     <speed>walk 30 ft.</speed>
@@ -2540,7 +2540,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Headhunter Trooper</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>14 (combat suit)</ac>
     <hp>23 (5d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -2585,7 +2585,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Heavy Trooper</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>17 (powered durasteel armor)</ac>
     <hp>42 (5d10+15)</hp>
     <speed>walk 30 ft.</speed>
@@ -2758,7 +2758,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <cha>6</cha>
     <skill>Perception +3</skill>
     <passive>12</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>5</cr>
     <vulnerable/>
     <resist/>
@@ -2887,7 +2887,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Imperial Comm Operator</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>lawful neutral</alignment>
+    <alignment>Lawful Neutral</alignment>
     <ac>12 (Combat Suit)</ac>
     <hp>18 (4d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -2920,7 +2920,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Imperial Gunner</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>lawful neutral</alignment>
+    <alignment>Lawful Neutral</alignment>
     <ac>12 (Heavy Combat Suit)</ac>
     <hp>33 (6d8+6)</hp>
     <speed>walk 30 ft.</speed>
@@ -2952,8 +2952,8 @@ Source:	Star Wars 5e Monster Manual</description>
   <monster>
     <name>Imperial Informant (Star Wars 5e)</name>
     <size>M</size>
-    <type>humanoid (any), (star wars 5e)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any), (Star Wars 5e)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>9 (2d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -2988,7 +2988,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Imperial Prison Guard</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>lawful neutral</alignment>
+    <alignment>Lawful Neutral</alignment>
     <ac>12 (Heavy Combat Suit)</ac>
     <hp>18 (4d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -3029,7 +3029,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Imperial Soldier</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>lawful neutral</alignment>
+    <alignment>Lawful Neutral</alignment>
     <ac>12 (Heavy Combat Suit)</ac>
     <hp>9 (2d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -3065,8 +3065,8 @@ Source:	Star Wars 5e Monster Manual</description>
   <monster>
     <name>Jetpack Trooper</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>15 (light battle armor)</ac>
     <hp>32 (5d8+10)</hp>
     <speed>walk 30 ft., fly 30 ft.</speed>
@@ -3120,7 +3120,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <wis>9</wis>
     <cha>6</cha>
     <passive>9</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>2</cr>
     <vulnerable/>
     <resist/>
@@ -3159,7 +3159,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <wis>10</wis>
     <cha>5</cha>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/8</cr>
     <vulnerable/>
     <resist/>
@@ -3183,7 +3183,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Kargrek And Hagark</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>13</ac>
     <hp>57 (6d8+30)</hp>
     <speed>walk 30 ft.</speed>
@@ -3195,7 +3195,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <cha>8</cha>
     <skill>Stealth +4</skill>
     <passive>13</passive>
-    <languages>None</languages>
+    <languages/>
     <cr>1/2</cr>
     <vulnerable/>
     <resist/>
@@ -3267,7 +3267,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Lieutenant Aden</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>10 (Combat Suit)</ac>
     <hp>22 (5d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -3308,7 +3308,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Maya (Normal)</name>
     <size>M</size>
     <type>humanoid (any), star wars 5e monster manual</type>
-    <alignment>chaotic good</alignment>
+    <alignment>Chaotic Good</alignment>
     <ac>14 (Combat Suit)</ac>
     <hp>5 (1d8+1)</hp>
     <speed>walk 30 ft.</speed>
@@ -3346,7 +3346,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Maya (Wounded)</name>
     <size>M</size>
     <type>humanoid (any), star wars 5e monster manual</type>
-    <alignment>chaotic good</alignment>
+    <alignment>Chaotic Good</alignment>
     <ac>14 (Combat Suit)</ac>
     <hp>2 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -3384,7 +3384,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Medical Researcher</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>11</ac>
     <hp>13 (3d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -3424,7 +3424,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <wis>12</wis>
     <cha>6</cha>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable/>
     <resist/>
@@ -3459,7 +3459,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <wis>8</wis>
     <cha>6</cha>
     <passive>9</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/8</cr>
     <vulnerable/>
     <resist/>
@@ -3503,7 +3503,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <cha>6</cha>
     <skill>Stealth +6</skill>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>5</cr>
     <vulnerable/>
     <resist/>
@@ -3627,7 +3627,7 @@ At-will: give life (light force), guidance (light force), spare the dying (light
     <cha>6</cha>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable/>
     <resist/>
@@ -3651,7 +3651,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Prisoner</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>lawful neutral</alignment>
+    <alignment>Lawful Neutral</alignment>
     <ac>11</ac>
     <hp>16 (3d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -3736,7 +3736,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <cha>6</cha>
     <skill>Perception +2</skill>
     <passive>12</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable/>
     <resist/>
@@ -3770,7 +3770,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Repulsor Sled (Star Wars 5e)</name>
     <size>L</size>
     <type>construct</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>14 (Armor Plating)</ac>
     <hp>32 (5d10+5)</hp>
     <speed>walk 0 ft., fly 60 ft.</speed>
@@ -3816,7 +3816,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Repulsor Sled (Star Wars 5e)</name>
     <size>L</size>
     <type>construct</type>
-    <alignment>neutral</alignment>
+    <alignment>Neutral</alignment>
     <ac>14 (Armor Plating)</ac>
     <hp>32 (5d10+5)</hp>
     <speed>walk 0 ft., fly 60 ft.</speed>
@@ -3862,7 +3862,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>RX-13, Aka "Crash"</name>
     <size>M</size>
     <type>droid</type>
-    <alignment>chaotic good</alignment>
+    <alignment>Chaotic Good</alignment>
     <ac>12 (Combat Armor)</ac>
     <hp>16 (3d8+3)</hp>
     <speed>walk 25 ft.</speed>
@@ -3973,7 +3973,7 @@ At-will: mind trick, saber ward, saber reflect, turbulence
     <name>Scout (Star Wars 5e)</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>13 (combat suit)</ac>
     <hp>16 (3d8+3)</hp>
     <speed>walk 30 ft.</speed>
@@ -4016,8 +4016,8 @@ At-will: mind trick, saber ward, saber reflect, turbulence
   <monster>
     <name>Scout Trooper</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13 (combat suit)</ac>
     <hp>13 (2d8+4)</hp>
     <speed>walk 30 ft.</speed>
@@ -4065,7 +4065,7 @@ At-will: mind trick, saber ward, saber reflect, turbulence
     <name>Security Officer</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>lawful neutral</alignment>
+    <alignment>Lawful Neutral</alignment>
     <ac>12 (Heavy Combat Suit)</ac>
     <hp>9 (2d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -4101,8 +4101,8 @@ At-will: mind trick, saber ward, saber reflect, turbulence
   <monster>
     <name>Security Sergeant (Star Wars 5e)</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>lawful evil</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Lawful Evil</alignment>
     <ac>10 (Combat Suit)</ac>
     <hp>22 (5d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -4189,8 +4189,8 @@ At-will: give life (light force), guidance (light force), spare the dying (unive
   <monster>
     <name>Sergeant</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>16 (durasteel armor)</ac>
     <hp>39 (6d8+12)</hp>
     <speed>walk 30 ft.</speed>
@@ -4287,7 +4287,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <cha>6</cha>
     <skill>Stealth +4</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist/>
@@ -4315,7 +4315,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Sirona O'Keefe</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>chaotic good</alignment>
+    <alignment>Chaotic Good</alignment>
     <ac>14 (Combat Suit)</ac>
     <hp>27 (6d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -4392,7 +4392,7 @@ At-will: Encrypted Message, Mending
     <cha>11</cha>
     <skill>Stealth +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>3</cr>
     <vulnerable/>
     <resist/>
@@ -4432,7 +4432,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Soldier</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>15 (light battle armor, light shield generator)</ac>
     <hp>11 (2d8+2)</hp>
     <speed>walk 30 ft.</speed>
@@ -4472,8 +4472,8 @@ Source:	Star Wars 5e Monster Manual</description>
   <monster>
     <name>Spy (Star Wars 5e)</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (unarmored)</ac>
     <hp>27 (6d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -4533,7 +4533,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <cha>7</cha>
     <save>Dexterity +5</save>
     <passive>0</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable>Ion</vulnerable>
     <resist>Necrotic, Poison, Psychic</resist>
@@ -4581,7 +4581,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <cha>11</cha>
     <skill>Stealth +2</skill>
     <passive>12</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>4</cr>
     <vulnerable/>
     <resist/>
@@ -4612,7 +4612,7 @@ Source:	Star Wars 5e Monster Manual</description>
   <monster>
     <name>Swarm of Monkey-Lizards</name>
     <size>M</size>
-    <type>medium swarm of tiny beasts</type>
+    <type>swarm of tiny beasts</type>
     <alignment>unaligned</alignment>
     <ac>12 (natural armor)</ac>
     <hp>24 (7d8-7)</hp>
@@ -4625,7 +4625,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <cha>6</cha>
     <skill>Perception +5</skill>
     <passive>15</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/2</cr>
     <vulnerable/>
     <resist>Energy, Kinetic</resist>
@@ -4665,7 +4665,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <cha>6</cha>
     <skill>Perception +5</skill>
     <passive>15</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/4</cr>
     <vulnerable/>
     <resist>Energy, Kinetic</resist>
@@ -4734,7 +4734,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Switch</name>
     <size>M</size>
     <type>droid</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>10 (Integrated Armor)</ac>
     <hp>13 (3d8)</hp>
     <speed>walk 30 feet</speed>
@@ -4789,7 +4789,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <wis>8</wis>
     <cha>5</cha>
     <passive>9</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1/8</cr>
     <vulnerable/>
     <resist/>
@@ -4870,8 +4870,8 @@ Quad Laser Cannon (Starboard Gunner)</text>
   <monster>
     <name>Thug (Star Wars 5e)</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (heavy combat suit)</ac>
     <hp>11 (2d8+2)</hp>
     <speed>walk 30 ft.</speed>
@@ -4909,8 +4909,8 @@ Quad Laser Cannon (Starboard Gunner)</text>
   <monster>
     <name>Trooper</name>
     <size>M</size>
-    <type>humanoid (any)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any)</type>
+    <alignment>Any Alignment</alignment>
     <ac>15 (light battle armor)</ac>
     <hp>13 (2d8+4)</hp>
     <speed>walk 30 ft.</speed>
@@ -4945,7 +4945,7 @@ Quad Laser Cannon (Starboard Gunner)</text>
     <name>Trooper Captain</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>16 (durasteel armor)</ac>
     <hp>90 (10d8+45)</hp>
     <speed>walk 30 ft.</speed>
@@ -4999,8 +4999,8 @@ Quad Laser Cannon (Starboard Gunner)</text>
   <monster>
     <name>Trooper Recruit</name>
     <size>M</size>
-    <type>humanoid (any), (star wars 5e)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any), (Star Wars 5e)</type>
+    <alignment>Any Alignment</alignment>
     <ac>11 (light battle armor)</ac>
     <hp>6 (1d8+1)</hp>
     <speed>walk 30 ft.</speed>
@@ -5035,7 +5035,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Tusken Brute</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>chaotic dark</alignment>
+    <alignment>Chaotic dark</alignment>
     <ac>13 (heavy combat suit)</ac>
     <hp>68 (8d8+32)</hp>
     <speed>walk 30 ft.</speed>
@@ -5074,7 +5074,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Tusken Cheiftain</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>chaotic dark</alignment>
+    <alignment>Chaotic dark</alignment>
     <ac>16 (durasteel armor)</ac>
     <hp>93 (11d8+44)</hp>
     <speed>walk 30 ft.</speed>
@@ -5124,7 +5124,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Tusken Raider</name>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>chaotic dark</alignment>
+    <alignment>Chaotic dark</alignment>
     <ac>12 (combat suit)</ac>
     <hp>15 (2d8+6)</hp>
     <speed>walk 30 ft.</speed>
@@ -5164,7 +5164,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Twi'lek Thug (Star Wars 5e)</name>
     <size>M</size>
     <type>humanoid (twi'lek)</type>
-    <alignment>lawful evil</alignment>
+    <alignment>Lawful Evil</alignment>
     <ac>12 (heavy combat suit)</ac>
     <hp>11 (2d8+2)</hp>
     <speed>walk 30 ft.</speed>
@@ -5215,7 +5215,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <cha>7</cha>
     <skill>Perception +4</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable>Ion</vulnerable>
     <resist/>
@@ -5291,7 +5291,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <wis>8</wis>
     <cha>3</cha>
     <passive>9</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable/>
     <resist/>
@@ -5315,7 +5315,7 @@ Source:	Star Wars 5e Monster Manual</description>
     <name>Class Two Droid Companion (Star Wars 5e)</name>
     <size>S</size>
     <type>droid</type>
-    <alignment>Any</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>6 (1d8)</hp>
     <speed>walk 25</speed>
@@ -5366,7 +5366,7 @@ Source:	Star Wars 5e v0.9.1 (Homebrew)</description>
     <name>Class Three Droid Companion (Star Wars 5e)</name>
     <size>M</size>
     <type>droid</type>
-    <alignment>Any</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>8 (1d8)</hp>
     <speed>walk 25</speed>
@@ -5417,7 +5417,7 @@ Source:	Star Wars 5e v0.9.1 (Homebrew)</description>
     <name>Class Four Droid Companion (Star Wars 5e)</name>
     <size>M</size>
     <type>droid</type>
-    <alignment>Any</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>8 (1d8)</hp>
     <speed>walk 30</speed>

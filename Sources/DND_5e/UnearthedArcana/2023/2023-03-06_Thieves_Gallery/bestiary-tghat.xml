@@ -4,8 +4,8 @@
     <name>Doric</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (druid)</type>
-    <alignment>neutral good</alignment>
+    <type>humanoid (Druid)</type>
+    <alignment>Neutral Good</alignment>
     <ac>14 (leather armor)</ac>
     <hp>104 (16d8+32)</hp>
     <speed>walk 30 ft.</speed>
@@ -74,8 +74,8 @@ Source:	Thieves' Gallery: Honor Among Thieves</description>
     <name>Edgin Darvis</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (bard)</type>
-    <alignment>chaotic good</alignment>
+    <type>humanoid (Bard)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>14 (leather armor)</ac>
     <hp>110 (17d8+34)</hp>
     <speed>walk 30 ft.</speed>
@@ -142,8 +142,8 @@ Source:	Thieves' Gallery: Honor Among Thieves</description>
     <name>Forge Fitzwilliam</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (rogue)</type>
-    <alignment>neutral evil</alignment>
+    <type>humanoid (Rogue)</type>
+    <alignment>Neutral Evil</alignment>
     <ac>17 (Disarming Charm)</ac>
     <hp>110 (20d8+20)</hp>
     <speed>walk 30 ft.</speed>
@@ -212,8 +212,8 @@ Source:	Thieves' Gallery: Honor Among Thieves</description>
     <name>Holga Kilgore</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (barbarian)</type>
-    <alignment>chaotic good</alignment>
+    <type>humanoid (Barbarian)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>15 (Unarmored Defense)</ac>
     <hp>120 (16d8+48)</hp>
     <speed>walk 40 ft.</speed>
@@ -278,8 +278,8 @@ Source:	Thieves' Gallery: Honor Among Thieves</description>
     <name>Simon Aumar</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (sorcerer)</type>
-    <alignment>chaotic good</alignment>
+    <type>humanoid (Sorcerer)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>99 (18d8+18)</hp>
     <speed>walk 30 ft.</speed>
@@ -355,8 +355,8 @@ Source:	Thieves' Gallery: Honor Among Thieves</description>
     <name>Sofina</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (wizard)</type>
-    <alignment>neutral evil</alignment>
+    <type>humanoid (Wizard)</type>
+    <alignment>Neutral Evil</alignment>
     <ac>14 (magic robe; 17 with mage armor)</ac>
     <hp>161 (19d8+76)</hp>
     <speed>walk 30 ft.</speed>
@@ -423,8 +423,8 @@ Source:	Thieves' Gallery: Honor Among Thieves</description>
     <name>Xenk Yendar</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (paladin)</type>
-    <alignment>lawful good</alignment>
+    <type>humanoid (Paladin)</type>
+    <alignment>Lawful Good</alignment>
     <ac>15 (half plate armor)</ac>
     <hp>157 (21d8+63)</hp>
     <speed>walk 30 ft.</speed>

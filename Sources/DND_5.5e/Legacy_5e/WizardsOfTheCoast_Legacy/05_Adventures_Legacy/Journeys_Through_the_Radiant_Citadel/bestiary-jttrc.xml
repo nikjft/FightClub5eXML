@@ -3,8 +3,8 @@
   <monster>
     <name>Afsoun Ghorbani</name>
     <size>M</size>
-    <type>humanoid (elf)</type>
-    <alignment>chaotic good</alignment>
+    <type>humanoid (Elf)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>99 (18d8+18)</hp>
     <speed>walk 30 ft.</speed>
@@ -66,8 +66,8 @@
   <monster>
     <name>Amanisha Manivarshi</name>
     <size>M</size>
-    <type>humanoid (human)</type>
-    <alignment>neutral good</alignment>
+    <type>humanoid (Human)</type>
+    <alignment>Neutral Good</alignment>
     <ac>12</ac>
     <hp>27 (6d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -120,8 +120,8 @@
   <monster>
     <name>Ameyali</name>
     <size>M</size>
-    <type>humanoid (human)</type>
-    <alignment>neutral good</alignment>
+    <type>humanoid (Human)</type>
+    <alignment>Neutral Good</alignment>
     <ac>13 (chain shirt)</ac>
     <hp>27 (5d8+5)</hp>
     <speed>walk 30 ft.</speed>
@@ -174,8 +174,8 @@
     <ancestry>Anarchist</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13 (chain shirt)</ac>
     <hp>27 (5d8+5)</hp>
     <speed>walk 30 ft.</speed>
@@ -228,8 +228,8 @@
     <ancestry>Assassin</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>any non-good alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Non-Good Alignment</alignment>
     <ac>15 (studded leather armor)</ac>
     <hp>78 (12d8+24)</hp>
     <speed>walk 30 ft.</speed>
@@ -289,8 +289,8 @@
     <ancestry>Mage</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>40 (9d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -341,8 +341,8 @@
     <ancestry>Veteran</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>17 (splint armor)</ac>
     <hp>58 (9d8+18)</hp>
     <speed>walk 30 ft.</speed>
@@ -485,7 +485,7 @@
     <name>Atiba-Pa</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Lawful Good</alignment>
     <ac>13 (chain shirt)</ac>
     <hp>27 (5d8+5)</hp>
@@ -538,8 +538,8 @@
     <sortname>Aunt, Dellie</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -688,8 +688,8 @@
     <name>Azra Nir</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>10</ac>
     <hp>9 (2d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -734,7 +734,7 @@
     <name>Bakunawa</name>
     <size>G</size>
     <type>dragon</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>15 (natural armor)</ac>
     <hp>150 (12d20+24)</hp>
     <speed>walk 20 ft., fly 60 ft., swim 60 ft.</speed>
@@ -807,7 +807,7 @@
     <ancestry>Brother</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (merfolk)</type>
+    <type>humanoid (Merfolk)</type>
     <alignment>Chaotic Neutral</alignment>
     <ac>11</ac>
     <hp>11 (2d8+2)</hp>
@@ -897,8 +897,8 @@
     <ancestry>Diva</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13 (leather armor)</ac>
     <hp>16 (3d8+3)</hp>
     <speed>walk 30 ft.</speed>
@@ -944,8 +944,8 @@
     <ancestry>Diva</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>any non-good alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Non-Good Alignment</alignment>
     <ac>15 (studded leather armor)</ac>
     <hp>78 (12d8+24)</hp>
     <speed>walk 30 ft.</speed>
@@ -998,7 +998,7 @@
     <name>Djeneba</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Chaotic Neutral</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>40 (9d8)</hp>
@@ -1048,8 +1048,8 @@
     <name>Dragon Hunter</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13 (studded leather armor)</ac>
     <hp>58 (9d8+18)</hp>
     <speed>walk 30 ft.</speed>
@@ -1105,7 +1105,7 @@
     <alignment>Neutral</alignment>
     <ac>12</ac>
     <hp>120 (16d8+48)</hp>
-    <speed>walk 30 ft.(40 ft. in tiger form)</speed>
+    <speed>walk 30 ft. (40 ft. in tiger form)</speed>
     <str>17</str>
     <dex>15</dex>
     <con>16</con>
@@ -1170,8 +1170,8 @@
     <sortname>Xungoon, Gammon</sortname>
     <npc>YES</npc>
     <size>S</size>
-    <type>humanoid (kobold)</type>
-    <alignment>chaotic good</alignment>
+    <type>humanoid (Kobold)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -1215,10 +1215,10 @@
     <name>Haint</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>12</ac>
     <hp>75 (10d8+30)</hp>
-    <speed>walk 30 ft., fly 30 ft. (hover), canHover true ft.</speed>
+    <speed>walk 30 ft., fly 30 ft. (hover)</speed>
     <str>7</str>
     <dex>15</dex>
     <con>17</con>
@@ -1329,8 +1329,8 @@
     <name>Jijibisha Manivarshi</name>
     <sortname>Manivarshi, Jijibisha</sortname>
     <size>M</size>
-    <type>fiend (yugoloth)</type>
-    <alignment>neutral evil</alignment>
+    <type>fiend (Yugoloth)</type>
+    <alignment>Neutral Evil</alignment>
     <ac>19 (natural armor)</ac>
     <hp>153 (18d8+72)</hp>
     <speed>walk 30 ft., fly 60 ft.</speed>
@@ -1396,8 +1396,8 @@
     <sortname>Mabarin, Kala</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
-    <alignment>neutral evil</alignment>
+    <type>humanoid (Human)</type>
+    <alignment>Neutral Evil</alignment>
     <ac>11 (16 with barkskin)</ac>
     <hp>27 (5d8+5)</hp>
     <speed>walk 30 ft.</speed>
@@ -1446,7 +1446,7 @@
     <sortname>Aroon, Kasem</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Chaotic Neutral</alignment>
     <ac>15 (breastplate)</ac>
     <hp>9 (2d8)</hp>
@@ -1488,8 +1488,8 @@
     <sortname>Kamal, Kedjou</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
-    <alignment>neutral evil</alignment>
+    <type>humanoid (Human)</type>
+    <alignment>Neutral Evil</alignment>
     <ac>13 (chain shirt)</ac>
     <hp>27 (5d8+5)</hp>
     <speed>walk 30 ft.</speed>
@@ -1540,7 +1540,7 @@
     <name>Kianna</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Chaotic Neutral</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
@@ -1624,8 +1624,8 @@
     <sortname>Ahn-Jun, Kun</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
-    <alignment>neutral good</alignment>
+    <type>humanoid (Human)</type>
+    <alignment>Neutral Good</alignment>
     <ac>15 (breastplate)</ac>
     <hp>9 (2d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -1666,7 +1666,7 @@
     <sortname>Xungoon, Kusa</sortname>
     <npc>YES</npc>
     <size>S</size>
-    <type>humanoid (kobold)</type>
+    <type>humanoid (Kobold)</type>
     <alignment>Lawful Good</alignment>
     <ac>15 (breastplate)</ac>
     <hp>9 (2d8)</hp>
@@ -1715,8 +1715,8 @@
     <name>Lady Dre</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
-    <alignment>chaotic good</alignment>
+    <type>humanoid (Human)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>13 (leather armor)</ac>
     <hp>16 (3d8+3)</hp>
     <speed>walk 30 ft.</speed>
@@ -1766,8 +1766,8 @@
     <sortname>Ghorbani, Laleh</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (elf)</type>
-    <alignment>neutral good</alignment>
+    <type>humanoid (Elf)</type>
+    <alignment>Neutral Good</alignment>
     <ac>13 (leather armor)</ac>
     <hp>16 (3d8+3)</hp>
     <speed>walk 30 ft.</speed>
@@ -1821,7 +1821,7 @@
     <sortname>Tyenmo, Lamai</sortname>
     <npc>YES</npc>
     <size>S</size>
-    <type>humanoid (gnome)</type>
+    <type>humanoid (Gnome)</type>
     <alignment>Lawful Good</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
@@ -1864,7 +1864,7 @@
     <ancestry>Zhong Yin</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Lawful Neutral</alignment>
     <ac>12</ac>
     <hp>27 (6d8)</hp>
@@ -1919,7 +1919,7 @@
     <name>Lungtian</name>
     <size>M</size>
     <type>fey</type>
-    <alignment>chaotic good</alignment>
+    <alignment>Chaotic Good</alignment>
     <ac>11 (16 with barkskin)</ac>
     <hp>22 (5d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -1983,7 +1983,7 @@
     <name>Madam Kulp</name>
     <npc>YES</npc>
     <size>S</size>
-    <type>humanoid (gnome)</type>
+    <type>humanoid (Gnome)</type>
     <alignment>Neutral</alignment>
     <ac>15 (breastplate)</ac>
     <hp>9 (2d8)</hp>
@@ -2030,8 +2030,8 @@
     <ancestry>Nargis Ruba</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (orc)</type>
-    <alignment>neutral evil</alignment>
+    <type>humanoid (Orc)</type>
+    <alignment>Neutral Evil</alignment>
     <ac>15 (breastplate)</ac>
     <hp>9 (2d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -2174,7 +2174,7 @@
     <sortname>chil-liren, Nightsea</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (merfolk)</type>
+    <type>humanoid (Merfolk)</type>
     <alignment>Neutral</alignment>
     <ac>11</ac>
     <hp>11 (2d8+2)</hp>
@@ -2216,8 +2216,8 @@
     <name>Nimuel</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
-    <alignment>neutral good</alignment>
+    <type>humanoid (Human)</type>
+    <alignment>Neutral Good</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>40 (9d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -2266,8 +2266,8 @@
     <name>Ollin</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (tiefling)</type>
-    <alignment>chaotic good</alignment>
+    <type>humanoid (Tiefling)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>13 (chain shirt)</ac>
     <hp>27 (5d8+5)</hp>
     <speed>walk 30 ft.</speed>
@@ -2318,8 +2318,8 @@
     <name>Paloma</name>
     <npc>YES</npc>
     <size>S</size>
-    <type>humanoid (gnome)</type>
-    <alignment>chaotic good</alignment>
+    <type>humanoid (Gnome)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>15 (studded leather armor)</ac>
     <hp>78 (12d8+24)</hp>
     <speed>walk 25 ft.</speed>
@@ -2381,8 +2381,8 @@
     <name>Paolo Maykapal</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>13 (studded leather armor)</ac>
     <hp>58 (9d8+18)</hp>
     <speed>walk 30 ft.</speed>
@@ -2433,7 +2433,7 @@
     <name>Pari</name>
     <size>M</size>
     <type>celestial</type>
-    <alignment>typically lawful good</alignment>
+    <alignment>Typically Lawful Good</alignment>
     <ac>16 (breastplate)</ac>
     <hp>180 (19d8+95)</hp>
     <speed>walk 30 ft., fly 90 ft.</speed>
@@ -2494,8 +2494,8 @@
     <name>Prince Kirina</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>11</ac>
     <hp>58 (9d8+18)</hp>
     <speed>walk 30 ft.</speed>
@@ -2540,8 +2540,8 @@
     <name>Prince Simbon</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>11</ac>
     <hp>58 (9d8+18)</hp>
     <speed>walk 30 ft.</speed>
@@ -2586,7 +2586,7 @@
     <name>Riverine</name>
     <size>L</size>
     <type>fey</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>14</ac>
     <hp>204 (24d10+72)</hp>
     <speed>walk 30 ft., swim 60 ft.</speed>
@@ -2701,7 +2701,7 @@
     <sortname>Arah, Samira</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (elf)</type>
+    <type>humanoid (Elf)</type>
     <alignment>Neutral</alignment>
     <ac>12</ac>
     <hp>27 (6d8)</hp>
@@ -2760,8 +2760,8 @@
     <name>Sensa Prince</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (any race)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Any Race)</type>
+    <alignment>Any Alignment</alignment>
     <ac>11</ac>
     <hp>58 (9d8+18)</hp>
     <speed>walk 30 ft.</speed>
@@ -2801,8 +2801,8 @@
   <monster>
     <name>Serapio</name>
     <size>M</size>
-    <type>fiend (demon)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>13</ac>
     <hp>78 (12d8+24)</hp>
     <speed>walk 30 ft., fly 30 ft.</speed>
@@ -2857,7 +2857,7 @@ While  poisoned in this way, the creature can't regain hit points. At the end of
     <name>Sholeh</name>
     <size>G</size>
     <type>dragon</type>
-    <alignment>neutral good</alignment>
+    <alignment>Neutral Good</alignment>
     <ac>20 (natural armor)</ac>
     <hp>297 (17d20+119)</hp>
     <speed>walk 40 ft., fly 80 ft., burrow 40 ft.</speed>
@@ -2946,7 +2946,7 @@ Sleep Breath. Sholeh exhales sleep gas in a 90-foot cone. Each creature in that 
     <name>Soul Shaker</name>
     <size>L</size>
     <type>undead</type>
-    <alignment>typically chaotic evil</alignment>
+    <alignment>Typically Chaotic Evil</alignment>
     <ac>13 (natural armor)</ac>
     <hp>76 (8d10+32)</hp>
     <speed>walk 20 ft.</speed>
@@ -2998,8 +2998,8 @@ Sleep Breath. Sholeh exhales sleep gas in a 90-foot cone. Each creature in that 
   <monster>
     <name>Tlacatecolo</name>
     <size>M</size>
-    <type>fiend (demon)</type>
-    <alignment>typically neutral evil</alignment>
+    <type>fiend (Demon)</type>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>13</ac>
     <hp>78 (12d8+24)</hp>
     <speed>walk 30 ft., fly 30 ft.</speed>
@@ -3054,7 +3054,7 @@ While  poisoned in this way, the creature can't regain hit points. At the end of
     <name>Tlexolotl</name>
     <size>H</size>
     <type>elemental</type>
-    <alignment>typically neutral</alignment>
+    <alignment>Typically Neutral</alignment>
     <ac>15 (natural armor)</ac>
     <hp>104 (11d12+33)</hp>
     <speed>walk 40 ft.</speed>
@@ -3118,7 +3118,7 @@ A creature that touches the tlexolotl or hits it with a melee attack while withi
     <name>Tonalli</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
+    <type>humanoid (Dwarf)</type>
     <alignment>Lawful Neutral</alignment>
     <ac>13 (chain shirt)</ac>
     <hp>27 (5d8+5)</hp>
@@ -3175,7 +3175,7 @@ A creature that touches the tlexolotl or hits it with a melee attack while withi
     <sortname>Ward, Tungsten</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Lawful Good</alignment>
     <ac>10</ac>
     <hp>9 (2d8)</hp>
@@ -3222,7 +3222,7 @@ A creature that touches the tlexolotl or hits it with a melee attack while withi
     <sortname>Baten, Uzoma</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
+    <type>humanoid (Dwarf)</type>
     <alignment>Lawful Good</alignment>
     <ac>16 (chain shirt, shield)</ac>
     <hp>11 (2d8+2)</hp>
@@ -3265,8 +3265,8 @@ A creature that touches the tlexolotl or hits it with a melee attack while withi
     <sortname>Aroon, Vi</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
-    <alignment>chaotic good</alignment>
+    <type>humanoid (Human)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>15 (breastplate)</ac>
     <hp>9 (2d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -3308,7 +3308,7 @@ A creature that touches the tlexolotl or hits it with a melee attack while withi
     <ancestry>Feng Ying</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Lawful Neutral</alignment>
     <ac>12 (15 with mage armor)</ac>
     <hp>99 (18d8+18)</hp>
@@ -3368,7 +3368,7 @@ A creature that touches the tlexolotl or hits it with a melee attack while withi
     <name>Whistler</name>
     <size>L</size>
     <type>aberration</type>
-    <alignment>typically neutral evil</alignment>
+    <alignment>Typically Neutral Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>180 (24d10+48)</hp>
     <speed>walk 40 ft.</speed>
@@ -3427,7 +3427,7 @@ A creature that touches the tlexolotl or hits it with a melee attack while withi
     <ancestry>Jade Emperor</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dwarf)</type>
+    <type>humanoid (Dwarf)</type>
     <alignment>Lawful Neutral</alignment>
     <ac>15 (breastplate)</ac>
     <hp>9 (2d8)</hp>
@@ -3472,7 +3472,7 @@ A creature that touches the tlexolotl or hits it with a melee attack while withi
     <name>Wynling</name>
     <size>T</size>
     <type>fey</type>
-    <alignment>typically chaotic neutral</alignment>
+    <alignment>Typically Chaotic Neutral</alignment>
     <ac>15</ac>
     <hp>21 (6d4+6)</hp>
     <speed>walk 30 ft., fly 40 ft.</speed>
@@ -3562,8 +3562,8 @@ A creature that touches the tlexolotl or hits it with a melee attack while withi
     <name>Yarana</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
-    <alignment>neutral good</alignment>
+    <type>humanoid (Human)</type>
+    <alignment>Neutral Good</alignment>
     <ac>13 (leather armor)</ac>
     <hp>16 (3d8+3)</hp>
     <speed>walk 30 ft.</speed>
@@ -3612,7 +3612,7 @@ A creature that touches the tlexolotl or hits it with a melee attack while withi
     <name>Young-Gi</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dragonborn)</type>
+    <type>humanoid (Dragonborn)</type>
     <alignment>Neutral</alignment>
     <ac>15 (breastplate)</ac>
     <hp>9 (2d8)</hp>
@@ -3653,7 +3653,7 @@ A creature that touches the tlexolotl or hits it with a melee attack while withi
     <name>Zisatta</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (merfolk)</type>
+    <type>humanoid (Merfolk)</type>
     <alignment>Lawful Neutral</alignment>
     <ac>11</ac>
     <hp>11 (2d8+2)</hp>

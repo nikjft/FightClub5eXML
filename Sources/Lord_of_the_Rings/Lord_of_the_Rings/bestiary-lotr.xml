@@ -5,11 +5,11 @@
     <sortname>Southerner, Raider</sortname>
     <ancestry>Southerner</ancestry>
     <size>M</size>
-    <type>humanoid (evil man)</type>
+    <type>humanoid (Evil Man)</type>
     <alignment>Evil</alignment>
     <ac>14 (hide armor, shield)</ac>
     <hp>16 (3d8+3)</hp>
-    <speed>Walk 30  ft.</speed>
+    <speed>walk 30  ft.</speed>
     <str>14</str>
     <dex>11</dex>
     <con>12</con>
@@ -41,7 +41,7 @@
     </action>
     <action>
       <name>Spear</name>
-      <text>Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 5(1d6 + 2) piercing damage, or 6 (1d8 + 2) piercing damage if used with two hands to make a melee attack.</text>
+      <text>Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 5 (1d6 + 2) piercing damage, or 6 (1d8 + 2) piercing damage if used with two hands to make a melee attack.</text>
       <attack>Piercing Damage|+4|1d6+2</attack>
       <attack>Piercing Damage (Two-Handed)|+4|1d8+2</attack>
     </action>
@@ -63,11 +63,11 @@ Source:	The Lord of the Rings p. 149 (Third Party)</description>
     <sortname>Southerner, Champion</sortname>
     <ancestry>Southerner</ancestry>
     <size>M</size>
-    <type>humanoid (evil man)</type>
+    <type>humanoid (Evil Man)</type>
     <alignment>Evil</alignment>
     <ac>17 (scale armor, shield)</ac>
     <hp>58 (9d8+18)</hp>
-    <speed>Walk 30  ft.</speed>
+    <speed>walk 30  ft.</speed>
     <str>16</str>
     <dex>13</dex>
     <con>14</con>
@@ -125,11 +125,11 @@ Source:	The Lord of the Rings p. 149 (Third Party)</description>
     <sortname>Ruffian, Footpad</sortname>
     <ancestry>Ruffian</ancestry>
     <size>M</size>
-    <type>humanoid (evil man)</type>
+    <type>humanoid (Evil Man)</type>
     <alignment>Evil</alignment>
     <ac>11 (leather shirt)</ac>
     <hp>11 (2d8+2)</hp>
-    <speed>Walk 30  ft.</speed>
+    <speed>walk 30  ft.</speed>
     <str>13</str>
     <dex>11</dex>
     <con>12</con>
@@ -180,11 +180,11 @@ Source:	The Lord of the Rings p. 149 (Third Party)</description>
     <sortname>Ruffian, Leader</sortname>
     <ancestry>Ruffian</ancestry>
     <size>M</size>
-    <type>humanoid (evil man)</type>
+    <type>humanoid (Evil Man)</type>
     <alignment>Evil</alignment>
     <ac>11 (leather shirt)</ac>
     <hp>32 (5d8+10)</hp>
-    <speed>Walk 30  ft.</speed>
+    <speed>walk 30  ft.</speed>
     <str>15</str>
     <dex>11</dex>
     <con>14</con>
@@ -245,11 +245,11 @@ Source:	The Lord of the Rings p. 150 (Third Party)</description>
     <sortname>Ruffian, Highway Robber</sortname>
     <ancestry>Ruffian</ancestry>
     <size>M</size>
-    <type>humanoid (evil man)</type>
+    <type>humanoid (Evil Man)</type>
     <alignment>Evil</alignment>
     <ac>14 (leather shirt)</ac>
     <hp>22 (4d8+4)</hp>
-    <speed>Walk 30  ft.</speed>
+    <speed>walk 30  ft.</speed>
     <str>15</str>
     <dex>11</dex>
     <con>14</con>
@@ -310,11 +310,11 @@ Source:	The Lord of the Rings p. 150 (Third Party)</description>
     <sortname>Great Orc, Chief</sortname>
     <ancestry>Great Orc</ancestry>
     <size>M</size>
-    <type>humanoid (orc)</type>
+    <type>humanoid (Orc)</type>
     <alignment>Evil</alignment>
     <ac>18 (heavy orc-mail, shield)</ac>
     <hp>85 (10d8+40)</hp>
-    <speed>Walk 30  ft.</speed>
+    <speed>walk 30  ft.</speed>
     <str>15</str>
     <dex>11</dex>
     <con>14</con>
@@ -403,11 +403,11 @@ Source:	The Lord of the Rings p. 151 (Third Party)</description>
     <sortname>Great Orc, Bodyguard</sortname>
     <ancestry>Great Orc</ancestry>
     <size>M</size>
-    <type>humanoid (orc)</type>
+    <type>humanoid (Orc)</type>
     <alignment>Evil</alignment>
     <ac>18 (heavy orc-mail, shield)</ac>
     <hp>60 (8d8+24)</hp>
-    <speed>Walk 30  ft.</speed>
+    <speed>walk 30  ft.</speed>
     <str>16</str>
     <dex>12</dex>
     <con>16</con>
@@ -483,11 +483,11 @@ Source:	The Lord of the Rings p. 152 (Third Party)</description>
     <sortname>Goblin, Archer</sortname>
     <ancestry>Goblin</ancestry>
     <size>S</size>
-    <type>humanoid (orc)</type>
+    <type>humanoid (Orc)</type>
     <alignment>Evil</alignment>
     <ac>13 (orc-leather)</ac>
     <hp>9 (2d6+2)</hp>
-    <speed>Walk 30  ft.</speed>
+    <speed>walk 30  ft.</speed>
     <str>11</str>
     <dex>14</dex>
     <con>12</con>
@@ -555,11 +555,11 @@ Source:	The Lord of the Rings p. 152 (Third Party)</description>
     <sortname>Orc, Chieftain</sortname>
     <ancestry>Orc</ancestry>
     <size>M</size>
-    <type>humanoid (orc)</type>
+    <type>humanoid (Orc)</type>
     <alignment>Evil</alignment>
     <ac>17 (orc-mail, shield)</ac>
     <hp>39 (6d8+12)</hp>
-    <speed>Walk 30  ft.</speed>
+    <speed>walk 30  ft.</speed>
     <str>16</str>
     <dex>14</dex>
     <con>14</con>
@@ -642,11 +642,11 @@ Source:	The Lord of the Rings p. 153 (Third Party)</description>
     <sortname>Orc, Guard</sortname>
     <ancestry>Orc</ancestry>
     <size>M</size>
-    <type>humanoid (orc)</type>
+    <type>humanoid (Orc)</type>
     <alignment>Evil</alignment>
     <ac>16 (orc-mail, shield)</ac>
     <hp>26 (4d8+8)</hp>
-    <speed>Walk 30  ft.</speed>
+    <speed>walk 30  ft.</speed>
     <str>16</str>
     <dex>14</dex>
     <con>14</con>
@@ -715,11 +715,11 @@ Source:	The Lord of the Rings p. 154 (Third Party)</description>
     <sortname>Orc, Soldier</sortname>
     <ancestry>Orc</ancestry>
     <size>M</size>
-    <type>humanoid (orc)</type>
+    <type>humanoid (Orc)</type>
     <alignment>Evil</alignment>
     <ac>15 (orc-leather, shield)</ac>
     <hp>11 (2d8+2)</hp>
-    <speed>Walk 30  ft.</speed>
+    <speed>walk 30  ft.</speed>
     <str>13</str>
     <dex>14</dex>
     <con>12</con>
@@ -787,7 +787,7 @@ Source:	The Lord of the Rings p. 154 (Third Party)</description>
     <alignment>Evil</alignment>
     <ac>14 (natural armor)</ac>
     <hp>105 (10d10+50)</hp>
-    <speed>Walk 40  ft.</speed>
+    <speed>walk 40  ft.</speed>
     <str>21</str>
     <dex>8</dex>
     <con>20</con>
@@ -853,7 +853,7 @@ Source:	The Lord of the Rings p. 155 (Third Party)</description>
     <alignment>Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>34 (4d10+12)</hp>
-    <speed>Walk 40  ft.</speed>
+    <speed>walk 40  ft.</speed>
     <str>17</str>
     <dex>10</dex>
     <con>16</con>
@@ -923,7 +923,7 @@ Source:	The Lord of the Rings p. 156 (Third Party)</description>
     <alignment>Evil</alignment>
     <ac>14 (natural armor)</ac>
     <hp>57 (6d10+24)</hp>
-    <speed>Walk 40  ft.</speed>
+    <speed>walk 40  ft.</speed>
     <str>19</str>
     <dex>8</dex>
     <con>18</con>
@@ -990,7 +990,7 @@ Source:	The Lord of the Rings p. 156 (Third Party)</description>
     <alignment>Evil</alignment>
     <ac>14 (natural armor)</ac>
     <hp>76 (6d10+24)</hp>
-    <speed>Walk 40  ft.</speed>
+    <speed>walk 40  ft.</speed>
     <str>20</str>
     <dex>8</dex>
     <con>18</con>
@@ -1062,7 +1062,7 @@ Source:	The Lord of the Rings p. 157 (Third Party)</description>
     <alignment>Evil</alignment>
     <ac>15 (ring-mail)</ac>
     <hp>45 (6d8+18)</hp>
-    <speed>Walk 30  ft.</speed>
+    <speed>walk 30  ft.</speed>
     <str>15</str>
     <dex>10</dex>
     <con>16</con>
@@ -1200,7 +1200,7 @@ Source:	The Lord of the Rings p. 159 (Third Party)</description>
     <alignment>Evil</alignment>
     <ac>12</ac>
     <hp>22 (4d8+4)</hp>
-    <speed>Walk 30  ft.</speed>
+    <speed>walk 30  ft.</speed>
     <str>13</str>
     <dex>15</dex>
     <con>12</con>
@@ -1256,7 +1256,7 @@ Source:	The Lord of the Rings p. 160 (Third Party)</description>
     <alignment>Neutral</alignment>
     <ac>13 (natural armor)</ac>
     <hp>16 (3d8+3)</hp>
-    <speed>Walk 50  ft.</speed>
+    <speed>walk 50  ft.</speed>
     <str>14</str>
     <dex>14</dex>
     <con>12</con>
@@ -1312,7 +1312,7 @@ Source:	The Lord of the Rings p. 162 (Third Party)</description>
     <alignment>Neutral</alignment>
     <ac>14 (natural armor)</ac>
     <hp>37 (5d10+10)</hp>
-    <speed>Walk 50  ft.</speed>
+    <speed>walk 50  ft.</speed>
     <str>16</str>
     <dex>14</dex>
     <con>14</con>
@@ -1368,7 +1368,7 @@ Source:	The Lord of the Rings p. 163 (Third Party)</description>
     <alignment>Neutral</alignment>
     <ac>15 (natural armor)</ac>
     <hp>52 (7d10+14)</hp>
-    <speed>Walk 50  ft.</speed>
+    <speed>walk 50  ft.</speed>
     <str>18</str>
     <dex>15</dex>
     <con>15</con>
@@ -1424,11 +1424,11 @@ Source:	The Lord of the Rings p. 164 (Third Party)</description>
     <name>Arin and Beinion</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (dúnadan)</type>
+    <type>humanoid (Dúnadan)</type>
     <alignment>Neutral</alignment>
     <ac>14 (leather corslet)</ac>
     <hp>52 (8d8+16)</hp>
-    <speed>Walk 35  ft.</speed>
+    <speed>walk 35  ft.</speed>
     <str>16</str>
     <dex>14</dex>
     <con>14</con>
@@ -1492,11 +1492,11 @@ Source:	The Lord of the Rings p. 182 (Third Party)</description>
     <sortname>Talltree, Fitch</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (man of bree)</type>
+    <type>humanoid (Man of Bree)</type>
     <alignment>Neutral</alignment>
     <ac>14 (hide armor)</ac>
     <hp>19 (3d8+6)</hp>
-    <speed>Walk 30  ft.</speed>
+    <speed>walk 30  ft.</speed>
     <str>12</str>
     <dex>14</dex>
     <con>14</con>
@@ -1551,7 +1551,7 @@ Source:	The Lord of the Rings p. 190 (Third Party)</description>
     <alignment>Evil</alignment>
     <ac>17 (mail hauberk)</ac>
     <hp>68 (8d8+32)</hp>
-    <speed>Walk 30  ft.</speed>
+    <speed>walk 30  ft.</speed>
     <str>17</str>
     <dex>10</dex>
     <con>18</con>
@@ -1618,11 +1618,11 @@ Source:	The Lord of the Rings p. 197 (Third Party)</description>
     <name>Búrzgul</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (orc)</type>
+    <type>humanoid (Orc)</type>
     <alignment>Evil</alignment>
     <ac>17 (orc-mail, shield)</ac>
     <hp>52 (8d8+16)</hp>
-    <speed>Walk 30  ft.</speed>
+    <speed>walk 30  ft.</speed>
     <str>16</str>
     <dex>14</dex>
     <con>14</con>

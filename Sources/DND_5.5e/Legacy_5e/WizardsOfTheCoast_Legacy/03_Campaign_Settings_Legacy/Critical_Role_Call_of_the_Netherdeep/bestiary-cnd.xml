@@ -72,8 +72,8 @@
     <ancestry>Orc</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (orc)</type>
-    <alignment>chaotic good</alignment>
+    <type>humanoid (Orc)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>13 (hide armor)</ac>
     <hp>15 (2d8+6)</hp>
     <speed>walk 30 ft.</speed>
@@ -256,7 +256,7 @@ Source:	Critical Role: Call of the Netherdeep p. 195</description>
     <name>Alyxian the Absolved</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Lawful Good</alignment>
     <ac>15 (leather armor, shield)</ac>
     <hp>161 (19d8+76)</hp>
@@ -435,7 +435,7 @@ Source:	Critical Role: Call of the Netherdeep p. 179</description>
     <name>Alyxian the Dispossessed</name>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Lawful Evil</alignment>
     <ac>15 (leather armor, shield)</ac>
     <hp>153 (18d8+72)</hp>
@@ -670,7 +670,7 @@ Source:	Critical Role: Call of the Netherdeep p. 160</description>
     <ancestry>Giant Vulture, Animated Object</ancestry>
     <size>L</size>
     <type>construct</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>10</ac>
     <hp>22 (3d10+6)</hp>
     <speed>walk 10 ft., fly 60 ft.</speed>
@@ -847,7 +847,7 @@ Source:	Critical Role: Call of the Netherdeep p. 115</description>
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid (ranger, water genasi)</type>
-    <alignment>chaotic good</alignment>
+    <alignment>Chaotic Good</alignment>
     <ac>14 (studded leather)</ac>
     <hp>65 (10d8+20)</hp>
     <speed>walk 30 ft., swim 30 ft.</speed>
@@ -912,7 +912,7 @@ Source:	Critical Role: Call of the Netherdeep p. 188</description>
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid (ranger, water genasi)</type>
-    <alignment>chaotic good</alignment>
+    <alignment>Chaotic Good</alignment>
     <ac>15 (studded leather)</ac>
     <hp>97 (15d8+30)</hp>
     <speed>walk 30 ft., swim 30 ft.</speed>
@@ -981,7 +981,7 @@ Source:	Critical Role: Call of the Netherdeep p. 190</description>
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid (ranger, water genasi)</type>
-    <alignment>chaotic good</alignment>
+    <alignment>Chaotic Good</alignment>
     <ac>17 (studded leather)</ac>
     <hp>150 (20d8+60)</hp>
     <speed>walk 30 ft., swim 30 ft.</speed>
@@ -1057,7 +1057,7 @@ Source:	Critical Role: Call of the Netherdeep p. 192</description>
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid (elf, drow)</type>
-    <alignment>neutral good</alignment>
+    <alignment>Neutral Good</alignment>
     <ac>13 (chain shirt)</ac>
     <hp>27 (5d8+5)</hp>
     <speed>walk 30 ft.</speed>
@@ -1124,7 +1124,7 @@ Source:	Critical Role: Call of the Netherdeep p. 28</description>
     <save/>
     <skill/>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>3</cr>
     <vulnerable/>
     <resist/>
@@ -1169,7 +1169,7 @@ Source:	Critical Role: Call of the Netherdeep p. 203</description>
     <npc>YES</npc>
     <size>M</size>
     <type>undead</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>11</ac>
     <hp>45 (10d8)</hp>
     <speed>walk 0 ft., fly 40 ft. (hover)</speed>
@@ -1245,7 +1245,7 @@ Source:	Critical Role: Call of the Netherdeep p. 150</description>
     <save/>
     <skill>Perception +4</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>9</cr>
     <vulnerable/>
     <resist/>
@@ -1284,7 +1284,7 @@ Source:	Critical Role: Call of the Netherdeep p. 196</description>
     <ancestry>Succubus</ancestry>
     <size>M</size>
     <type>fiend</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>15 (natural armor)</ac>
     <hp>66 (12d8+12)</hp>
     <speed>walk 30 ft., fly 60 ft.</speed>
@@ -1352,7 +1352,7 @@ Source:	Critical Role: Call of the Netherdeep p. 68</description>
     <save>Str +10, Wis +3</save>
     <skill/>
     <passive>9</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>11</cr>
     <vulnerable/>
     <resist/>
@@ -1666,7 +1666,7 @@ Source:	Critical Role: Call of the Netherdeep p. 193</description>
     <sortname>Orc, Fiendish</sortname>
     <ancestry>Orc</ancestry>
     <size>M</size>
-    <type>fiend (orc)</type>
+    <type>fiend (Orc)</type>
     <alignment>Chaotic Evil</alignment>
     <ac>13 (hide armor)</ac>
     <hp>15 (2d8+6)</hp>
@@ -1713,8 +1713,8 @@ Source:	Critical Role: Call of the Netherdeep p. 193</description>
     <ancestry>Priest</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (firbolg)</type>
-    <alignment>neutral good</alignment>
+    <type>humanoid (Firbolg)</type>
+    <alignment>Neutral Good</alignment>
     <ac>13 (chain shirt)</ac>
     <hp>27 (5d8+5)</hp>
     <speed>walk 30 ft.</speed>
@@ -1782,7 +1782,7 @@ Source:	Critical Role: Call of the Netherdeep p. 58</description>
     <npc>YES</npc>
     <size>S</size>
     <type>humanoid (elf, sorcerer)</type>
-    <alignment>neutral evil</alignment>
+    <alignment>Neutral Evil</alignment>
     <ac>12</ac>
     <hp>91 (14d8+28)</hp>
     <speed>walk 30 ft.</speed>
@@ -2149,7 +2149,7 @@ Source:	Critical Role: Call of the Netherdeep p. 198</description>
     <npc>YES</npc>
     <size>S</size>
     <type>humanoid (goblin, wizard)</type>
-    <alignment>neutral good</alignment>
+    <alignment>Neutral Good</alignment>
     <ac>12</ac>
     <hp>82 (15d8+15)</hp>
     <speed>walk 30 ft.</speed>
@@ -2263,7 +2263,7 @@ Source:	Critical Role: Call of the Netherdeep p. 199</description>
     <ancestry>Scholarly Mastermind</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (wizard)</type>
+    <type>humanoid (Wizard)</type>
     <alignment>Lawful Good</alignment>
     <ac>12</ac>
     <hp>82 (15d8+15)</hp>
@@ -2327,7 +2327,7 @@ Source:	Critical Role: Call of the Netherdeep p. 126</description>
     <sortname>Wastewalker, Irvan</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Chaotic Neutral</alignment>
     <ac>13 (leather armor)</ac>
     <hp>66 (12d8+12)</hp>
@@ -2382,7 +2382,7 @@ Source:	Critical Role: Call of the Netherdeep p. 189</description>
     <sortname>Wastewalker, Irvan</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Chaotic Neutral</alignment>
     <ac>15 (studded leather)</ac>
     <hp>99 (18d8+18)</hp>
@@ -2437,7 +2437,7 @@ Source:	Critical Role: Call of the Netherdeep p. 191</description>
     <sortname>Wastewalker, Irvan</sortname>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (human)</type>
+    <type>humanoid (Human)</type>
     <alignment>Chaotic Neutral</alignment>
     <ac>17 (studded leather)</ac>
     <hp>123 (19d8+38)</hp>
@@ -2564,7 +2564,7 @@ Source:	Critical Role: Call of the Netherdeep p. 194</description>
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid (human, monk, wizard)</type>
-    <alignment>chaotic good</alignment>
+    <alignment>Chaotic Good</alignment>
     <ac>19 (unarmored defense)</ac>
     <hp>130 (20d8+40)</hp>
     <speed>walk 60 ft.</speed>
@@ -2625,7 +2625,7 @@ Source:	Critical Role: Call of the Netherdeep p. 116</description>
     <ancestry>Assassin</ancestry>
     <npc>YES</npc>
     <size>M</size>
-    <type>humanoid (tiefling)</type>
+    <type>humanoid (Tiefling)</type>
     <alignment>Lawful Neutral</alignment>
     <ac>15 (studded leather)</ac>
     <hp>78 (12d8+24)</hp>
@@ -2774,7 +2774,7 @@ Source:	Critical Role: Call of the Netherdeep p. 112</description>
     <save/>
     <skill>Perception +3, Stealth +10</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>6</cr>
     <vulnerable/>
     <resist/>
@@ -2819,7 +2819,7 @@ Source:	Critical Role: Call of the Netherdeep p. 200</description>
     <ancestry>Ogre</ancestry>
     <npc>YES</npc>
     <size>L</size>
-    <type>giant (ogre)</type>
+    <type>giant (Ogre)</type>
     <alignment>Lawful Neutral</alignment>
     <ac>13 (leather armor)</ac>
     <hp>85 (10d10+30)</hp>
@@ -2871,7 +2871,7 @@ Source:	Critical Role: Call of the Netherdeep p. 189</description>
     <ancestry>Ogre</ancestry>
     <npc>YES</npc>
     <size>L</size>
-    <type>giant (ogre)</type>
+    <type>giant (Ogre)</type>
     <alignment>Lawful Neutral</alignment>
     <ac>15 (chain shirt)</ac>
     <hp>114 (12d10+48)</hp>
@@ -2936,7 +2936,7 @@ Source:	Critical Role: Call of the Netherdeep p. 191</description>
     <ancestry>Ogre</ancestry>
     <npc>YES</npc>
     <size>L</size>
-    <type>giant (ogre)</type>
+    <type>giant (Ogre)</type>
     <alignment>Lawful Neutral</alignment>
     <ac>18 (plate armor)</ac>
     <hp>142 (15d10+60)</hp>
@@ -3005,7 +3005,7 @@ Source:	Critical Role: Call of the Netherdeep p. 194</description>
     <npc>YES</npc>
     <size>M</size>
     <type>undead</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>11</ac>
     <hp>45 (10d8)</hp>
     <speed>walk 0 ft., fly 40 ft. (hover)</speed>
@@ -3067,7 +3067,7 @@ Source:	Critical Role: Call of the Netherdeep p. 150</description>
     <name>Meri</name>
     <size>M</size>
     <type>undead</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>11</ac>
     <hp>45 (10d8)</hp>
     <speed>walk 0 ft., fly 40 ft. (hover)</speed>
@@ -3129,7 +3129,7 @@ Source:	Critical Role: Call of the Netherdeep p. 150</description>
     <ancestry>Monastic</ancestry>
     <size>S</size>
     <type>humanoid (monk, wizard)</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>19 (unarmored defense)</ac>
     <hp>130 (20d8+40)</hp>
     <speed>walk 60 ft.</speed>
@@ -3194,8 +3194,8 @@ Source:	Critical Role: Call of the Netherdeep p. 201</description>
     <sortname>Monastic, Infiltrator</sortname>
     <ancestry>Monastic</ancestry>
     <size>S</size>
-    <type>humanoid (monk)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Monk)</type>
+    <alignment>Any Alignment</alignment>
     <ac>18 (unarmored defense)</ac>
     <hp>112 (15d8+45)</hp>
     <speed>walk 50 ft.</speed>
@@ -3267,8 +3267,8 @@ Source:	Critical Role: Call of the Netherdeep p. 202</description>
     <sortname>Monastic, Operative</sortname>
     <ancestry>Monastic</ancestry>
     <size>S</size>
-    <type>humanoid (monk)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Monk)</type>
+    <alignment>Any Alignment</alignment>
     <ac>17 (unarmored defense)</ac>
     <hp>84 (13d8+26)</hp>
     <speed>walk 40 ft.</speed>
@@ -3344,7 +3344,7 @@ Source:	Critical Role: Call of the Netherdeep p. 202</description>
     <save/>
     <skill>Perception +3</skill>
     <passive>13</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>5</cr>
     <vulnerable/>
     <resist/>
@@ -3396,7 +3396,7 @@ Source:	Critical Role: Call of the Netherdeep p. 33</description>
     <save/>
     <skill/>
     <passive>11</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>1</cr>
     <vulnerable/>
     <resist/>
@@ -3423,8 +3423,8 @@ Source:	Critical Role: Call of the Netherdeep p. 203</description>
     <name>Occult Extollant</name>
     <sortname>Occult, Extollant</sortname>
     <size>S</size>
-    <type>humanoid (sorcerer)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Sorcerer)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>91 (14d8+28)</hp>
     <speed>walk 30 ft.</speed>
@@ -3483,8 +3483,8 @@ Source:	Critical Role: Call of the Netherdeep p. 204</description>
     <name>Occult Initiate</name>
     <sortname>Occult, Initiate</sortname>
     <size>S</size>
-    <type>humanoid (sorcerer)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Sorcerer)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>66 (12d8+12)</hp>
     <speed>walk 30 ft.</speed>
@@ -3542,7 +3542,7 @@ Source:	Critical Role: Call of the Netherdeep p. 205</description>
     <name>Occult Silvertongue</name>
     <sortname>Occult, Silvertongue</sortname>
     <size>S</size>
-    <type>humanoid (sorcerer)</type>
+    <type>humanoid (Sorcerer)</type>
     <alignment>Lawful Evil</alignment>
     <ac>13</ac>
     <hp>127 (17d8+51)</hp>
@@ -3608,7 +3608,7 @@ Source:	Critical Role: Call of the Netherdeep p. 205</description>
     <npc>YES</npc>
     <size>M</size>
     <type>humanoid</type>
-    <alignment>neutral good</alignment>
+    <alignment>Neutral Good</alignment>
     <ac>13 (leather armor)</ac>
     <hp>16 (3d8+3)</hp>
     <speed>walk 30 ft., swim 30 ft.</speed>
@@ -3810,7 +3810,7 @@ Source:	Critical Role: Call of the Netherdeep p. 129</description>
     <save/>
     <skill/>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>8</cr>
     <vulnerable/>
     <resist/>
@@ -3849,8 +3849,8 @@ Source:	Critical Role: Call of the Netherdeep p. 95</description>
     <name>Scholarly Agent</name>
     <sortname>Scholarly, Agent</sortname>
     <size>S</size>
-    <type>humanoid (wizard)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Wizard)</type>
+    <alignment>Any Alignment</alignment>
     <ac>11</ac>
     <hp>22 (4d8+4)</hp>
     <speed>walk 30 ft.</speed>
@@ -3904,7 +3904,7 @@ Source:	Critical Role: Call of the Netherdeep p. 206</description>
     <sortname>Scholarly, Excavator</sortname>
     <size>S</size>
     <type>humanoid</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>16 (breastplate)</ac>
     <hp>67 (9d8+27)</hp>
     <speed>walk 30 ft.</speed>
@@ -3958,8 +3958,8 @@ Source:	Critical Role: Call of the Netherdeep p. 206</description>
     <name>Scholarly Mastermind</name>
     <sortname>Scholarly, Mastermind</sortname>
     <size>S</size>
-    <type>humanoid (wizard)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Wizard)</type>
+    <alignment>Any Alignment</alignment>
     <ac>12</ac>
     <hp>82 (15d8+15)</hp>
     <speed>walk 30 ft.</speed>
@@ -4020,7 +4020,7 @@ Source:	Critical Role: Call of the Netherdeep p. 207</description>
     <ancestry>Scholarly Agent</ancestry>
     <size>M</size>
     <type>humanoid (kenku, wizard)</type>
-    <alignment>any alignment</alignment>
+    <alignment>Any Alignment</alignment>
     <ac>11</ac>
     <hp>22 (4d8+4)</hp>
     <speed>walk 30 ft.</speed>
@@ -4085,7 +4085,7 @@ Source:	Critical Role: Call of the Netherdeep p. 207</description>
     <save/>
     <skill>Stealth +6</skill>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>4</cr>
     <vulnerable/>
     <resist/>
@@ -4129,8 +4129,8 @@ Source:	Critical Role: Call of the Netherdeep p. 208</description>
     <name>Shira</name>
     <ancestry>Commoner</ancestry>
     <size>M</size>
-    <type>humanoid (human)</type>
-    <alignment>chaotic good</alignment>
+    <type>humanoid (Human)</type>
+    <alignment>Chaotic Good</alignment>
     <ac>10</ac>
     <hp>4 (1d8)</hp>
     <speed>walk 30 ft.</speed>
@@ -4190,7 +4190,7 @@ Source:	Critical Role: Call of the Netherdeep p. 105</description>
     <save/>
     <skill>Perception +4</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>9</cr>
     <vulnerable/>
     <resist>piercing, slashing</resist>
@@ -4254,7 +4254,7 @@ Source:	Critical Role: Call of the Netherdeep p. 159</description>
     <save/>
     <skill>Perception +4</skill>
     <passive>14</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>9</cr>
     <vulnerable/>
     <resist/>
@@ -4318,7 +4318,7 @@ Source:	Critical Role: Call of the Netherdeep p. 209</description>
     <save/>
     <skill/>
     <passive>8</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>0</cr>
     <vulnerable/>
     <resist/>
@@ -4367,7 +4367,7 @@ Source:	Critical Role: Call of the Netherdeep p. 210</description>
     <save/>
     <skill/>
     <passive>10</passive>
-    <languages>—</languages>
+    <languages/>
     <cr>6</cr>
     <vulnerable/>
     <resist>bludgeoning, piercing, slashing</resist>
@@ -4493,8 +4493,8 @@ Source:	Critical Role: Call of the Netherdeep p. 51</description>
   <monster>
     <name>Xot</name>
     <size>M</size>
-    <type>humanoid (goliath)</type>
-    <alignment>any alignment</alignment>
+    <type>humanoid (Goliath)</type>
+    <alignment>Any Alignment</alignment>
     <ac>16 (breastplate)</ac>
     <hp>67 (9d8+27)</hp>
     <speed>walk 30 ft.</speed>
